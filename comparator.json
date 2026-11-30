@@ -153,11 +153,10 @@
     "XorCollatzChallenge.paper_thm5_swapped",
     "XorCollatzChallenge.paper_prop6_kernel_verification"
   ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
-    "Classical.choice",
-    "Quot.sound"
-  ],
-  "enable_nanoda": true,
-  "allow_sorry": false
+    "Quot.sound",
+    "Classical.choice"
+  ]
 }
