@@ -32,6 +32,24 @@ sources:
       3 -> 12 -> 6 -> 3) remains explicitly open. Generated and checked by AI research
       systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed
       the proof.
+  - title: "[OEIS A245471](https://oeis.org/A245471), the carry-less member."
+    authors:
+      - "Cited author"
+    id: "[OEIS A245471](https://oeis.org/A245471), the carry-less member."
+    type: paper
+    location: "[OEIS A245471](https://oeis.org/A245471), the carry-less member."
+    relationship: background
+    author_endorsement: n/a
+    note: "[OEIS A245471](https://oeis.org/A245471), the carry-less member."
+  - title: "Hicks, Mullen, Yucas and Zavislak, on a polynomial analogue of the"
+    authors:
+      - "Cited author"
+    id: "Hicks, Mullen, Yucas and Zavislak, on a polynomial analogue of the"
+    type: paper
+    location: "Hicks, Mullen, Yucas and Zavislak, on a polynomial analogue of the"
+    relationship: background
+    author_endorsement: n/a
+    note: "Hicks, Mullen, Yucas and Zavislak, on a polynomial analogue of the"
 
 status:
   scope: >-

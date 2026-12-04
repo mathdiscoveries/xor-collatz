@@ -21,3 +21,8 @@ lake build Challenge Solution
 ```
 
 Conjecture 7 (every $n \ge 1$ reaches $3 \to 12 \to 6 \to 3$) remains open. No human mathematician has yet refereed the proof.
+
+## Prior Work and Antecedents
+
+- *"[OEIS A245471](https://oeis.org/A245471), the carry-less member."* ([OEIS A245471](https://oeis.org/A245471), the carry-less member.).
+- *"Hicks, Mullen, Yucas and Zavislak, on a polynomial analogue of the"* (Hicks, Mullen, Yucas and Zavislak, on a polynomial analogue of the).
