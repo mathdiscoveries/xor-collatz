@@ -1,0 +1,195 @@
+{
+  "schema_version": 2,
+  "target": "XorCollatz",
+  "sources_sha256": "fb5824ebb2386b6d6a87d2bfeefdf5bc4f8e2e68f303fe90276b35cf6afab4b2",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "For all `b, a, i : ℕ`, bit `i` of `bitDiff b a` equals `b.testBit i && !(a.testBit i)`; for every odd `n`, `h(n)` is even, satisfies `h(n) = (n + 1) + 2 * bitDiff (2n) (3n + 1) = (n + 1) + 2 * (2n - ((3n + 1) & 2n))`, obeys `(n + 1) + 2^(v₂(n + 1) + 1) ≤ h(n)` and `n + 5 ≤ h(n) ≤ 5n + 1`; and for every `k ≥ 1`, `parityVec k n` depends only on `n mod 2^k`, agrees with `parityVecZMod k (n : ZMod (2^k))`, and `parityVecZMod k` is a bijection `ZMod (2^k) → (Fin k → Bool)`.",
+      "lean_theorem": "XorCollatz.paper_thm1_parity_and_carry",
+      "lean_statement_sha256": "c8ded49885f671dc6e42e17af724cec6b1d9e16e03256d9e68eddca457f94b1c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "A number `x` lies in `in11Regime` iff `3 ≤ x` and its top two binary bits are `11`; `in11Regime` is closed under `T` with `bitLen (T x) = bitLen x + 2` for odd `x` and `bitLen x - 1` for even `x`; every `n ≥ 1` enters `in11Regime` within `2 * bitLen n - 1` steps; inside `in11Regime`, `bitLen (T^[N] x) - bitLen x = 2 * oddSteps x N - evenSteps x N = (3 * (oddSteps x N / N) - 1) * N` (with fair-coin neutrality `3 * (1/3) - 1 = 0`); every plain cycle `IsCycle x p` lies in `in11Regime` with `evenSteps x p = 2 * oddSteps x p`, `p = 3 * oddSteps x p`, `oddSteps x p ≥ 1`, and induces a balanced shortcut cycle of length `2 * oddSteps x p`; and every shortcut cycle `IsShortcutCycle x L` lies in `in11Regime` with `L = 2 * shortcutOddSteps x L` and `shortcutEvenSteps x L = shortcutOddSteps x L`.",
+      "lean_theorem": "XorCollatz.paper_thm2_walk_11_regime",
+      "lean_statement_sha256": "4b56652b9cf96fffac73e8c13ac8cf97b0233c28ecbf554ba76b88db020289d8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "For every `m ≥ 1`, `h(2^m - 1) = 3 * 2^m`, every intermediate iterate `1 ≤ t ≤ m` satisfies `T^[t](2^m - 1) = 3 * 2^(m + 1 - t) > 3`, and `T^[m + 1](2^m - 1) = 3`.",
+      "lean_theorem": "XorCollatz.paper_prop3_mersenne_collapse",
+      "lean_statement_sha256": "5bbd33aeb5fb37e641115432398ece14c6a1668bebdc7c6557d30d3cd1a83b34",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "For every `k ≥ 1`, `A k = (4^k - 1)/3` has `bitLen (A k) = 2k - 1` and `3 * A k + 1 = 4^k`; for every `k`, `X * D k = (X + 1)^k + 1` in `(ZMod 2)[X]`; for every `P : Polynomial (ZMod 2)`, `g (h (Phi P)) = Phi ((X + 1) * P + 1)`; for every `k ≥ 1`, the first `4k` plain steps from `A k` alternate odd and even and reach `T^[4k](A k) = S^[2k](A k) = Phi (D k) = 6 * eval16 (D k)`; for every `j ≥ 1` (`k = 2^j`), `T^[4k - 1](A k) = 3 * 2^(4k - 2)` is the strict global maximum of the orbit, `8k - 3` is the first hitting time to `3`, and the peak-to-square ratio equals `(27/4) / (1 - (1/2)^(2k))^2`, converging to `27/4` as `j → ∞`; and at `j = 0` (`k = 1`), `A 1 = 1 → 6 → 3` hits `3` in `2` steps with peak `6` on `t ≤ 2`.",
+      "lean_theorem": "XorCollatz.paper_thm4_alternating",
+      "lean_statement_sha256": "b54d749e51ac0870363615b4751ed5270765dea19469647b2abebd492cbcdaad",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "Along every `Ttilde`-orbit from `n ≥ 1`, odd iterates never increase in bit length (`bitLen (Ttilde^[t₂] n) ≤ bitLen (Ttilde^[t₁] n)` whenever `t₁ ≤ t₂` and `Ttilde^[t₂] n` is odd), every `n ≥ 1` reaches `InSwappedLoop1` (`{1, 4, 2}`) or `InSwappedLoop3` (`{3, 6}`), every positive periodic point lies in `{1, 4, 2}` or `{3, 6}`, and `1 → 4 → 2 → 1` and `3 → 6 → 3` are exact cycles of `Ttilde`.",
+      "lean_theorem": "XorCollatz.paper_thm5_swapped",
+      "lean_statement_sha256": "41c8e8ed09678eebad2ed7f8877e400f27db13e1773ded2ffb767fc8d3fa10d8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "Pure-kernel verification excludes every non-trivial shortcut cycle with `L ≤ 12` (`x = 3 ∨ x = 6`) and every non-trivial plain cycle with `p ≤ 18` (`InTrivialLoop x`), verifies `ReachesThree n` for all `1 ≤ n ≤ 10,000`, confirms the `3`-cycle `3 → 12 → 6 → 3`, the odd steps `h(25) = 126` and `h(5), h(13), h(25), h(63)`, the complete `13`-step orbit of `5` (entry at step `11`, `4` odd steps, `9` halvings, global peak `192` at step `7`), `T^[17](2^16 - 1) = 3`, the verified benchmark checkpoints for `179,477`, `87,381 = A 9`, and `764,837`, and all four negative-mutation controls.",
+      "lean_theorem": "XorCollatz.paper_prop6_kernel_verification",
+      "lean_statement_sha256": "01b712c1a0aff77ac1d2a88ae865f1f2716ea65f7d2e867fdcec3d058fdd77df",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "nonvacuous_witness": ""
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.A",
+      "justification": "Nat division (4^k - 1)/3 is exact: 4^k = 1 (mod 3), so no floor rounding occurs; A k equals the claimed (4^k - 1)/3."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.A",
+      "justification": "4^k >= 1 for every k, so 4^k - 1 never truncates."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.S",
+      "justification": "Even branch n/2 is exact; odd branch h n / 2 is exact because h n is even for odd n (C1, conjunct 2)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.S",
+      "justification": "n % 2 = 0 is the standard Nat parity test; no junk value (divisor 2 is nonzero)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.T",
+      "justification": "Only used in the even branch, where n/2 is exact halving."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.T",
+      "justification": "n % 2 = 0 is the standard parity test with nonzero divisor."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.Ttilde",
+      "justification": "Only used in the even branch, where n/2 is exact halving."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.Ttilde",
+      "justification": "n % 2 = 0 is the standard parity test with nonzero divisor."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "XorCollatz.eval16",
+      "justification": "natDegree 0 = 0 makes eval16 0 the single term coeff 0 = 0, the correct value; for P != 0 the range 0..natDegree covers every nonzero coefficient, so eval16 P = P(16) with 0/1 digits."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.evenSteps",
+      "justification": "oddSteps x N <= N (it adds at most 1 per step), so N - oddSteps x N never truncates and counts the even steps."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.in11Regime",
+      "justification": "The first conjunct 3 <= x forces bitLen x >= 2, so bitLen x - 2 is exact whenever the predicate can hold; for x < 3 the predicate is false regardless."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_prop3_mersenne_collapse",
+      "justification": "2^m - 1 >= 1 for m >= 1 and m + 1 - t >= 1 for t <= m, so no subtraction truncates."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_prop6_kernel_verification",
+      "justification": "Closed numerals: 2^16 - 1 = 65535, 8*1 - 3 = 5, 4*1 - 2 = 2; none truncates."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm1_parity_and_carry",
+      "justification": "n % 2 = 1 (odd guard), h n % 2 = 0, and n % 2^k = m % 2^k all use nonzero divisors (2^k >= 1); they express parity and residue classes as claimed."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_thm1_parity_and_carry",
+      "justification": "(3n+1) AND 2n <= 2n, so 2n - ((3n+1) AND 2n) is exact (it equals bitDiff (2n) (3n+1))."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+      "justification": "Division oddSteps/N is in Q and guarded by 1 <= N, so no division-by-zero junk; 1/3 in the neutrality identity is Q-typed in the source."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+      "justification": "x % 2 = 1 and x % 2 = 0 are the odd/even branches of the bit-length law."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+      "justification": "bitLen x - 1 and bitLen x - 2 index the top two bits; with 3 <= x, bitLen x >= 2 so they are exact; when x < 3 both sides of the iff are false. bitLen x - 1 for even x in the regime is exact (bitLen >= 3). 2*bitLen n - 1 is exact for n >= 1. evenSteps is non-truncating (see its signoff); the walk is stated in Z."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.paper_thm4_alternating",
+      "justification": "Real division with denominators A(k)^2 > 0 (k >= 1) and (1 - (1/2)^(2k))^2 > 0 (k >= 1), so no junk value; 27/4 and 1/2 are real literals."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm4_alternating",
+      "justification": "T^[2s](A k) % 2 = 1 and T^[2s+1](A k) % 2 = 0 express the odd/even alternation exactly."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_thm4_alternating",
+      "justification": "2k - 1 (k >= 1), 4k - 1, 4k - 2, 8k - 3 (k = 2^j >= 2) and 4*2^j - 2 (>= 2) never truncate; the k = 1 numerals 8*1 - 3 = 5 and 4*1 - 2 = 2 are exact."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm5_swapped",
+      "justification": "Ttilde^[t2] n % 2 = 1 is the oddness guard of the claim."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.parityVec",
+      "justification": "S^[i] n % 2 = 1 gives the parity bit of the i-th shortcut iterate."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.shortcutEvenSteps",
+      "justification": "shortcutOddSteps x L <= L, so L - shortcutOddSteps x L never truncates."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.v2",
+      "justification": "m/2 is used only when m != 0 and m % 2 = 0, so it is exact halving; recursion terminates via m/2 < m."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.v2",
+      "justification": "m % 2 = 0 tests evenness of a nonzero m; v2(0) = 0 junk is unreachable in the the formal specification (only v2(n+1) with n+1 >= 2 is used)."
+    }
+  ],
+  "omitted_internal_footgun_signoffs": 2,
+  "shipped_source_files": 16
+}

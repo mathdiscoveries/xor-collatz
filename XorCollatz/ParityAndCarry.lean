@@ -193,7 +193,7 @@ def v2 (m : ℕ) : ℕ :=
   else 0
 termination_by m
 decreasing_by
-  omega
+  exact Nat.div_lt_self (Nat.pos_of_ne_zero h0) Nat.one_lt_two
 
 theorem v2_zero : v2 0 = 0 := by
   unfold v2; simp

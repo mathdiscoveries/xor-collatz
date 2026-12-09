@@ -5,7 +5,14 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import XorCollatz
+public import XorCollatz.Defs
+public import XorCollatz.ParityAndCarry
+public import XorCollatz.Walk11Regime
+public import XorCollatz.Mersenne
+public import XorCollatz.Alternating
+public import XorCollatz.Swapped
+public import XorCollatz.CycleExclusion
+public import XorCollatz.Examples
 
 import Mathlib.Tactic
 
@@ -20,7 +27,8 @@ Proposition 3, Theorems 4--5, and Proposition 6 one-to-one with the formal libra
   lower bound, `n + 5 ≤ h(n) ≤ 5n + 1`, and fair-parity bijection `ZMod (2^k) → (Fin k → Bool)`).
 - `paper_thm2_walk_11_regime`: Theorem 2 (`11`-regime top-bit characterization, closure with
   exact `+2 / -1` bit-length walk, universal entry within `2 * bitLen n - 1`, exact drift
-  formula `(3q - 1) * N` and fair-coin neutrality at `q = 1/3`, and `2:1` cycle balance with
+  formula `(3q - 1) * N` and its algebraic neutral point `q = 1/3` (plain-step odd share; a
+  deterministic identity, not a probabilistic theorem), and `2:1` cycle balance with
   induced even-period balanced shortcut cycle).
 - `paper_prop3_mersenne_collapse`: Proposition 3 (`h(2^m - 1) = 3 * 2^m`, exact intermediate
   halving trajectory `3 * 2^(m + 1 - t) > 3`, and exact `(m + 1)`-step hitting time to `3`).
@@ -73,7 +81,8 @@ theorem paper_thm1_parity_and_carry :
 1. Equivalence of `in11Regime x` with `3 ≤ x` and leading two binary digits `11`;
 2. Closure of `in11Regime` under `T` with exact bit-length steps `+2` (odd) and `-1` (even);
 3. Universal entry within at most `2 * bitLen n - 1` plain steps for every `n ≥ 1`;
-4. Exact bit-length walk `2O - E = (3q - 1) * N` and fair-coin neutrality at `q = 1/3`;
+4. Exact bit-length walk `2O - E = (3q - 1) * N` and its algebraic neutral point `q = 1/3`
+   (plain-step odd share, matching evenly split shortcut parities; not a probabilistic theorem);
 5. Every plain cycle `IsCycle x p` lies in `in11Regime` with `E = 2O`, `p = 3O` (`O ≥ 1`), and
    induces a balanced shortcut cycle of even shortcut length `2O`, and every shortcut cycle is
    balanced in `in11Regime`. -/
@@ -122,13 +131,13 @@ For every `m ≥ 1`, `h(2^m - 1) = 3 * 2^m`, every intermediate step `1 ≤ t �
 `T^[t] (2^m - 1) = 3 * 2^(m + 1 - t) > 3`, and `T^[m + 1] (2^m - 1) = 3` (returning to `3`
 after `3` steps when `m = 2`). -/
 theorem paper_prop3_mersenne_collapse :
-    ∀ m : ℕ, 1 ≤ m →
-      h (2 ^ m - 1) = 3 * 2 ^ m ∧
-      (∀ t : ℕ, 1 ≤ t → t ≤ m →
-        T^[t] (2 ^ m - 1) = 3 * 2 ^ (m + 1 - t) ∧ 3 < T^[t] (2 ^ m - 1)) ∧
-      T^[m + 1] (2 ^ m - 1) = 3 :=
-  fun _ hm => ⟨h_mersenne hm, fun _ ht1 htm => mersenne_orbit_before_three hm ht1 htm,
-    mersenne_reaches_three hm⟩
+    (∀ m : ℕ, 1 ≤ m → h (2 ^ m - 1) = 3 * 2 ^ m) ∧
+    (∀ m : ℕ, 1 ≤ m → ∀ t : ℕ, 1 ≤ t → t ≤ m →
+      T^[t] (2 ^ m - 1) = 3 * 2 ^ (m + 1 - t) ∧ 3 < T^[t] (2 ^ m - 1)) ∧
+    (∀ m : ℕ, 1 ≤ m → T^[m + 1] (2 ^ m - 1) = 3) :=
+  ⟨fun _ hm => h_mersenne hm,
+   fun _ hm _ ht1 htm => mersenne_orbit_before_three hm ht1 htm,
+   fun _ hm => mersenne_reaches_three hm⟩
 
 /-- **Draft 2 Theorem 4 (Alternating-Bit Climb and Hidden `𝔽₂[x]` Dynamics):**
 1. For every `k ≥ 1`, `A k = (4^k - 1) / 3` has `bitLen (A k) = 2k - 1` and `3 * A k + 1 = 4^k`;

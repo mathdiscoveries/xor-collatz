@@ -19,7 +19,9 @@ Formalizes Theorem 2 (`thm:walk`) of the XOR Collatz preprint in pure-kernel Lea
    for even `x` (and under `S`, `+1` for odd `x` and `-1` for even `x`).
 2. Universal entry: every `n ≥ 1` enters the `11`-regime within `≤ 2 * bitLen n - 1` plain steps.
 3. Exact bit-length walk `bitLen(T^[N] x) - bitLen x = 2 * O - E = (3 * q - 1) * N` with
-   fair-coin neutrality `3 * (1/3) - 1 = 0`.
+   algebraic neutral point `3 * (1/3) - 1 = 0`. Here `q` is the proportion of odd plain steps;
+   `q = 1/3` is the plain-step odd share obtained when shortcut-step parities are evenly split.
+   This is a deterministic identity, not a probabilistic theorem.
 4. Cycle balance: every plain cycle `IsCycle x p` lies entirely in the `11`-regime, satisfies
    `evenSteps x p = 2 * oddSteps x p` and `p = 3 * oddSteps x p` (with `oddSteps x p ≥ 1`), and
    induces a balanced even-length shortcut cycle `IsShortcutCycle y L` with `3 * L = 2 * p` and
@@ -441,7 +443,9 @@ theorem bitLen_walk_drift_rat {x : ℕ} (hx : in11Regime x) {N : ℕ} (hN : 1 �
   field_simp [hNne]
   linarith
 
-/-- Fair-coin odd share `q = 1/3` produces exact zero drift `3q - 1 = 0`. -/
+/-- Algebraic neutral point of the drift coefficient: at plain-step odd share `q = 1/3`
+(the share obtained when shortcut-step parities are evenly split), `3q - 1 = 0`. This is an
+arithmetic identity, not a probabilistic statement. -/
 theorem fair_coin_drift_zero : (3 : ℚ) * (1 / 3 : ℚ) - 1 = 0 := by
   norm_num
 
@@ -644,7 +648,8 @@ theorem exists_shortcutCycle_of_cycle {x p : ℕ} (hc : IsCycle x p) :
   exact ⟨r, hr, L, hsc, by omega⟩
 
 /-- **Theorem 2 (`thm:walk`, bundled):** Closure and `+2 / -1` bit-length walk in the `11`-regime,
-universal entry within `2 * bitLen n - 1` steps, exact walk formula and fair-coin neutrality,
+universal entry within `2 * bitLen n - 1` steps, exact walk formula and its algebraic neutral
+point `q = 1/3` (plain-step odd share),
 and `2:1` cycle balance (`E = 2 * O`, `p = 3 * O`, even balanced shortcut period `2 * O`). -/
 theorem theorem2_walk_11_regime :
     (∀ x : ℕ, in11Regime x →

@@ -1,0 +1,3210 @@
+{
+  "status": "PASS",
+  "verify_file": "XorCollatz/Verify.lean",
+  "print_axioms_statements": 278,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 118,
+      "kind": "division_operator",
+      "declaration": "XorCollatz.A",
+      "snippet": "(4 ^ k - 1) / 3",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 118,
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.A",
+      "snippet": "(4 ^ k - 1) / 3",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 51,
+      "kind": "division_operator",
+      "declaration": "XorCollatz.S",
+      "snippet": "if n % 2 = 0 then n / 2 else h n / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.S",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 47,
+      "kind": "division_operator",
+      "declaration": "XorCollatz.T",
+      "snippet": "if n % 2 = 0 then n / 2 else h n",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.T",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 138,
+      "kind": "division_operator",
+      "declaration": "XorCollatz.Ttilde",
+      "snippet": "if n % 2 = 0 then n / 2 else (n ^^^ (2 * n)) + 1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.Ttilde",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 126,
+      "kind": "junk_value_api",
+      "declaration": "XorCollatz.eval16",
+      "api": ".natDegree",
+      "snippet": "∑ i ∈ Finset.range (P.natDegree + 1), (P.coeff i).val * 16 ^ i",
+      "details": [
+        ".natDegree",
+        "Polynomial.natDegree"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 105,
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.evenSteps",
+      "snippet": "N - oddSteps x N",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 59,
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.in11Regime",
+      "snippet": "3 ≤ x ∧ 3 * 2 ^ (bitLen x - 2) ≤ x ∧ x < 2 ^ bitLen x",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 191,
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_prop3_mersenne_collapse",
+      "snippet": "(∀ m : ℕ, 1 ≤ m → h (2 ^ m - 1) = 3 * 2 ^ m) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 244,
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_prop6_kernel_verification",
+      "snippet": "(T^[17] (2 ^ 16 - 1) = 3) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm1_parity_and_carry",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 155,
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_thm1_parity_and_carry",
+      "snippet": "h n = (n + 1) + 2 * (2 * n - ((3 * n + 1) &&& (2 * n))) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 177,
+      "kind": "division_operator",
+      "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+      "snippet": "(3 * ((oddSteps x N : ℚ) / (N : ℚ)) - 1) * (N : ℚ)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 166,
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+      "snippet": "3 ≤ x ∧ x.testBit (bitLen x - 1) = true ∧ x.testBit (bitLen x - 2) = true) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 212,
+      "kind": "division_operator",
+      "declaration": "XorCollatz.paper_thm4_alternating",
+      "snippet": "(3 * (2 : ℝ) ^ (4 * k - 2)) / ((A k : ℝ) ^ 2) =",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm4_alternating",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 198,
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_thm4_alternating",
+      "snippet": "(∀ k : ℕ, 1 ≤ k → bitLen (A k) = 2 * k - 1 ∧ 3 * A k + 1 = 4 ^ k) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm5_swapped",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.parityVec",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.shortcutEvenSteps",
+      "snippet": "L - shortcutOddSteps x L",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 84,
+      "kind": "division_operator",
+      "declaration": "XorCollatz.v2",
+      "snippet": "else if m % 2 = 0 then v2 (m / 2) + 1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.v2",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "XorCollatz.v2.eq_def",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.v2.eq_def",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "XorCollatz",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "XorCollatz/Sanity.lean",
+  "source_files": 16,
+  "sources_sha256": "fb5824ebb2386b6d6a87d2bfeefdf5bc4f8e2e68f303fe90276b35cf6afab4b2",
+  "per_file_sha256": {
+    "XorCollatz.lean": "6278541dec49b31996198556cc542236d8ffbf9fccb55b7137554ba8bb7d914f",
+    "XorCollatz/Alternating.lean": "5e949af7d364e9fd0aa2b15fd23d13fcb3c21ca499fe372dd87199523f096d02",
+    "XorCollatz/Basic.lean": "da604820570d2e84c3e38edccc5f24206019d936d100dbc6cdd4e4ec849f797b",
+    "XorCollatz/CycleExclusion.lean": "f14ba99efc001246b825e81ac2c445f4161dabb1af02da69dd908be7d07617f4",
+    "XorCollatz/Defs.lean": "a8e703062cc64adc5e4a2982aa2928fbc7570143ea5a0125a8ed54eaad36060d",
+    "XorCollatz/Examples.lean": "8416da3c9c01ea4e1ce6be88c470e7d9d5cacb075b07a73a85cb1ede67853450",
+    "XorCollatz/Mersenne.lean": "3a7275a3dd95b9164bc02d7226902fe40fb44138099a6f990f672d95130a2cf7",
+    "XorCollatz/PaperDraft2.lean": "3f84bc8c0414bdbab9e8d7299e4320fa050c4b1a1a9fa3872ffd88bc852e5f0a",
+    "XorCollatz/Parity.lean": "0fd7878003ee1b1302df5e82aaa76124140a7a2e052d09ada93b4c3c3d3bf847",
+    "XorCollatz/ParityAndCarry.lean": "16c4cfc067d3fdde4c0187f4644de1986ff32bff230c5d0d7fe703114f59982e",
+    "XorCollatz/Sanity.lean": "87d3988d1da2b80c6fe4cdfc8f2dcadc4147edaa33a80f937a355c772da457b9",
+    "XorCollatz/Swapped.lean": "ee7f7c36d5f48084e24d7b0184cc264688cac4718053b60842446dde690c6763",
+    "XorCollatz/Verify.lean": "7828e7ef1c1d680d5a850bc8bc3317cba5f23e44cd20ec2812c5b6f69696ef77",
+    "XorCollatz/VerifyDraft2.lean": "634b3cfda1f117f60b21b7786ceb965d71a2a7d8bbff9b7aa2812a074ca76c94",
+    "XorCollatz/Walk.lean": "4d6120bd5b404c4cc116b5c9f24d8cca4fa8e119e2140975b0e616b1b0d06e8a",
+    "XorCollatz/Walk11Regime.lean": "1f8aace315778657618500cbb4f148b04ffc601a07a4071b7ed3ed021ed99ab2"
+  },
+  "inputs_sha256": {
+    "XorCollatz/Verify.lean": "7828e7ef1c1d680d5a850bc8bc3317cba5f23e44cd20ec2812c5b6f69696ef77",
+    "XorCollatz.lean": "6278541dec49b31996198556cc542236d8ffbf9fccb55b7137554ba8bb7d914f",
+    "XorCollatz/Alternating.lean": "5e949af7d364e9fd0aa2b15fd23d13fcb3c21ca499fe372dd87199523f096d02",
+    "XorCollatz/CycleExclusion.lean": "f14ba99efc001246b825e81ac2c445f4161dabb1af02da69dd908be7d07617f4",
+    "XorCollatz/Defs.lean": "a8e703062cc64adc5e4a2982aa2928fbc7570143ea5a0125a8ed54eaad36060d",
+    "XorCollatz/Examples.lean": "8416da3c9c01ea4e1ce6be88c470e7d9d5cacb075b07a73a85cb1ede67853450",
+    "XorCollatz/Mersenne.lean": "3a7275a3dd95b9164bc02d7226902fe40fb44138099a6f990f672d95130a2cf7",
+    "XorCollatz/PaperDraft2.lean": "3f84bc8c0414bdbab9e8d7299e4320fa050c4b1a1a9fa3872ffd88bc852e5f0a",
+    "XorCollatz/ParityAndCarry.lean": "16c4cfc067d3fdde4c0187f4644de1986ff32bff230c5d0d7fe703114f59982e",
+    "XorCollatz/Swapped.lean": "ee7f7c36d5f48084e24d7b0184cc264688cac4718053b60842446dde690c6763",
+    "XorCollatz/Walk11Regime.lean": "1f8aace315778657618500cbb4f148b04ffc601a07a4071b7ed3ed021ed99ab2",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "aebb5dd05e7ac287613ca1fefd6b3f8c158f3837a03a327c22b9b2c953825499"
+  },
+  "per_file_code_signatures": {
+    "XorCollatz.lean": {
+      "code_sha256": "267aefb38bd18ca14cee00b4a60bce86d61f6381495587550b453ed4e54f1533",
+      "code_lines": 10,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Alternating.lean": {
+      "code_sha256": "374591bf5b51ea34be5f5e6cb81f19f87a870f2a2e0d103d61e46a6e4d3ab8e5",
+      "code_lines": 753,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "mod_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          392,
+          false,
+          "mod_doc"
+        ],
+        [
+          392,
+          false,
+          "decl_doc"
+        ],
+        [
+          401,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          431,
+          false,
+          "decl_doc"
+        ],
+        [
+          438,
+          false,
+          "decl_doc"
+        ],
+        [
+          452,
+          false,
+          "mod_doc"
+        ],
+        [
+          452,
+          false,
+          "decl_doc"
+        ],
+        [
+          462,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "decl_doc"
+        ],
+        [
+          509,
+          false,
+          "decl_doc"
+        ],
+        [
+          541,
+          false,
+          "decl_doc"
+        ],
+        [
+          594,
+          false,
+          "decl_doc"
+        ],
+        [
+          671,
+          false,
+          "decl_doc"
+        ],
+        [
+          701,
+          false,
+          "decl_doc"
+        ],
+        [
+          727,
+          false,
+          "decl_doc"
+        ],
+        [
+          733,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Basic.lean": {
+      "code_sha256": "b1f7f89dc9d24d3b8301aac247de02bd2b4936045b364f90b078697e1597804c",
+      "code_lines": 176,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "mod_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "mod_doc"
+        ],
+        [
+          141,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/CycleExclusion.lean": {
+      "code_sha256": "607daa9aefb3bef0cb49c684559bb887fce3a263ac114e41dd9136c64510eb25",
+      "code_lines": 818,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "mod_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          312,
+          false,
+          "decl_doc"
+        ],
+        [
+          354,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ],
+        [
+          413,
+          false,
+          "decl_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          466,
+          false,
+          "mod_doc"
+        ],
+        [
+          466,
+          false,
+          "decl_doc"
+        ],
+        [
+          487,
+          false,
+          "decl_doc"
+        ],
+        [
+          523,
+          false,
+          "decl_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          621,
+          false,
+          "decl_doc"
+        ],
+        [
+          650,
+          false,
+          "decl_doc"
+        ],
+        [
+          683,
+          false,
+          "decl_doc"
+        ],
+        [
+          697,
+          false,
+          "decl_doc"
+        ],
+        [
+          711,
+          false,
+          "decl_doc"
+        ],
+        [
+          754,
+          false,
+          "mod_doc"
+        ],
+        [
+          791,
+          false,
+          "decl_doc"
+        ],
+        [
+          803,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Defs.lean": {
+      "code_sha256": "a4852aea708a850095bd580ae88cd01ae9f3252936faf6b8204f56480efd1366",
+      "code_lines": 277,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "mod_doc"
+        ],
+        [
+          178,
+          false,
+          "mod_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Examples.lean": {
+      "code_sha256": "89adf15ca073b5546ec7030f4f4f25bbf33f4ce4f9a1307dc9ee7178f40565ba",
+      "code_lines": 347,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "mod_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "mod_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Mersenne.lean": {
+      "code_sha256": "5be03944624c2993b99a07a5149a9a29fc9ba30fef947bd7c0f839892915436f",
+      "code_lines": 133,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/PaperDraft2.lean": {
+      "code_sha256": "4676f443c1b788e33972b7c36016a84912941a764af7886de93dd023789489fb",
+      "code_lines": 168,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Parity.lean": {
+      "code_sha256": "551497758201eb67662f089d737fa6b9fd124f9e6e69bacaec65ed446dbe58fc",
+      "code_lines": 319,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          84,
+          false,
+          "mod_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "mod_doc"
+        ],
+        [
+          261,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/ParityAndCarry.lean": {
+      "code_sha256": "fc5fc23b1d62760d28375777f6e7a2bab2702321549a9f42f5ff2b4b556b6354",
+      "code_lines": 496,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "mod_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "mod_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          259,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          324,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          461,
+          false,
+          "decl_doc"
+        ],
+        [
+          468,
+          false,
+          "decl_doc"
+        ],
+        [
+          475,
+          false,
+          "decl_doc"
+        ],
+        [
+          483,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Sanity.lean": {
+      "code_sha256": "9eddeff5c41a76fc7b1d4460523bbc8baf9bec5243e1cd02d005fbb45255ea89",
+      "code_lines": 90,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Swapped.lean": {
+      "code_sha256": "ec574e34dab30949c227f20e05879c2f4b2add5fff4f1d1ed58e8b75ee410941",
+      "code_lines": 440,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "mod_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "mod_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          377,
+          false,
+          "mod_doc"
+        ],
+        [
+          377,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          429,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Verify.lean": {
+      "code_sha256": "ce62f2689e6bd915edabe6df5f9b6703965a4da31dbefd559091d3ab83482f78",
+      "code_lines": 280,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/VerifyDraft2.lean": {
+      "code_sha256": "718da49cca064d04278da8c886fbefb283b75b0faa71176f9d6e929e1a2a4a7d",
+      "code_lines": 280,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Walk.lean": {
+      "code_sha256": "3b7fb47cec7bb849cc5ab5cf04739025e41428da76fe0cc44d5f252c8a3afa85",
+      "code_lines": 204,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "mod_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Walk11Regime.lean": {
+      "code_sha256": "308de7d635d7b5a9e5e1b781612c9ab7ec67eca4156f5652556b407ce0ef529b",
+      "code_lines": 561,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "mod_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "mod_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          394,
+          false,
+          "decl_doc"
+        ],
+        [
+          400,
+          false,
+          "mod_doc"
+        ],
+        [
+          400,
+          false,
+          "decl_doc"
+        ],
+        [
+          403,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          435,
+          false,
+          "decl_doc"
+        ],
+        [
+          464,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          542,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "aebb5dd05e7ac287613ca1fefd6b3f8c158f3837a03a327c22b9b2c953825499",
+    "lakefile.toml": "dde853acb528434056f6c7e4954ffab0cb180828618ab4f250be284543662057"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "XorCollatzSanity.h_pos",
+      "XorCollatzSanity.h_neg",
+      "XorCollatzSanity.T_pos",
+      "XorCollatzSanity.T_neg",
+      "XorCollatzSanity.S_pos",
+      "XorCollatzSanity.S_neg",
+      "XorCollatzSanity.bitLen_pos",
+      "XorCollatzSanity.bitLen_neg",
+      "XorCollatzSanity.in11Regime_pos",
+      "XorCollatzSanity.in11Regime_neg",
+      "XorCollatzSanity.inTrivialLoop_pos",
+      "XorCollatzSanity.inTrivialLoop_neg",
+      "XorCollatzSanity.isCycle_pos",
+      "XorCollatzSanity.isCycle_neg",
+      "XorCollatzSanity.isShortcutCycle_pos",
+      "XorCollatzSanity.isShortcutCycle_neg",
+      "XorCollatzSanity.reachesThree_pos",
+      "XorCollatzSanity.T_iter_zero",
+      "XorCollatzSanity.reachesThree_neg",
+      "XorCollatzSanity.bitDiff_pos",
+      "XorCollatzSanity.bitDiff_neg",
+      "XorCollatzSanity.v2_pos",
+      "XorCollatzSanity.v2_neg",
+      "XorCollatzSanity.parityVec_pos",
+      "XorCollatzSanity.parityVec_neg",
+      "XorCollatzSanity.parityVecZMod_pos",
+      "XorCollatzSanity.parityVecZMod_neg",
+      "XorCollatzSanity.oddSteps_pos",
+      "XorCollatzSanity.oddSteps_neg",
+      "XorCollatzSanity.evenSteps_pos",
+      "XorCollatzSanity.evenSteps_neg",
+      "XorCollatzSanity.shortcutOddSteps_pos",
+      "XorCollatzSanity.shortcutOddSteps_neg",
+      "XorCollatzSanity.shortcutEvenSteps_pos",
+      "XorCollatzSanity.shortcutEvenSteps_neg",
+      "XorCollatzSanity.A_pos",
+      "XorCollatzSanity.A_neg",
+      "XorCollatzSanity.g_pos",
+      "XorCollatzSanity.g_neg",
+      "XorCollatzSanity.eval16_pos",
+      "XorCollatzSanity.eval16_neg",
+      "XorCollatzSanity.Phi_pos",
+      "XorCollatzSanity.Phi_neg",
+      "XorCollatzSanity.D_pos",
+      "XorCollatzSanity.D_neg",
+      "XorCollatzSanity.Ttilde_pos",
+      "XorCollatzSanity.Ttilde_neg",
+      "XorCollatzSanity.inSwappedLoop1_pos",
+      "XorCollatzSanity.inSwappedLoop1_neg",
+      "XorCollatzSanity.inSwappedLoop3_pos",
+      "XorCollatzSanity.inSwappedLoop3_neg"
+    ],
+    "nonvacuous_witnesses": 0,
+    "positive_tests": 26,
+    "negative_tests": 25,
+    "errors": []
+  },
+  "declarations_verified": 278,
+  "axioms_stdout_sha256": "8818b0d662e3565e5d49082db526b4e4d2e8d67868eb50026922ae7deaa7b49f",
+  "axioms_out": "XorCollatz/axioms.out",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "XorCollatz.bitLen_zero": "Eq (XorCollatz.bitLen 0) 0",
+      "XorCollatz.bitLen_one": "Eq (XorCollatz.bitLen 1) 1",
+      "XorCollatz.bitLen_three": "Eq (XorCollatz.bitLen 3) 2",
+      "XorCollatz.full_adder_arith": "∀ (x y z : Bool),   Eq (instHAdd.hAdd (instHAdd.hAdd (ite (Eq x Bool.true) 1 0) (ite (Eq y Bool.true) 1 0)) (ite (Eq z Bool.true) 1 0))     (instHAdd.hAdd (ite (Eq ((x.xor y).xor z) Bool.true) 1 0)       (instHMul.hMul 2 (ite (Eq (XorCollatz.maj x y z) Bool.true) 1 0)))",
+      "XorCollatz.bitLen_of_pos": "∀ {n : Nat}, instLENat.le 1 n → Eq (XorCollatz.bitLen n) (instHAdd.hAdd n.log2 1)",
+      "XorCollatz.bitLen_pos": "∀ {n : Nat}, instLENat.le 1 n → instLENat.le 1 (XorCollatz.bitLen n)",
+      "XorCollatz.two_pow_pred_bitLen_le": "∀ {n : Nat}, instLENat.le 1 n → instLENat.le (instHPow.hPow 2 (instHSub.hSub (XorCollatz.bitLen n) 1)) n",
+      "XorCollatz.lt_two_pow_bitLen": "∀ {n : Nat}, instLENat.le 1 n → instLTNat.lt n (instHPow.hPow 2 (XorCollatz.bitLen n))",
+      "XorCollatz.bitLen_eq_iff": "∀ {n L : Nat},   instLENat.le 1 n →     Iff (Eq (XorCollatz.bitLen n) L)       (And (instLENat.le 1 L)         (And (instLENat.le (instHPow.hPow 2 (instHSub.hSub L 1)) n) (instLTNat.lt n (instHPow.hPow 2 L))))",
+      "XorCollatz.bitLen_le_iff": "∀ {n L : Nat}, instLENat.le 1 n → Iff (instLENat.le (XorCollatz.bitLen n) L) (instLTNat.lt n (instHPow.hPow 2 L))",
+      "XorCollatz.le_bitLen_iff": "∀ {n L : Nat},   instLENat.le 1 n →     instLENat.le 1 L → Iff (instLENat.le L (XorCollatz.bitLen n)) (instLENat.le (instHPow.hPow 2 (instHSub.hSub L 1)) n)",
+      "XorCollatz.bitLen_mono": "∀ {a b : Nat}, instLENat.le a b → instLENat.le (XorCollatz.bitLen a) (XorCollatz.bitLen b)",
+      "XorCollatz.lt_of_bitLen_lt": "∀ {a b : Nat}, instLTNat.lt (XorCollatz.bitLen a) (XorCollatz.bitLen b) → instLTNat.lt a b",
+      "XorCollatz.bitLen_div_two": "∀ {n : Nat}, instLENat.le 2 n → Eq (XorCollatz.bitLen (instHDiv.hDiv n 2)) (instHSub.hSub (XorCollatz.bitLen n) 1)",
+      "XorCollatz.bitLen_two_mul": "∀ {n : Nat}, instLENat.le 1 n → Eq (XorCollatz.bitLen (instHMul.hMul 2 n)) (instHAdd.hAdd (XorCollatz.bitLen n) 1)",
+      "XorCollatz.bitLen_pow_two": "∀ (k : Nat), Eq (XorCollatz.bitLen (instHPow.hPow 2 k)) (instHAdd.hAdd k 1)",
+      "XorCollatz.testBit_top_of_bitLen": "∀ {n : Nat}, instLENat.le 1 n → Eq (n.testBit (instHSub.hSub (XorCollatz.bitLen n) 1)) Bool.true",
+      "XorCollatz.testBit_eq_false_of_ge_bitLen": "∀ {n k : Nat}, instLENat.le (XorCollatz.bitLen n) k → Eq (n.testBit k) Bool.false",
+      "XorCollatz.testBit_lt_of_eq_true": "∀ {n k : Nat}, Eq (n.testBit k) Bool.true → instLTNat.lt k (XorCollatz.bitLen n)",
+      "XorCollatz.two_pow_le_of_testBit": "∀ {n k : Nat}, Eq (n.testBit k) Bool.true → instLENat.le (instHPow.hPow 2 k) n",
+      "XorCollatz.h_even_of_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → Eq (instHMod.hMod (XorCollatz.h n) 2) 0",
+      "XorCollatz.T_even": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 0 → Eq (XorCollatz.T n) (instHDiv.hDiv n 2)",
+      "XorCollatz.T_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → Eq (XorCollatz.T n) (XorCollatz.h n)",
+      "XorCollatz.S_even": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 0 → Eq (XorCollatz.S n) (instHDiv.hDiv n 2)",
+      "XorCollatz.S_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → Eq (XorCollatz.S n) (instHDiv.hDiv (XorCollatz.h n) 2)",
+      "XorCollatz.S_eq_T_of_even": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 0 → Eq (XorCollatz.S n) (XorCollatz.T n)",
+      "XorCollatz.S_eq_T_two_of_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → Eq (XorCollatz.S n) (XorCollatz.T (XorCollatz.T n))",
+      "XorCollatz.eq_of_xor_eq_zero": "∀ {a b : Nat}, Eq (instHXorOfXorOp.hXor a b) 0 → Eq a b",
+      "XorCollatz.h_pos_of_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → instLENat.le 1 (XorCollatz.h n)",
+      "XorCollatz.T_pos": "∀ {n : Nat}, instLENat.le 1 n → instLENat.le 1 (XorCollatz.T n)",
+      "XorCollatz.T_iterate_pos": "∀ {n : Nat}, instLENat.le 1 n → ∀ (t : Nat), instLENat.le 1 (Nat.iterate XorCollatz.T t n)",
+      "XorCollatz.S_pos": "∀ {n : Nat}, instLENat.le 1 n → instLENat.le 1 (XorCollatz.S n)",
+      "XorCollatz.S_iterate_pos": "∀ {n : Nat}, instLENat.le 1 n → ∀ (t : Nat), instLENat.le 1 (Nat.iterate XorCollatz.S t n)",
+      "XorCollatz.T_three": "Eq (XorCollatz.T 3) 12",
+      "XorCollatz.T_twelve": "Eq (XorCollatz.T 12) 6",
+      "XorCollatz.T_six": "Eq (XorCollatz.T 6) 3",
+      "XorCollatz.T_cycle_three": "Eq (Nat.iterate XorCollatz.T 3 3) 3",
+      "XorCollatz.isCycle_three": "XorCollatz.IsCycle 3 3",
+      "XorCollatz.S_three": "Eq (XorCollatz.S 3) 6",
+      "XorCollatz.S_six": "Eq (XorCollatz.S 6) 3",
+      "XorCollatz.S_cycle_three": "Eq (Nat.iterate XorCollatz.S 2 3) 3",
+      "XorCollatz.isShortcutCycle_three": "XorCollatz.IsShortcutCycle 3 2",
+      "XorCollatz.reachesThree_iff_reachesLoop": "∀ (n : Nat), Iff (XorCollatz.ReachesThree n) (Exists fun t => XorCollatz.InTrivialLoop (Nat.iterate XorCollatz.T t n))",
+      "XorCollatz.T_iterate_inTrivialLoop": "∀ {n : Nat}, XorCollatz.InTrivialLoop n → ∀ (t : Nat), XorCollatz.InTrivialLoop (Nat.iterate XorCollatz.T t n)",
+      "XorCollatz.testBit_bitDiff": "∀ (b a i : Nat), Eq ((XorCollatz.bitDiff b a).testBit i) ((b.testBit i).and (a.testBit i).not)",
+      "XorCollatz.xor_div_two": "∀ (x y : Nat),   Eq (instHDiv.hDiv (instHXorOfXorOp.hXor x y) 2) (instHXorOfXorOp.hXor (instHDiv.hDiv x 2) (instHDiv.hDiv y 2))",
+      "XorCollatz.and_div_two": "∀ (x y : Nat),   Eq (instHDiv.hDiv (instHAndOfAndOp.hAnd x y) 2) (instHAndOfAndOp.hAnd (instHDiv.hDiv x 2) (instHDiv.hDiv y 2))",
+      "XorCollatz.xor_mod_two": "∀ (x y : Nat),   Eq (instHMod.hMod (instHXorOfXorOp.hXor x y) 2) (instHXorOfXorOp.hXor (instHMod.hMod x 2) (instHMod.hMod y 2))",
+      "XorCollatz.and_mod_two": "∀ (x y : Nat),   Eq (instHMod.hMod (instHAndOfAndOp.hAnd x y) 2) (instHAndOfAndOp.hAnd (instHMod.hMod x 2) (instHMod.hMod y 2))",
+      "XorCollatz.add_eq_xor_add_two_mul_and": "∀ (x y : Nat),   Eq (instHAdd.hAdd x y) (instHAdd.hAdd (instHXorOfXorOp.hXor x y) (instHMul.hMul 2 (instHAndOfAndOp.hAnd x y)))",
+      "XorCollatz.xor_add_eq_add_two_mul_bitDiff": "∀ (a b : Nat),   Eq (instHAdd.hAdd (instHXorOfXorOp.hXor a b) b) (instHAdd.hAdd a (instHMul.hMul 2 (XorCollatz.bitDiff b a)))",
+      "XorCollatz.xor_eq_sub_add_two_mul_bitDiff": "∀ {a b : Nat},   instLENat.le b a →     Eq (instHXorOfXorOp.hXor a b) (instHAdd.hAdd (instHSub.hSub a b) (instHMul.hMul 2 (XorCollatz.bitDiff b a)))",
+      "XorCollatz.and_add_bitDiff": "∀ (b a : Nat), Eq (instHAdd.hAdd (instHAndOfAndOp.hAnd a b) (XorCollatz.bitDiff b a)) b",
+      "XorCollatz.bitDiff_eq_sub_and": "∀ (b a : Nat), Eq (XorCollatz.bitDiff b a) (instHSub.hSub b (instHAndOfAndOp.hAnd a b))",
+      "XorCollatz.add_bitDiff_eq_or": "∀ (a b : Nat), Eq (instHAdd.hAdd a (XorCollatz.bitDiff b a)) (instHOrOfOrOp.hOr a b)",
+      "XorCollatz.bitDiff_eq_or_sub": "∀ (b a : Nat), Eq (XorCollatz.bitDiff b a) (instHSub.hSub (instHOrOfOrOp.hOr a b) a)",
+      "XorCollatz.bitDiff_le_left": "∀ (b a : Nat), instLENat.le (XorCollatz.bitDiff b a) b",
+      "XorCollatz.h_carry_identity": "∀ (n : Nat),   Eq (XorCollatz.h n)     (instHAdd.hAdd (instHAdd.hAdd n 1)       (instHMul.hMul 2 (XorCollatz.bitDiff (instHMul.hMul 2 n) (instHAdd.hAdd (instHMul.hMul 3 n) 1))))",
+      "XorCollatz.h_carry_identity_sub_and": "∀ (n : Nat),   Eq (XorCollatz.h n)     (instHAdd.hAdd (instHAdd.hAdd n 1)       (instHMul.hMul 2         (instHSub.hSub (instHMul.hMul 2 n)           (instHAndOfAndOp.hAnd (instHAdd.hAdd (instHMul.hMul 3 n) 1) (instHMul.hMul 2 n)))))",
+      "XorCollatz.h_upper_bound": "∀ (n : Nat), instLENat.le (XorCollatz.h n) (instHAdd.hAdd (instHMul.hMul 5 n) 1)",
+      "XorCollatz.v2_zero": "Eq (XorCollatz.v2 0) 0",
+      "XorCollatz.v2_of_odd": "∀ {m : Nat}, Eq (instHMod.hMod m 2) 1 → Eq (XorCollatz.v2 m) 0",
+      "XorCollatz.v2_of_even": "∀ {m : Nat},   instLENat.le 1 m →     Eq (instHMod.hMod m 2) 0 → Eq (XorCollatz.v2 m) (instHAdd.hAdd (XorCollatz.v2 (instHDiv.hDiv m 2)) 1)",
+      "XorCollatz.exists_odd_mul_two_pow_v2": "∀ {m : Nat},   instLENat.le 1 m →     Exists fun q => Eq m (instHMul.hMul (instHPow.hPow 2 (XorCollatz.v2 m)) (instHAdd.hAdd (instHMul.hMul 2 q) 1))",
+      "XorCollatz.v2_succ_pos_of_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → instLENat.le 1 (XorCollatz.v2 (instHAdd.hAdd n 1))",
+      "XorCollatz.testBit_bitDiff_v2_of_odd": "∀ {n : Nat},   Eq (instHMod.hMod n 2) 1 →     Eq       ((XorCollatz.bitDiff (instHMul.hMul 2 n) (instHAdd.hAdd (instHMul.hMul 3 n) 1)).testBit         (XorCollatz.v2 (instHAdd.hAdd n 1)))       Bool.true",
+      "XorCollatz.h_lower_bound_v2": "∀ {n : Nat},   Eq (instHMod.hMod n 2) 1 →     instLENat.le       (instHAdd.hAdd (instHAdd.hAdd n 1) (instHPow.hPow 2 (instHAdd.hAdd (XorCollatz.v2 (instHAdd.hAdd n 1)) 1)))       (XorCollatz.h n)",
+      "XorCollatz.h_lower_bound": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → instLENat.le (instHAdd.hAdd n 5) (XorCollatz.h n)",
+      "XorCollatz.h_bounds": "∀ {n : Nat},   Eq (instHMod.hMod n 2) 1 →     And (instLENat.le (instHAdd.hAdd n 5) (XorCollatz.h n))       (instLENat.le (XorCollatz.h n) (instHAdd.hAdd (instHMul.hMul 5 n) 1))",
+      "XorCollatz.xor_mod_two_pow": "∀ (a b k : Nat),   Eq (instHMod.hMod (instHXorOfXorOp.hXor a b) (instHPow.hPow 2 k))     (instHXorOfXorOp.hXor (instHMod.hMod a (instHPow.hPow 2 k)) (instHMod.hMod b (instHPow.hPow 2 k)))",
+      "XorCollatz.div_two_mod_two_pow": "∀ (a k : Nat),   instLENat.le 1 k →     Eq (instHMod.hMod (instHDiv.hDiv a 2) (instHPow.hPow 2 (instHSub.hSub k 1)))       (instHDiv.hDiv (instHMod.hMod a (instHPow.hPow 2 k)) 2)",
+      "XorCollatz.S_mod_congr": "∀ {k n m : Nat},   instLENat.le 2 k →     Eq (instHMod.hMod n (instHPow.hPow 2 k)) (instHMod.hMod m (instHPow.hPow 2 k)) →       Eq (instHMod.hMod (XorCollatz.S n) (instHPow.hPow 2 (instHSub.hSub k 1)))         (instHMod.hMod (XorCollatz.S m) (instHPow.hPow 2 (instHSub.hSub k 1)))",
+      "XorCollatz.S_iterate_mod_congr": "∀ {k r n m : Nat},   instLTNat.lt r k →     Eq (instHMod.hMod n (instHPow.hPow 2 k)) (instHMod.hMod m (instHPow.hPow 2 k)) →       Eq (instHMod.hMod (Nat.iterate XorCollatz.S r n) (instHPow.hPow 2 (instHSub.hSub k r)))         (instHMod.hMod (Nat.iterate XorCollatz.S r m) (instHPow.hPow 2 (instHSub.hSub k r)))",
+      "XorCollatz.parityVec_mod_eq": "∀ {k n m : Nat},   Eq (instHMod.hMod n (instHPow.hPow 2 k)) (instHMod.hMod m (instHPow.hPow 2 k)) →     Eq (XorCollatz.parityVec k n) (XorCollatz.parityVec k m)",
+      "XorCollatz.testBit_add_two_pow_of_lt": "∀ {a j i : Nat}, instLTNat.lt i j → Eq ((instHAdd.hAdd a (instHPow.hPow 2 j)).testBit i) (a.testBit i)",
+      "XorCollatz.testBit_add_two_pow_self": "∀ (a j : Nat), Eq ((instHAdd.hAdd a (instHPow.hPow 2 j)).testBit j) (a.testBit j).not",
+      "XorCollatz.S_add_pow_two_mod": "∀ {k : Nat},   instLENat.le 2 k →     ∀ (n : Nat),       Eq         (instHMod.hMod (XorCollatz.S (instHAdd.hAdd n (instHPow.hPow 2 (instHSub.hSub k 1))))           (instHPow.hPow 2 (instHSub.hSub k 1)))         (instHMod.hMod (instHAdd.hAdd (XorCollatz.S n) (instHPow.hPow 2 (instHSub.hSub k 2)))           (instHPow.hPow 2 (instHSub.hSub k 1)))",
+      "XorCollatz.parityVec_inj_mod": "∀ (k : Nat),   instLENat.le 1 k →     ∀ {n m : Nat},       instLTNat.lt n (instHPow.hPow 2 k) →         instLTNat.lt m (instHPow.hPow 2 k) → Eq (XorCollatz.parityVec k n) (XorCollatz.parityVec k m) → Eq n m",
+      "XorCollatz.parityVec_bijective_fin": "∀ {k : Nat}, instLENat.le 1 k → Function.Bijective fun r => XorCollatz.parityVec k r.val",
+      "XorCollatz.parityVecZMod_natCast": "∀ (k n : Nat), Eq (XorCollatz.parityVecZMod k n.cast) (XorCollatz.parityVec k n)",
+      "XorCollatz.parityVec_bijective_zmod": "∀ {k : Nat}, instLENat.le 1 k → Function.Bijective (XorCollatz.parityVecZMod k)",
+      "XorCollatz.theorem1_parity_and_carry": "And   (∀ (n : Nat),     Eq (instHMod.hMod n 2) 1 →       And (Eq (instHMod.hMod (XorCollatz.h n) 2) 0)         (And           (Eq (XorCollatz.h n)             (instHAdd.hAdd (instHAdd.hAdd n 1)               (instHMul.hMul 2 (XorCollatz.bitDiff (instHMul.hMul 2 n) (instHAdd.hAdd (instHMul.hMul 3 n) 1)))))           (And (instLENat.le (instHAdd.hAdd n 5) (XorCollatz.h n))             (instLENat.le (XorCollatz.h n) (instHAdd.hAdd (instHMul.hMul 5 n) 1)))))   (∀ (k : Nat),     instLENat.le 1 k →       And         (∀ (n m : Nat),           Eq (instHMod.hMod n (instHPow.hPow 2 k)) (instHMod.hMod m (instHPow.hPow 2 k)) →             Eq (XorCollatz.parityVec k n) (XorCollatz.parityVec k m))         (Function.Bijective (XorCollatz.parityVecZMod k)))",
+      "XorCollatz.lt_two_pow_of_testBit_eq_false": "∀ {n k : Nat}, (∀ (i : Nat), instLENat.le k i → Eq (n.testBit i) Bool.false) → instLTNat.lt n (instHPow.hPow 2 k)",
+      "XorCollatz.xor_in11Regime_of_bounds": "∀ {a b L : Nat},   instLENat.le 2 L →     instLENat.le (instHPow.hPow 2 (instHAdd.hAdd L 1)) a →       instLTNat.lt a (instHMul.hMul 3 (instHPow.hPow 2 L)) →         instLENat.le (instHPow.hPow 2 L) b →           instLTNat.lt b (instHPow.hPow 2 (instHAdd.hAdd L 1)) →             And (XorCollatz.in11Regime (instHXorOfXorOp.hXor a b))               (Eq (XorCollatz.bitLen (instHXorOfXorOp.hXor a b)) (instHAdd.hAdd L 2))",
+      "XorCollatz.in11Regime_bitLen_ge_two": "∀ {x : Nat}, XorCollatz.in11Regime x → instLENat.le 2 (XorCollatz.bitLen x)",
+      "XorCollatz.in11Regime_iff_top_bits": "∀ (x : Nat),   Iff (XorCollatz.in11Regime x)     (And (instLENat.le 3 x)       (And (Eq (x.testBit (instHSub.hSub (XorCollatz.bitLen x) 1)) Bool.true)         (Eq (x.testBit (instHSub.hSub (XorCollatz.bitLen x) 2)) Bool.true)))",
+      "XorCollatz.in11Regime_and_bitLen_T_even": "∀ {x : Nat},   XorCollatz.in11Regime x →     Eq (instHMod.hMod x 2) 0 →       And (XorCollatz.in11Regime (XorCollatz.T x))         (Eq (XorCollatz.bitLen (XorCollatz.T x)) (instHSub.hSub (XorCollatz.bitLen x) 1))",
+      "XorCollatz.in11Regime_and_bitLen_T_odd": "∀ {x : Nat},   XorCollatz.in11Regime x →     Eq (instHMod.hMod x 2) 1 →       And (XorCollatz.in11Regime (XorCollatz.T x))         (Eq (XorCollatz.bitLen (XorCollatz.T x)) (instHAdd.hAdd (XorCollatz.bitLen x) 2))",
+      "XorCollatz.in11Regime_T": "∀ {x : Nat}, XorCollatz.in11Regime x → XorCollatz.in11Regime (XorCollatz.T x)",
+      "XorCollatz.bitLen_T_odd_of_in11": "∀ {x : Nat},   XorCollatz.in11Regime x →     Eq (instHMod.hMod x 2) 1 → Eq (XorCollatz.bitLen (XorCollatz.T x)) (instHAdd.hAdd (XorCollatz.bitLen x) 2)",
+      "XorCollatz.bitLen_T_even_of_in11": "∀ {x : Nat},   XorCollatz.in11Regime x →     Eq (instHMod.hMod x 2) 0 → Eq (XorCollatz.bitLen (XorCollatz.T x)) (instHSub.hSub (XorCollatz.bitLen x) 1)",
+      "XorCollatz.in11Regime_T_iterate": "∀ {x : Nat}, XorCollatz.in11Regime x → ∀ (t : Nat), XorCollatz.in11Regime (Nat.iterate XorCollatz.T t x)",
+      "XorCollatz.in11Regime_S": "∀ {x : Nat}, XorCollatz.in11Regime x → XorCollatz.in11Regime (XorCollatz.S x)",
+      "XorCollatz.bitLen_S_odd_of_in11": "∀ {x : Nat},   XorCollatz.in11Regime x →     Eq (instHMod.hMod x 2) 1 → Eq (XorCollatz.bitLen (XorCollatz.S x)) (instHAdd.hAdd (XorCollatz.bitLen x) 1)",
+      "XorCollatz.bitLen_S_even_of_in11": "∀ {x : Nat},   XorCollatz.in11Regime x →     Eq (instHMod.hMod x 2) 0 → Eq (XorCollatz.bitLen (XorCollatz.S x)) (instHSub.hSub (XorCollatz.bitLen x) 1)",
+      "XorCollatz.in11Regime_S_iterate": "∀ {x : Nat}, XorCollatz.in11Regime x → ∀ (t : Nat), XorCollatz.in11Regime (Nat.iterate XorCollatz.S t x)",
+      "XorCollatz.outside_11Regime_progress": "∀ {n : Nat},   instLENat.le 2 n →     Not (XorCollatz.in11Regime n) →       Or (XorCollatz.in11Regime (XorCollatz.T n))         (Or (instLENat.le (XorCollatz.bitLen (XorCollatz.T n)) (instHSub.hSub (XorCollatz.bitLen n) 1))           (instLENat.le (XorCollatz.bitLen (XorCollatz.T (XorCollatz.T n))) (instHSub.hSub (XorCollatz.bitLen n) 1)))",
+      "XorCollatz.universal_entry_11Regime": "∀ {n : Nat},   instLENat.le 1 n →     Exists fun t =>       And (instLENat.le t (instHSub.hSub (instHMul.hMul 2 (XorCollatz.bitLen n)) 1))         (XorCollatz.in11Regime (Nat.iterate XorCollatz.T t n))",
+      "XorCollatz.oddSteps_le": "∀ (x N : Nat), instLENat.le (XorCollatz.oddSteps x N) N",
+      "XorCollatz.oddSteps_add_evenSteps": "∀ (x N : Nat), Eq (instHAdd.hAdd (XorCollatz.oddSteps x N) (XorCollatz.evenSteps x N)) N",
+      "XorCollatz.bitLen_walk_in11": "∀ {x : Nat},   XorCollatz.in11Regime x →     ∀ (N : Nat),       Eq (instHSub.hSub (XorCollatz.bitLen (Nat.iterate XorCollatz.T N x)).cast (XorCollatz.bitLen x).cast)         (instHSub.hSub (instHMul.hMul 2 (XorCollatz.oddSteps x N).cast) (XorCollatz.evenSteps x N).cast)",
+      "XorCollatz.bitLen_walk_drift_rat": "∀ {x : Nat},   XorCollatz.in11Regime x →     ∀ {N : Nat},       instLENat.le 1 N →         Eq (instHSub.hSub (XorCollatz.bitLen (Nat.iterate XorCollatz.T N x)).cast (XorCollatz.bitLen x).cast)           (instHMul.hMul (instHSub.hSub (instHMul.hMul 3 (instHDiv.hDiv (XorCollatz.oddSteps x N).cast N.cast)) 1)             N.cast)",
+      "XorCollatz.fair_coin_drift_zero": "Eq (instHSub.hSub (instHMul.hMul 3 (1 / 3)) 1) 0",
+      "XorCollatz.T_iterate_mul_eq_self": "∀ {x p : Nat}, Eq (Nat.iterate XorCollatz.T p x) x → ∀ (m : Nat), Eq (Nat.iterate XorCollatz.T (instHMul.hMul m p) x) x",
+      "XorCollatz.cycle_in_11Regime": "∀ {x p : Nat}, XorCollatz.IsCycle x p → XorCollatz.in11Regime x",
+      "XorCollatz.cycle_even_eq_two_odd": "∀ {x p : Nat}, XorCollatz.IsCycle x p → Eq (XorCollatz.evenSteps x p) (instHMul.hMul 2 (XorCollatz.oddSteps x p))",
+      "XorCollatz.cycle_period_eq_three_odd": "∀ {x p : Nat},   XorCollatz.IsCycle x p →     And (Eq p (instHMul.hMul 3 (XorCollatz.oddSteps x p))) (instLENat.le 1 (XorCollatz.oddSteps x p))",
+      "XorCollatz.shortcutOddSteps_le": "∀ (x L : Nat), instLENat.le (XorCollatz.shortcutOddSteps x L) L",
+      "XorCollatz.shortcutOddSteps_add_even": "∀ (x L : Nat), Eq (instHAdd.hAdd (XorCollatz.shortcutOddSteps x L) (XorCollatz.shortcutEvenSteps x L)) L",
+      "XorCollatz.S_iterate_eq_T_iterate": "∀ (x L : Nat),   Eq (Nat.iterate XorCollatz.S L x) (Nat.iterate XorCollatz.T (instHAdd.hAdd L (XorCollatz.shortcutOddSteps x L)) x)",
+      "XorCollatz.bitLen_S_walk_in11": "∀ {x : Nat},   XorCollatz.in11Regime x →     ∀ (L : Nat),       Eq (instHSub.hSub (XorCollatz.bitLen (Nat.iterate XorCollatz.S L x)).cast (XorCollatz.bitLen x).cast)         (instHSub.hSub (XorCollatz.shortcutOddSteps x L).cast (XorCollatz.shortcutEvenSteps x L).cast)",
+      "XorCollatz.shortcutCycle_balanced": "∀ {x L : Nat},   XorCollatz.IsShortcutCycle x L →     And (XorCollatz.in11Regime x)       (And (Eq L (instHMul.hMul 2 (XorCollatz.shortcutOddSteps x L)))         (Eq (XorCollatz.shortcutEvenSteps x L) (XorCollatz.shortcutOddSteps x L)))",
+      "XorCollatz.exists_odd_index_of_oddSteps_pos": "∀ {x N : Nat},   instLENat.le 1 (XorCollatz.oddSteps x N) →     Exists fun r => And (instLTNat.lt r N) (Eq (instHMod.hMod (Nat.iterate XorCollatz.T r x) 2) 1)",
+      "XorCollatz.exists_shortcutCycle_of_cycle": "∀ {x p : Nat},   XorCollatz.IsCycle x p →     Exists fun r =>       And (instLTNat.lt r p)         (Exists fun L =>           And (XorCollatz.IsShortcutCycle (Nat.iterate XorCollatz.T r x) L)             (Eq (instHMul.hMul 3 L) (instHMul.hMul 2 p)))",
+      "XorCollatz.theorem2_walk_11_regime": "And   (∀ (x : Nat),     XorCollatz.in11Regime x →       And (XorCollatz.in11Regime (XorCollatz.T x))         (And           (Eq (instHMod.hMod x 2) 1 → Eq (XorCollatz.bitLen (XorCollatz.T x)) (instHAdd.hAdd (XorCollatz.bitLen x) 2))           (Eq (instHMod.hMod x 2) 0 → Eq (XorCollatz.bitLen (XorCollatz.T x)) (instHSub.hSub (XorCollatz.bitLen x) 1))))   (And     (∀ (n : Nat),       instLENat.le 1 n →         Exists fun t =>           And (instLENat.le t (instHSub.hSub (instHMul.hMul 2 (XorCollatz.bitLen n)) 1))             (XorCollatz.in11Regime (Nat.iterate XorCollatz.T t n)))     (And       (∀ (x N : Nat),         XorCollatz.in11Regime x →           Eq (instHSub.hSub (XorCollatz.bitLen (Nat.iterate XorCollatz.T N x)).cast (XorCollatz.bitLen x).cast)             (instHSub.hSub (instHMul.hMul 2 (XorCollatz.oddSteps x N).cast) (XorCollatz.evenSteps x N).cast))       (And (Eq (instHSub.hSub (instHMul.hMul 3 (1 / 3)) 1) 0)         (∀ (x p : Nat),           XorCollatz.IsCycle x p →             And (XorCollatz.in11Regime x)               (And (Eq (XorCollatz.evenSteps x p) (instHMul.hMul 2 (XorCollatz.oddSteps x p)))                 (Eq p (instHMul.hMul 3 (XorCollatz.oddSteps x p))))))))",
+      "XorCollatz.h_mersenne": "∀ {m : Nat},   instLENat.le 1 m → Eq (XorCollatz.h (instHSub.hSub (instHPow.hPow 2 m) 1)) (instHMul.hMul 3 (instHPow.hPow 2 m))",
+      "XorCollatz.T_mersenne": "∀ {m : Nat},   instLENat.le 1 m → Eq (XorCollatz.T (instHSub.hSub (instHPow.hPow 2 m) 1)) (instHMul.hMul 3 (instHPow.hPow 2 m))",
+      "XorCollatz.T_iterate_three_mul_pow_two": "∀ (m k : Nat),   instLENat.le k m →     Eq (Nat.iterate XorCollatz.T k (instHMul.hMul 3 (instHPow.hPow 2 m)))       (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub m k)))",
+      "XorCollatz.mersenne_reaches_three": "∀ {m : Nat},   instLENat.le 1 m → Eq (Nat.iterate XorCollatz.T (instHAdd.hAdd m 1) (instHSub.hSub (instHPow.hPow 2 m) 1)) 3",
+      "XorCollatz.mersenne_orbit_before_three": "∀ {m t : Nat},   instLENat.le 1 m →     instLENat.le 1 t →       instLENat.le t m →         And           (Eq (Nat.iterate XorCollatz.T t (instHSub.hSub (instHPow.hPow 2 m) 1))             (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHAdd.hAdd m 1) t))))           (instLTNat.lt 3 (Nat.iterate XorCollatz.T t (instHSub.hSub (instHPow.hPow 2 m) 1)))",
+      "XorCollatz.proposition3_mersenne_collapse": "∀ {m : Nat},   instLENat.le 1 m →     And (Eq (XorCollatz.h (instHSub.hSub (instHPow.hPow 2 m) 1)) (instHMul.hMul 3 (instHPow.hPow 2 m)))       (And (Eq (Nat.iterate XorCollatz.T (instHAdd.hAdd m 1) (instHSub.hSub (instHPow.hPow 2 m) 1)) 3)         (∀ (t : Nat),           instLENat.le 1 t →             instLENat.le t m → Ne (Nat.iterate XorCollatz.T t (instHSub.hSub (instHPow.hPow 2 m) 1)) 3))",
+      "XorCollatz.xor_lt_two_pow": "∀ {m u v : Nat},   instLTNat.lt u (instHPow.hPow 2 m) →     instLTNat.lt v (instHPow.hPow 2 m) → instLTNat.lt (instHXorOfXorOp.hXor u v) (instHPow.hPow 2 m)",
+      "XorCollatz.testBit_add_mul_two_pow_lt": "∀ {m u U i : Nat},   instLTNat.lt i m → Eq ((instHAdd.hAdd u (instHMul.hMul U (instHPow.hPow 2 m))).testBit i) (u.testBit i)",
+      "XorCollatz.testBit_add_mul_two_pow_ge": "∀ {m u U i : Nat},   instLTNat.lt u (instHPow.hPow 2 m) →     instLENat.le m i →       Eq ((instHAdd.hAdd u (instHMul.hMul U (instHPow.hPow 2 m))).testBit i) (U.testBit (instHSub.hSub i m))",
+      "XorCollatz.xor_add_mul_two_pow": "∀ {m u v : Nat},   instLTNat.lt u (instHPow.hPow 2 m) →     instLTNat.lt v (instHPow.hPow 2 m) →       ∀ (U V : Nat),         Eq           (instHXorOfXorOp.hXor (instHAdd.hAdd u (instHMul.hMul U (instHPow.hPow 2 m)))             (instHAdd.hAdd v (instHMul.hMul V (instHPow.hPow 2 m))))           (instHAdd.hAdd (instHXorOfXorOp.hXor u v) (instHMul.hMul (instHXorOfXorOp.hXor U V) (instHPow.hPow 2 m)))",
+      "XorCollatz.two_mul_xor_two_mul": "∀ (u v : Nat),   Eq (instHXorOfXorOp.hXor (instHMul.hMul 2 u) (instHMul.hMul 2 v)) (instHMul.hMul 2 (instHXorOfXorOp.hXor u v))",
+      "XorCollatz.two_mul_xor_one": "∀ (b : Nat), Eq (instHXorOfXorOp.hXor (instHMul.hMul 2 b) 1) (instHAdd.hAdd (instHMul.hMul 2 b) 1)",
+      "XorCollatz.A_zero": "Eq (XorCollatz.A 0) 0",
+      "XorCollatz.A_one": "Eq (XorCollatz.A 1) 1",
+      "XorCollatz.A_two": "Eq (XorCollatz.A 2) 5",
+      "XorCollatz.three_dvd_four_pow_sub_one": "∀ (k : Nat), Nat.instDvd.dvd 3 (instHSub.hSub (instHPow.hPow 4 k) 1)",
+      "XorCollatz.three_mul_A_add_one": "∀ (k : Nat), Eq (instHAdd.hAdd (instHMul.hMul 3 (XorCollatz.A k)) 1) (instHPow.hPow 4 k)",
+      "XorCollatz.A_succ": "∀ (r : Nat), Eq (XorCollatz.A (instHAdd.hAdd r 1)) (instHAdd.hAdd (instHPow.hPow 4 r) (XorCollatz.A r))",
+      "XorCollatz.A_odd": "∀ {r : Nat}, instLENat.le 1 r → Eq (instHMod.hMod (XorCollatz.A r) 2) 1",
+      "XorCollatz.two_mul_A_lt_four_pow": "∀ (r : Nat), instLTNat.lt (instHMul.hMul 2 (XorCollatz.A r)) (instHPow.hPow 4 r)",
+      "XorCollatz.A_pos": "∀ {k : Nat}, instLENat.le 1 k → instLENat.le 1 (XorCollatz.A k)",
+      "XorCollatz.four_pow_eq_two_pow": "∀ (r : Nat), Eq (instHPow.hPow 4 r) (instHPow.hPow 2 (instHMul.hMul 2 r))",
+      "XorCollatz.bitLen_A": "∀ {k : Nat}, instLENat.le 1 k → Eq (XorCollatz.bitLen (XorCollatz.A k)) (instHSub.hSub (instHMul.hMul 2 k) 1)",
+      "XorCollatz.tail_strip": "∀ (a : Nat) {r : Nat},   instLENat.le 1 r →     have x := instHAdd.hAdd (instHMul.hMul a (instHPow.hPow 4 r)) (XorCollatz.A r);     And (Eq (instHMod.hMod x 2) 1)       (And (Eq (instHMod.hMod (XorCollatz.S x) 2) 1)         (And           (Eq (XorCollatz.h x)             (instHAdd.hAdd (instHMul.hMul (XorCollatz.h a) (instHPow.hPow 4 r)) (instHMul.hMul 2 (XorCollatz.A r))))           (And (Eq (Nat.iterate XorCollatz.T 2 x) (XorCollatz.S x))             (And               (Eq (Nat.iterate XorCollatz.T 3 x)                 (instHMul.hMul 2                   (instHAdd.hAdd (instHMul.hMul (XorCollatz.g (XorCollatz.h a)) (instHPow.hPow 4 (instHSub.hSub r 1)))                     (XorCollatz.A (instHSub.hSub r 1)))))               (And                 (Eq (Nat.iterate XorCollatz.T 4 x)                   (instHAdd.hAdd (instHMul.hMul (XorCollatz.g (XorCollatz.h a)) (instHPow.hPow 4 (instHSub.hSub r 1)))                     (XorCollatz.A (instHSub.hSub r 1))))                 (Eq (Nat.iterate XorCollatz.S 2 x)                   (instHAdd.hAdd (instHMul.hMul (XorCollatz.g (XorCollatz.h a)) (instHPow.hPow 4 (instHSub.hSub r 1)))                     (XorCollatz.A (instHSub.hSub r 1)))))))))",
+      "XorCollatz.eval16_eq_sum_range": "∀ {P : Polynomial (ZMod 2)} {N : Nat},   instLENat.le (instHAdd.hAdd P.natDegree 1) N →     Eq (XorCollatz.eval16 P)       ((Finset.range N).sum fun i => instHMul.hMul (Finsupp.instFunLike.coe P.coeff i).val (instHPow.hPow 16 i))",
+      "XorCollatz.eval16_zero": "Eq (XorCollatz.eval16 0) 0",
+      "XorCollatz.eval16_C": "∀ (c : ZMod 2), Eq (XorCollatz.eval16 (RingHom.instFunLike.coe Polynomial.C c)) c.val",
+      "XorCollatz.eval16_one": "Eq (XorCollatz.eval16 1) 1",
+      "XorCollatz.eval16_C_add_X_mul": "∀ (c : ZMod 2) (Q : Polynomial (ZMod 2)),   Eq (XorCollatz.eval16 (instHAdd.hAdd (RingHom.instFunLike.coe Polynomial.C c) (instHMul.hMul Polynomial.X Q)))     (instHAdd.hAdd c.val (instHMul.hMul 16 (XorCollatz.eval16 Q)))",
+      "XorCollatz.eval16_X_pow": "∀ (m : Nat), Eq (XorCollatz.eval16 (instHPow.hPow Polynomial.X m)) (instHPow.hPow 16 m)",
+      "XorCollatz.coeff_shiftPoly": "∀ (P : Polynomial (ZMod 2)) (j : Nat),   Eq (Finsupp.instFunLike.coe (XorCollatz.shiftPoly P).coeff j) (Finsupp.instFunLike.coe P.coeff (instHAdd.hAdd j 1))",
+      "XorCollatz.C_add_X_mul_shiftPoly": "∀ (P : Polynomial (ZMod 2)),   Eq     (instHAdd.hAdd (RingHom.instFunLike.coe Polynomial.C (Finsupp.instFunLike.coe P.coeff 0))       (instHMul.hMul Polynomial.X (XorCollatz.shiftPoly P)))     P",
+      "XorCollatz.natDegree_shiftPoly_lt": "∀ {P : Polynomial (ZMod 2)}, instLENat.le 1 P.natDegree → instLTNat.lt (XorCollatz.shiftPoly P).natDegree P.natDegree",
+      "XorCollatz.Gstep_one": "∀ (a : Nat), Eq (XorCollatz.Gstep 1 a) (XorCollatz.g (XorCollatz.h a))",
+      "XorCollatz.Gstep_Phi": "∀ (d : Nat) (P : Polynomial (ZMod 2)),   instLENat.le P.natDegree d →     ∀ (c : Nat),       instLTNat.lt c 2 →         Eq (XorCollatz.Gstep c (XorCollatz.Phi P))           (XorCollatz.Phi             (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd Polynomial.X 1) P)               (RingHom.instFunLike.coe Polynomial.C c.cast)))",
+      "XorCollatz.g_h_Phi": "∀ (P : Polynomial (ZMod 2)),   Eq (XorCollatz.g (XorCollatz.h (XorCollatz.Phi P)))     (XorCollatz.Phi (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd Polynomial.X 1) P) 1))",
+      "XorCollatz.D_zero": "Eq (XorCollatz.D 0) 0",
+      "XorCollatz.two_mul_poly_eq_zero": "∀ (P : Polynomial (ZMod 2)), Eq (instHAdd.hAdd P P) 0",
+      "XorCollatz.X_mul_D": "∀ (k : Nat),   Eq (instHMul.hMul Polynomial.X (XorCollatz.D k)) (instHAdd.hAdd (instHPow.hPow (instHAdd.hAdd Polynomial.X 1) k) 1)",
+      "XorCollatz.alternating_invariant": "∀ (k m : Nat),   instLENat.le m k →     And       (Eq (Nat.iterate XorCollatz.T (instHMul.hMul 4 m) (XorCollatz.A k))         (instHAdd.hAdd (instHMul.hMul (XorCollatz.Phi (XorCollatz.D m)) (instHPow.hPow 4 (instHSub.hSub k m)))           (XorCollatz.A (instHSub.hSub k m))))       (Eq (Nat.iterate XorCollatz.S (instHMul.hMul 2 m) (XorCollatz.A k))         (instHAdd.hAdd (instHMul.hMul (XorCollatz.Phi (XorCollatz.D m)) (instHPow.hPow 4 (instHSub.hSub k m)))           (XorCollatz.A (instHSub.hSub k m))))",
+      "XorCollatz.alternating_at_4k": "∀ (k : Nat),   And (Eq (Nat.iterate XorCollatz.T (instHMul.hMul 4 k) (XorCollatz.A k)) (XorCollatz.Phi (XorCollatz.D k)))     (And (Eq (Nat.iterate XorCollatz.S (instHMul.hMul 2 k) (XorCollatz.A k)) (XorCollatz.Phi (XorCollatz.D k)))       (Eq (XorCollatz.Phi (XorCollatz.D k)) (instHMul.hMul 6 (XorCollatz.eval16 (XorCollatz.D k)))))",
+      "XorCollatz.alternating_at_4k_sub_one": "∀ {k : Nat},   instLENat.le 1 k →     Eq (Nat.iterate XorCollatz.T (instHSub.hSub (instHMul.hMul 4 k) 1) (XorCollatz.A k))       (instHMul.hMul 2 (XorCollatz.Phi (XorCollatz.D k)))",
+      "XorCollatz.X_add_one_pow_two_pow": "∀ (j : Nat),   Eq (instHPow.hPow (instHAdd.hAdd Polynomial.X 1) (instHPow.hPow 2 j))     (instHAdd.hAdd (instHPow.hPow Polynomial.X (instHPow.hPow 2 j)) 1)",
+      "XorCollatz.D_two_pow": "∀ {j : Nat},   instLENat.le 1 j →     Eq (XorCollatz.D (instHPow.hPow 2 j)) (instHPow.hPow Polynomial.X (instHSub.hSub (instHPow.hPow 2 j) 1))",
+      "XorCollatz.Phi_D_two_pow": "∀ {j : Nat},   instLENat.le 1 j →     Eq (XorCollatz.Phi (XorCollatz.D (instHPow.hPow 2 j)))       (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 (instHPow.hPow 2 j)) 3)))",
+      "XorCollatz.alternating_two_pow_peak_and_three": "∀ {j : Nat},   instLENat.le 1 j →     have k := instHPow.hPow 2 j;     And       (Eq (Nat.iterate XorCollatz.T (instHSub.hSub (instHMul.hMul 4 k) 1) (XorCollatz.A k))         (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 k) 2))))       (And         (Eq (Nat.iterate XorCollatz.T (instHMul.hMul 4 k) (XorCollatz.A k))           (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 k) 3))))         (Eq (Nat.iterate XorCollatz.T (instHSub.hSub (instHMul.hMul 8 k) 3) (XorCollatz.A k)) 3))",
+      "XorCollatz.alternating_step1_in11": "∀ {k : Nat},   instLENat.le 1 k →     And (XorCollatz.in11Regime (XorCollatz.T (XorCollatz.A k)))       (Eq (XorCollatz.bitLen (XorCollatz.T (XorCollatz.A k))) (instHAdd.hAdd (instHMul.hMul 2 k) 1))",
+      "XorCollatz.alternating_bitLen_climb": "∀ {k : Nat},   instLENat.le 1 k →     ∀ (s : Nat),       instLTNat.lt s (instHMul.hMul 2 k) →         And (Eq (instHMod.hMod (Nat.iterate XorCollatz.T (instHMul.hMul 2 s) (XorCollatz.A k)) 2) 1)           (And             (Eq (instHMod.hMod (Nat.iterate XorCollatz.T (instHAdd.hAdd (instHMul.hMul 2 s) 1) (XorCollatz.A k)) 2) 0)             (And               (Eq (XorCollatz.bitLen (Nat.iterate XorCollatz.T (instHAdd.hAdd (instHMul.hMul 2 s) 1) (XorCollatz.A k)))                 (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 k) 1) s))               (Eq (XorCollatz.bitLen (Nat.iterate XorCollatz.T (instHAdd.hAdd (instHMul.hMul 2 s) 2) (XorCollatz.A k)))                 (instHAdd.hAdd (instHMul.hMul 2 k) s))))",
+      "XorCollatz.alternating_two_pow_strict_peak_and_first_hit": "∀ {j : Nat},   instLENat.le 1 j →     have k := instHPow.hPow 2 j;     And       (∀ (t : Nat),         Ne t (instHSub.hSub (instHMul.hMul 4 k) 1) →           instLTNat.lt (Nat.iterate XorCollatz.T t (XorCollatz.A k))             (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 k) 2))))       (∀ (t : Nat),         instLTNat.lt t (instHSub.hSub (instHMul.hMul 8 k) 3) → Ne (Nat.iterate XorCollatz.T t (XorCollatz.A k)) 3)",
+      "XorCollatz.alternating_peak_ratio_eq": "∀ {k : Nat},   instLENat.le 1 k →     Eq       (instHDiv.hDiv (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 k) 2)))         (instHPow.hPow (XorCollatz.A k).cast 2))       (instHDiv.hDiv (27 / 4) (instHPow.hPow (instHSub.hSub 1 (instHPow.hPow (1 / 2) (instHMul.hMul 2 k))) 2))",
+      "XorCollatz.alternating_peak_ratio_tendsto": "Filter.Tendsto   (fun j =>     instHDiv.hDiv (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 (instHPow.hPow 2 j)) 2)))       (instHPow.hPow (XorCollatz.A (instHPow.hPow 2 j)).cast 2))   Filter.atTop (nhds (27 / 4))",
+      "XorCollatz.alternating_j0_exception": "And (Eq (XorCollatz.A 1) 1)   (And (Eq (XorCollatz.T 1) 6)     (And (Eq (Nat.iterate XorCollatz.T 2 1) 3)       (And (∀ (t : Nat), instLENat.le t 2 → instLENat.le (Nat.iterate XorCollatz.T t 1) 6)         (And (Ne 2 (instHSub.hSub (instHMul.hMul 8 1) 3))           (Ne 6 (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 1) 2))))))))",
+      "XorCollatz.theorem4_alternating": "And   (∀ (k : Nat),     And (Eq (Nat.iterate XorCollatz.T (instHMul.hMul 4 k) (XorCollatz.A k)) (XorCollatz.Phi (XorCollatz.D k)))       (And (Eq (Nat.iterate XorCollatz.S (instHMul.hMul 2 k) (XorCollatz.A k)) (XorCollatz.Phi (XorCollatz.D k)))         (Eq (XorCollatz.Phi (XorCollatz.D k)) (instHMul.hMul 6 (XorCollatz.eval16 (XorCollatz.D k))))))   (And     (∀ (P : Polynomial (ZMod 2)),       Eq (XorCollatz.g (XorCollatz.h (XorCollatz.Phi P)))         (XorCollatz.Phi (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd Polynomial.X 1) P) 1)))     (And       (∀ (j : Nat),         instLENat.le 1 j →           have k := instHPow.hPow 2 j;           And             (Eq (Nat.iterate XorCollatz.T (instHSub.hSub (instHMul.hMul 4 k) 1) (XorCollatz.A k))               (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 k) 2))))             (And (Eq (Nat.iterate XorCollatz.T (instHSub.hSub (instHMul.hMul 8 k) 3) (XorCollatz.A k)) 3)               (And                 (∀ (t : Nat),                   Ne t (instHSub.hSub (instHMul.hMul 4 k) 1) →                     instLTNat.lt (Nat.iterate XorCollatz.T t (XorCollatz.A k))                       (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 k) 2))))                 (∀ (t : Nat),                   instLTNat.lt t (instHSub.hSub (instHMul.hMul 8 k) 3) →                     Ne (Nat.iterate XorCollatz.T t (XorCollatz.A k)) 3))))       (And         (Filter.Tendsto           (fun j =>             instHDiv.hDiv (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 (instHPow.hPow 2 j)) 2)))               (instHPow.hPow (XorCollatz.A (instHPow.hPow 2 j)).cast 2))           Filter.atTop (nhds (27 / 4)))         (And (Eq (XorCollatz.A 1) 1) (And (Eq (XorCollatz.T 1) 6) (Eq (Nat.iterate XorCollatz.T 2 1) 3))))))",
+      "XorCollatz.Ttilde_even": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 0 → Eq (XorCollatz.Ttilde n) (instHDiv.hDiv n 2)",
+      "XorCollatz.Ttilde_odd": "∀ {n : Nat},   Eq (instHMod.hMod n 2) 1 → Eq (XorCollatz.Ttilde n) (instHAdd.hAdd (instHXorOfXorOp.hXor n (instHMul.hMul 2 n)) 1)",
+      "XorCollatz.Stilde_odd": "∀ {n : Nat},   Eq (instHMod.hMod n 2) 1 →     Eq (XorCollatz.Stilde n) (instHDiv.hDiv (instHAdd.hAdd (instHXorOfXorOp.hXor n (instHMul.hMul 2 n)) 1) 2)",
+      "XorCollatz.Ttilde_pos": "∀ {n : Nat}, instLENat.le 1 n → instLENat.le 1 (XorCollatz.Ttilde n)",
+      "XorCollatz.Ttilde_iterate_pos": "∀ {n : Nat}, instLENat.le 1 n → ∀ (t : Nat), instLENat.le 1 (Nat.iterate XorCollatz.Ttilde t n)",
+      "XorCollatz.xor_two_mul_odd_of_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → Eq (instHMod.hMod (instHXorOfXorOp.hXor n (instHMul.hMul 2 n)) 2) 1",
+      "XorCollatz.Ttilde_even_of_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → Eq (instHMod.hMod (XorCollatz.Ttilde n) 2) 0",
+      "XorCollatz.Ttilde_two_of_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → Eq (XorCollatz.Ttilde (XorCollatz.Ttilde n)) (XorCollatz.Stilde n)",
+      "XorCollatz.Ttilde_one": "Eq (XorCollatz.Ttilde 1) 4",
+      "XorCollatz.Ttilde_four": "Eq (XorCollatz.Ttilde 4) 2",
+      "XorCollatz.Ttilde_two": "Eq (XorCollatz.Ttilde 2) 1",
+      "XorCollatz.Ttilde_three": "Eq (XorCollatz.Ttilde 3) 6",
+      "XorCollatz.Ttilde_six": "Eq (XorCollatz.Ttilde 6) 3",
+      "XorCollatz.Ttilde_iterate_loop1": "∀ {x : Nat}, XorCollatz.InSwappedLoop1 x → ∀ (t : Nat), XorCollatz.InSwappedLoop1 (Nat.iterate XorCollatz.Ttilde t x)",
+      "XorCollatz.Ttilde_iterate_loop3": "∀ {x : Nat}, XorCollatz.InSwappedLoop3 x → ∀ (t : Nat), XorCollatz.InSwappedLoop3 (Nat.iterate XorCollatz.Ttilde t x)",
+      "XorCollatz.Ttilde_iterate_pow_two": "∀ (m k : Nat),   instLENat.le k m → Eq (Nat.iterate XorCollatz.Ttilde k (instHPow.hPow 2 m)) (instHPow.hPow 2 (instHSub.hSub m k))",
+      "XorCollatz.Ttilde_iterate_pow_two_odd_eq_one": "∀ (m t : Nat),   Eq (instHMod.hMod (Nat.iterate XorCollatz.Ttilde t (instHPow.hPow 2 m)) 2) 1 →     Eq (Nat.iterate XorCollatz.Ttilde t (instHPow.hPow 2 m)) 1",
+      "XorCollatz.Ttilde_odd_bounds": "∀ {n : Nat},   instLENat.le 1 n →     Eq (instHMod.hMod n 2) 1 →       And (instLENat.le (instHPow.hPow 2 (XorCollatz.bitLen n)) (instHXorOfXorOp.hXor n (instHMul.hMul 2 n)))         (And           (instLTNat.lt (instHXorOfXorOp.hXor n (instHMul.hMul 2 n))             (instHPow.hPow 2 (instHAdd.hAdd (XorCollatz.bitLen n) 1)))           (And (instLENat.le (instHAdd.hAdd (instHPow.hPow 2 (XorCollatz.bitLen n)) 1) (XorCollatz.Ttilde n))             (instLENat.le (XorCollatz.Ttilde n) (instHPow.hPow 2 (instHAdd.hAdd (XorCollatz.bitLen n) 1)))))",
+      "XorCollatz.Ttilde_odd_dichotomy": "∀ {n : Nat},   instLENat.le 1 n →     Eq (instHMod.hMod n 2) 1 →       Or (Eq (XorCollatz.Ttilde n) (instHPow.hPow 2 (instHAdd.hAdd (XorCollatz.bitLen n) 1)))         (instLENat.le (XorCollatz.bitLen (XorCollatz.Ttilde (XorCollatz.Ttilde n))) (XorCollatz.bitLen n))",
+      "XorCollatz.swapped_odd_bitLen_bound": "∀ (t n : Nat),   instLENat.le 1 n →     And       (Eq (instHMod.hMod (Nat.iterate XorCollatz.Ttilde t n) 2) 1 →         instLENat.le (XorCollatz.bitLen (Nat.iterate XorCollatz.Ttilde t n)) (XorCollatz.bitLen n))       (Eq (instHMod.hMod n 2) 0 →         Eq (instHMod.hMod (Nat.iterate XorCollatz.Ttilde t n) 2) 1 →           instLTNat.lt (XorCollatz.bitLen (Nat.iterate XorCollatz.Ttilde t n)) (XorCollatz.bitLen n))",
+      "XorCollatz.swapped_odd_bitLen_nonincreasing": "∀ {n t₁ t₂ : Nat},   instLENat.le 1 n →     instLENat.le t₁ t₂ →       Eq (instHMod.hMod (Nat.iterate XorCollatz.Ttilde t₂ n) 2) 1 →         instLENat.le (XorCollatz.bitLen (Nat.iterate XorCollatz.Ttilde t₂ n))           (XorCollatz.bitLen (Nat.iterate XorCollatz.Ttilde t₁ n))",
+      "XorCollatz.testBit_two_mul_succ": "∀ (n i : Nat), Eq ((instHMul.hMul 2 n).testBit (instHAdd.hAdd i 1)) (n.testBit i)",
+      "XorCollatz.mod_four_eq_three_of_Stilde_odd": "∀ {n : Nat}, Eq (instHMod.hMod n 2) 1 → Eq (instHMod.hMod (XorCollatz.Stilde n) 2) 1 → Eq (instHMod.hMod n 4) 3",
+      "XorCollatz.Stilde_testBit_of_mod_four": "∀ {n : Nat},   Eq (instHMod.hMod n 4) 3 →     ∀ (r : Nat),       instLENat.le 1 r → Eq ((XorCollatz.Stilde n).testBit r) ((n.testBit r).xor (n.testBit (instHAdd.hAdd r 1)))",
+      "XorCollatz.swapped_strict_bitLen_drop": "∀ {n : Nat},   instLENat.le 1 n →     Eq (instHMod.hMod n 2) 1 →       instLENat.le 3 (XorCollatz.bitLen n) →         Exists fun t => instLTNat.lt (XorCollatz.bitLen (Nat.iterate XorCollatz.Ttilde t n)) (XorCollatz.bitLen n)",
+      "XorCollatz.swapped_reaches_one_or_three": "∀ (n : Nat),   instLENat.le 1 n →     Exists fun t => Or (Eq (Nat.iterate XorCollatz.Ttilde t n) 1) (Eq (Nat.iterate XorCollatz.Ttilde t n) 3)",
+      "XorCollatz.swapped_cycle_classification": "∀ {x p : Nat},   instLENat.le 1 x →     instLENat.le 1 p →       Eq (Nat.iterate XorCollatz.Ttilde p x) x → Or (XorCollatz.InSwappedLoop1 x) (XorCollatz.InSwappedLoop3 x)",
+      "XorCollatz.theorem5_swapped": "And   (∀ (n t₁ t₂ : Nat),     instLENat.le 1 n →       instLENat.le t₁ t₂ →         Eq (instHMod.hMod (Nat.iterate XorCollatz.Ttilde t₂ n) 2) 1 →           instLENat.le (XorCollatz.bitLen (Nat.iterate XorCollatz.Ttilde t₂ n))             (XorCollatz.bitLen (Nat.iterate XorCollatz.Ttilde t₁ n)))   (And     (∀ (n : Nat),       instLENat.le 1 n →         Exists fun t =>           Or (XorCollatz.InSwappedLoop1 (Nat.iterate XorCollatz.Ttilde t n))             (XorCollatz.InSwappedLoop3 (Nat.iterate XorCollatz.Ttilde t n)))     (∀ (x p : Nat),       instLENat.le 1 x →         instLENat.le 1 p →           Eq (Nat.iterate XorCollatz.Ttilde p x) x → Or (XorCollatz.InSwappedLoop1 x) (XorCollatz.InSwappedLoop3 x)))",
+      "XorCollatz.mod_two_pow_succ": "∀ (n k : Nat),   Eq (instHMod.hMod n (instHPow.hPow 2 (instHAdd.hAdd k 1)))     (instHAdd.hAdd (instHMod.hMod n (instHPow.hPow 2 k))       (instHMul.hMul (ite (Eq (n.testBit k) Bool.true) 1 0) (instHPow.hPow 2 k)))",
+      "XorCollatz.add3_mod_invariant": "∀ (a k : Nat),   Eq     (instHAdd.hAdd       (instHAdd.hAdd (instHMod.hMod a (instHPow.hPow 2 k)) (instHMod.hMod (instHMul.hMul 2 a) (instHPow.hPow 2 k))) 1)     (instHAdd.hAdd (instHMod.hMod (instHAdd.hAdd (instHMul.hMul 3 a) 1) (instHPow.hPow 2 k))       (instHMul.hMul (ite (Eq (XorCollatz.add3Carry a k) Bool.true) 1 0) (instHPow.hPow 2 k)))",
+      "XorCollatz.testBit_three_mul_add_one": "∀ (a k : Nat),   Eq ((instHAdd.hAdd (instHMul.hMul 3 a) 1).testBit k)     (((a.testBit k).xor ((instHMul.hMul 2 a).testBit k)).xor (XorCollatz.add3Carry a k))",
+      "XorCollatz.testBit_h": "∀ (a k : Nat), Eq ((XorCollatz.h a).testBit k) ((a.testBit k).xor (XorCollatz.add3Carry a k))",
+      "XorCollatz.add3Carry_one": "∀ (a : Nat), Eq (XorCollatz.add3Carry a 1) (a.testBit 0)",
+      "XorCollatz.add3Carry_succ_succ": "∀ (a k : Nat),   Eq (XorCollatz.add3Carry a (instHAdd.hAdd k 2))     (XorCollatz.maj (a.testBit (instHAdd.hAdd k 1)) (a.testBit k) (XorCollatz.add3Carry a (instHAdd.hAdd k 1)))",
+      "XorCollatz.testBit_succ_eq_xor_S": "∀ (a k : Nat),   Eq (a.testBit (instHAdd.hAdd k 1))     (((XorCollatz.S a).testBit k).xor ((a.testBit 0).and (XorCollatz.add3Carry a (instHAdd.hAdd k 1))))",
+      "XorCollatz.add3Carry_eq_false_of_lt": "∀ {a k : Nat},   instLTNat.lt (instHAdd.hAdd (instHMul.hMul 3 a) 1) (instHPow.hPow 2 k) → Eq (XorCollatz.add3Carry a k) Bool.false",
+      "XorCollatz.packBits_lt": "∀ (L : Nat) (f : Nat → Bool), instLTNat.lt (XorCollatz.packBits L f) (instHPow.hPow 2 L)",
+      "XorCollatz.testBit_packBits": "∀ (L : Nat) (f : Nat → Bool) (i : Nat),   Eq ((XorCollatz.packBits L f).testBit i) (ite (instLTNat.lt i L) (f i) Bool.false)",
+      "XorCollatz.packBits_eq_zero_iff": "∀ (L : Nat) (f : Nat → Bool), Iff (Eq (XorCollatz.packBits L f) 0) (∀ (i : Nat), instLTNat.lt i L → Eq (f i) Bool.false)",
+      "XorCollatz.popcountBits_packBits": "∀ (L : Nat) (f : Nat → Bool),   Eq (XorCollatz.popcountBits L (XorCollatz.packBits L f)) ((Finset.range L).sum fun i => ite (Eq (f i) Bool.true) 1 0)",
+      "XorCollatz.testBit_rotR": "∀ {L v : Nat},   instLENat.le 1 L →     instLTNat.lt v (instHPow.hPow 2 L) →       ∀ (i : Nat),         Eq ((XorCollatz.rotR L v).testBit i)           (ite (instLTNat.lt i L) (v.testBit (instHMod.hMod (instHAdd.hAdd i 1) L)) Bool.false)",
+      "XorCollatz.stepCol_zero": "∀ (L pat : Nat), Eq (XorCollatz.stepCol L pat { fst := 0, snd := 0 }) { fst := 0, snd := 0 }",
+      "XorCollatz.stepCol_iterate_zero": "∀ (L pat k : Nat), Eq (Nat.iterate (XorCollatz.stepCol L pat) k { fst := 0, snd := 0 }) { fst := 0, snd := 0 }",
+      "XorCollatz.cyclePat_lt": "∀ (x L : Nat), instLTNat.lt (XorCollatz.cyclePat x L) (instHPow.hPow 2 L)",
+      "XorCollatz.popcountBits_cyclePat": "∀ (x L : Nat), Eq (XorCollatz.popcountBits L (XorCollatz.cyclePat x L)) (XorCollatz.shortcutOddSteps x L)",
+      "XorCollatz.cycleCol_zero": "∀ (x L : Nat),   Eq { fst := XorCollatz.cycleColX x L 0, snd := XorCollatz.cycleColC x L 0 }     { fst := XorCollatz.cyclePat x L, snd := XorCollatz.cyclePat x L }",
+      "XorCollatz.stepCol_cycleCol": "∀ {x L : Nat},   instLENat.le 1 L →     Eq (Nat.iterate XorCollatz.S L x) x →       ∀ (k : Nat),         Eq           (XorCollatz.stepCol L (XorCollatz.cyclePat x L)             { fst := XorCollatz.cycleColX x L k, snd := XorCollatz.cycleColC x L k })           { fst := XorCollatz.cycleColX x L (instHAdd.hAdd k 1), snd := XorCollatz.cycleColC x L (instHAdd.hAdd k 1) }",
+      "XorCollatz.stepCol_iterate_cycleCol": "∀ {x L : Nat},   instLENat.le 1 L →     Eq (Nat.iterate XorCollatz.S L x) x →       ∀ (k : Nat),         Eq           (Nat.iterate (XorCollatz.stepCol L (XorCollatz.cyclePat x L)) k             { fst := XorCollatz.cyclePat x L, snd := XorCollatz.cyclePat x L })           { fst := XorCollatz.cycleColX x L k, snd := XorCollatz.cycleColC x L k }",
+      "XorCollatz.cycle_reaches_zero_col": "∀ {x L : Nat},   instLENat.le 1 L →     Eq (Nat.iterate XorCollatz.S L x) x →       Exists fun K =>         Eq           (Nat.iterate (XorCollatz.stepCol L (XorCollatz.cyclePat x L)) K             { fst := XorCollatz.cyclePat x L, snd := XorCollatz.cyclePat x L })           { fst := 0, snd := 0 }",
+      "XorCollatz.cyclePat_shift": "∀ {x L : Nat},   instLENat.le 1 L →     Eq (Nat.iterate XorCollatz.S L x) x →       ∀ (r : Nat),         Eq (XorCollatz.cyclePat (Nat.iterate XorCollatz.S r x) L)           (Nat.iterate (XorCollatz.rotR L) r (XorCollatz.cyclePat x L))",
+      "XorCollatz.stepCol_never_zero_of_loop": "∀ {L pat k₁ k₂ : Nat},   instLTNat.lt k₁ k₂ →     Eq (Nat.iterate (XorCollatz.stepCol L pat) k₁ { fst := pat, snd := pat })         (Nat.iterate (XorCollatz.stepCol L pat) k₂ { fst := pat, snd := pat }) →       (∀ (k : Nat),           instLTNat.lt k k₂ →             Ne (Nat.iterate (XorCollatz.stepCol L pat) k { fst := pat, snd := pat }) { fst := 0, snd := 0 }) →         ∀ (k : Nat), Ne (Nat.iterate (XorCollatz.stepCol L pat) k { fst := pat, snd := pat }) { fst := 0, snd := 0 }",
+      "XorCollatz.eq_reconstruct_of_zero_col": "∀ {x L K : Nat},   instLENat.le 1 L →     Eq (Nat.iterate XorCollatz.S L x) x →       Eq           (Nat.iterate (XorCollatz.stepCol L (XorCollatz.cyclePat x L)) K             { fst := XorCollatz.cyclePat x L, snd := XorCollatz.cyclePat x L })           { fst := 0, snd := 0 } →         Eq x           (XorCollatz.packBits K fun k =>             (Nat.iterate (XorCollatz.stepCol L (XorCollatz.cyclePat x L)) k                     { fst := XorCollatz.cyclePat x L, snd := XorCollatz.cyclePat x L }).fst.testBit               0)",
+      "XorCollatz.stepColNonzero_sound": "∀ {L pat : Nat} {st st' : Prod Nat Nat},   Eq (XorCollatz.stepColNonzero L pat st) (Option.some st') →     And (Ne st { fst := 0, snd := 0 }) (Eq st' (XorCollatz.stepCol L pat st))",
+      "XorCollatz.runColPow2_sound": "∀ (L pat d : Nat) (st st' : Prod Nat Nat),   Eq (XorCollatz.runColPow2 L pat d st) (Option.some st') →     And       (∀ (j : Nat),         instLTNat.lt j (instHPow.hPow 2 d) → Ne (Nat.iterate (XorCollatz.stepCol L pat) j st) { fst := 0, snd := 0 })       (Eq st' (Nat.iterate (XorCollatz.stepCol L pat) (instHPow.hPow 2 d) st))",
+      "XorCollatz.runColAux_sound": "∀ (L pat fuel d n : Nat) (st st' : Prod Nat Nat),   instLTNat.lt n (instHPow.hPow 2 fuel) →     Eq (XorCollatz.runColAux L pat fuel d n st) (Option.some st') →       And         (∀ (j : Nat),           instLTNat.lt j (instHMul.hMul n (instHPow.hPow 2 d)) →             Ne (Nat.iterate (XorCollatz.stepCol L pat) j st) { fst := 0, snd := 0 })         (Eq st' (Nat.iterate (XorCollatz.stepCol L pat) (instHMul.hMul n (instHPow.hPow 2 d)) st))",
+      "XorCollatz.checkWitness_sound": "∀ {L pat k1 k2 : Nat},   Eq (XorCollatz.checkWitness L pat k1 k2) Bool.true →     ∀ (k : Nat), Ne (Nat.iterate (XorCollatz.stepCol L pat) k { fst := pat, snd := pat }) { fst := 0, snd := 0 }",
+      "XorCollatz.minRotGo_spec": "∀ (L pat rem r cur bestP bestR : Nat),   Eq cur (Nat.iterate (XorCollatz.rotR L) r pat) →     Eq bestP (Nat.iterate (XorCollatz.rotR L) bestR pat) →       Eq (XorCollatz.minRotGo L rem r cur bestP bestR).fst         (Nat.iterate (XorCollatz.rotR L) (XorCollatz.minRotGo L rem r cur bestP bestR).snd pat)",
+      "XorCollatz.minRot_spec": "∀ (L pat : Nat), Eq (XorCollatz.minRot L pat).fst (Nat.iterate (XorCollatz.rotR L) (XorCollatz.minRot L pat).snd pat)",
+      "XorCollatz.checkBalancedPow2_sound": "∀ (L alt : Nat) (wits : List (Prod Nat (Prod Nat Nat))) (d start : Nat),   Eq (XorCollatz.checkBalancedPow2 L alt wits d start) Bool.true →     ∀ (pat : Nat),       instLENat.le start pat →         instLTNat.lt pat (instHAdd.hAdd start (instHPow.hPow 2 d)) →           Eq (XorCollatz.popcountBits L pat) (instHDiv.hDiv L 2) →             Or (Eq (XorCollatz.minRot L pat).fst alt)               (Exists fun w => And (List.instMembership.mem wits w) (Eq w.fst (XorCollatz.minRot L pat).fst))",
+      "XorCollatz.reconstruct3_eq_packBits": "∀ (L alt : Nat),   Eq (XorCollatz.reconstruct3 L alt)     (XorCollatz.packBits 3 fun k => (Nat.iterate (XorCollatz.stepCol L alt) k { fst := alt, snd := alt }).fst.testBit 0)",
+      "XorCollatz.S_iterate_in_three_six": "∀ {x : Nat},   Or (Eq x 3) (Eq x 6) → ∀ (t : Nat), Or (Eq (Nat.iterate XorCollatz.S t x) 3) (Eq (Nat.iterate XorCollatz.S t x) 6)",
+      "XorCollatz.checkLevel_sound": "∀ {L alt : Nat} {wits : List (Prod Nat (Prod Nat Nat))},   instLENat.le 1 L →     Eq (XorCollatz.checkLevel L alt wits) Bool.true → ∀ {x : Nat}, XorCollatz.IsShortcutCycle x L → Or (Eq x 3) (Eq x 6)",
+      "XorCollatz.level2_ok": "Eq (XorCollatz.checkLevel 2 1 XorCollatz.witnesses2) Bool.true",
+      "XorCollatz.level4_ok": "Eq (XorCollatz.checkLevel 4 5 XorCollatz.witnesses4) Bool.true",
+      "XorCollatz.level6_ok": "Eq (XorCollatz.checkLevel 6 21 XorCollatz.witnesses6) Bool.true",
+      "XorCollatz.level8_ok": "Eq (XorCollatz.checkLevel 8 85 XorCollatz.witnesses8) Bool.true",
+      "XorCollatz.level10_ok": "Eq (XorCollatz.checkLevel 10 341 XorCollatz.witnesses10) Bool.true",
+      "XorCollatz.level12_ok": "Eq (XorCollatz.checkLevel 12 1365 XorCollatz.witnesses12) Bool.true",
+      "XorCollatz.no_nontrivial_shortcut_cycle_le_12": "∀ {x L : Nat}, XorCollatz.IsShortcutCycle x L → instLENat.le L 12 → Or (Eq x 3) (Eq x 6)",
+      "XorCollatz.no_nontrivial_cycle_le_18": "∀ {x p : Nat}, XorCollatz.IsCycle x p → instLENat.le p 18 → XorCollatz.InTrivialLoop x",
+      "XorCollatz.example_25": "And (Eq (instHAdd.hAdd (instHMul.hMul 3 25) 1) 76)   (And (Eq (instHMul.hMul 2 25) 50) (And (Eq (XorCollatz.h 25) 126) (Eq (XorCollatz.T 25) 126)))",
+      "XorCollatz.table1_odd_steps": "And (Eq (XorCollatz.h 5) 26) (And (Eq (XorCollatz.h 13) 50) (And (Eq (XorCollatz.h 25) 126) (Eq (XorCollatz.h 63) 192)))",
+      "XorCollatz.orbit5_values": "And (Eq (Nat.iterate XorCollatz.T 0 5) 5)   (And (Eq (Nat.iterate XorCollatz.T 1 5) 26)     (And (Eq (Nat.iterate XorCollatz.T 2 5) 13)       (And (Eq (Nat.iterate XorCollatz.T 3 5) 50)         (And (Eq (Nat.iterate XorCollatz.T 4 5) 25)           (And (Eq (Nat.iterate XorCollatz.T 5 5) 126)             (And (Eq (Nat.iterate XorCollatz.T 6 5) 63)               (And (Eq (Nat.iterate XorCollatz.T 7 5) 192)                 (And (Eq (Nat.iterate XorCollatz.T 8 5) 96)                   (And (Eq (Nat.iterate XorCollatz.T 9 5) 48)                     (And (Eq (Nat.iterate XorCollatz.T 10 5) 24)                       (And (Eq (Nat.iterate XorCollatz.T 11 5) 12)                         (And (Eq (Nat.iterate XorCollatz.T 12 5) 6) (Eq (Nat.iterate XorCollatz.T 13 5) 3)))))))))))))",
+      "XorCollatz.orbit5_summary": "And (Eq (Nat.iterate XorCollatz.T 11 5) 12)   (And (∀ (t : Nat), instLTNat.lt t 11 → Not (XorCollatz.InTrivialLoop (Nat.iterate XorCollatz.T t 5)))     (And (Eq (Nat.iterate XorCollatz.T 13 5) 3)       (And (∀ (t : Nat), instLTNat.lt t 13 → Ne (Nat.iterate XorCollatz.T t 5) 3)         (And (Eq (XorCollatz.oddSteps 5 13) 4)           (And (Eq (XorCollatz.evenSteps 5 13) 9)             (And (Eq (Nat.iterate XorCollatz.T 7 5) 192)               (∀ (t : Nat), instLENat.le (Nat.iterate XorCollatz.T t 5) 192)))))))",
+      "XorCollatz.section1_python_box": "And (Eq (XorCollatz.T 3) 12)   (And (Eq (XorCollatz.T 12) 6)     (And (Eq (XorCollatz.T 6) 3)       (And (Eq (XorCollatz.T 25) 126)         (And (Eq (Nat.iterate XorCollatz.T 13 5) 3)           (Eq (Nat.iterate XorCollatz.T 17 (instHSub.hSub (instHPow.hPow 2 16) 1)) 3)))))",
+      "XorCollatz.oddSteps_add": "∀ (x a b : Nat),   Eq (XorCollatz.oddSteps x (instHAdd.hAdd a b))     (instHAdd.hAdd (XorCollatz.oddSteps x a) (XorCollatz.oddSteps (Nat.iterate XorCollatz.T a x) b))",
+      "XorCollatz.stepTrack_eq": "∀ (x o : Nat),   Eq (XorCollatz.stepTrack { fst := x, snd := o })     { fst := XorCollatz.T x, snd := instHAdd.hAdd o (ite (Eq (instHMod.hMod x 2) 1) 1 0) }",
+      "XorCollatz.runTrackPow2_eq": "∀ (d x o : Nat),   Eq (XorCollatz.runTrackPow2 d { fst := x, snd := o })     { fst := Nat.iterate XorCollatz.T (instHPow.hPow 2 d) x,       snd := instHAdd.hAdd o (XorCollatz.oddSteps x (instHPow.hPow 2 d)) }",
+      "XorCollatz.runTrackAux_eq": "∀ (fuel d n x o : Nat),   instLTNat.lt n (instHPow.hPow 2 fuel) →     Eq (XorCollatz.runTrackAux fuel d n { fst := x, snd := o })       { fst := Nat.iterate XorCollatz.T (instHMul.hMul n (instHPow.hPow 2 d)) x,         snd := instHAdd.hAdd o (XorCollatz.oddSteps x (instHMul.hMul n (instHPow.hPow 2 d))) }",
+      "XorCollatz.runTrack_eq": "∀ {n : Nat},   instLTNat.lt n 1024 →     ∀ (x : Nat), Eq (XorCollatz.runTrack n x) { fst := Nat.iterate XorCollatz.T n x, snd := XorCollatz.oddSteps x n }",
+      "XorCollatz.benchmark_179477": "And (Eq (Nat.iterate XorCollatz.T 40 179477) 4231065648)   (And (Eq (Nat.iterate XorCollatz.T 143 179477) 12)     (And (Eq (Nat.iterate XorCollatz.T 145 179477) 3) (Eq (XorCollatz.oddSteps 179477 143) 43)))",
+      "XorCollatz.benchmark_87381": "And (Eq (XorCollatz.A 9) 87381)   (And (Eq (Nat.iterate XorCollatz.T 74 87381) 68719476732)     (And (Eq (Nat.iterate XorCollatz.T 109 87381) 12) (Eq (Nat.iterate XorCollatz.T 111 87381) 3)))",
+      "XorCollatz.benchmark_764837": "And (Eq (Nat.iterate XorCollatz.T 38 764837) 67712054028)   (And (Eq (Nat.iterate XorCollatz.T 157 764837) 12)     (And (Eq (Nat.iterate XorCollatz.T 159 764837) 3) (Eq (XorCollatz.oddSteps 764837 157) 47)))",
+      "XorCollatz.mutation1_no_carries_trivial": "And   (∀ (n : Nat),     Eq (instHXorOfXorOp.hXor (instHXorOfXorOp.hXor (instHMul.hMul 2 n) (instHAdd.hAdd n 1)) (instHMul.hMul 2 n))       (instHAdd.hAdd n 1))   (And (Ne (instHXorOfXorOp.hXor (instHXorOfXorOp.hXor (instHMul.hMul 2 3) (instHAdd.hAdd 3 1)) (instHMul.hMul 2 3)) 12)     (Ne (instHXorOfXorOp.hXor (instHXorOfXorOp.hXor (instHMul.hMul 2 25) (instHAdd.hAdd 25 1)) (instHMul.hMul 2 25))       126))",
+      "XorCollatz.mutation2_alternating_k1_exception": "And (Eq (XorCollatz.A 1) 1)   (And (Eq (Nat.iterate XorCollatz.T 2 1) 3)     (And (Ne 2 (instHSub.hSub (instHMul.hMul 8 1) 3))       (And (Eq (XorCollatz.T 1) 6) (Ne 6 (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 1) 2)))))))",
+      "XorCollatz.mutation3_outside_11Regime_fails_walk": "And (Not (XorCollatz.in11Regime 9))   (And (Eq (XorCollatz.h 9) 14)     (And (Eq (XorCollatz.bitLen 9) 4)       (And (Eq (XorCollatz.bitLen (XorCollatz.h 9)) 4)         (Ne (XorCollatz.bitLen (XorCollatz.h 9)) (instHAdd.hAdd (XorCollatz.bitLen 9) 2)))))",
+      "XorCollatz.mutation4_swapped_two_disjoint_loops": "And (Eq (Nat.iterate XorCollatz.Ttilde 3 1) 1)   (And (Eq (Nat.iterate XorCollatz.Ttilde 2 3) 3) (∀ (t : Nat), Ne (Nat.iterate XorCollatz.Ttilde t 1) 3))",
+      "XorCollatz.descendStep_inv": "∀ {target x0 x : Nat},   instLENat.le 1 target →     XorCollatz.DescInv target x0 x → XorCollatz.DescInv target x0 (XorCollatz.descendStep target x)",
+      "XorCollatz.descendPow2_inv": "∀ (target x0 : Nat),   instLENat.le 1 target →     ∀ (d x : Nat), XorCollatz.DescInv target x0 x → XorCollatz.DescInv target x0 (XorCollatz.descendPow2 target d x)",
+      "XorCollatz.descendPow2_sound": "∀ {target d : Nat},   instLENat.le 1 target →     Eq (XorCollatz.descendPow2 target d target) 0 →       Exists fun t => And (instLENat.le 1 t) (instLTNat.lt (Nat.iterate XorCollatz.T t target) target)",
+      "XorCollatz.checkOddPow2_sound": "∀ (fuel d k₀ : Nat),   Eq (XorCollatz.checkOddPow2 fuel d k₀) Bool.true →     ∀ (k : Nat),       instLENat.le k₀ k →         instLTNat.lt k (instHAdd.hAdd k₀ (instHPow.hPow 2 d)) →           Exists fun t =>             And (instLENat.le 1 t)               (instLTNat.lt (Nat.iterate XorCollatz.T t (instHAdd.hAdd (instHMul.hMul 2 k) 1))                 (instHAdd.hAdd (instHMul.hMul 2 k) 1))",
+      "XorCollatz.odd_descent_block_0": "Eq (XorCollatz.checkOddPow2 7 9 2) Bool.true",
+      "XorCollatz.odd_descent_block_1": "Eq (XorCollatz.checkOddPow2 7 9 514) Bool.true",
+      "XorCollatz.odd_descent_block_2": "Eq (XorCollatz.checkOddPow2 7 9 1026) Bool.true",
+      "XorCollatz.odd_descent_block_3": "Eq (XorCollatz.checkOddPow2 7 9 1538) Bool.true",
+      "XorCollatz.odd_descent_block_4": "Eq (XorCollatz.checkOddPow2 7 9 2050) Bool.true",
+      "XorCollatz.odd_descent_block_5": "Eq (XorCollatz.checkOddPow2 7 9 2562) Bool.true",
+      "XorCollatz.odd_descent_block_6": "Eq (XorCollatz.checkOddPow2 7 9 3074) Bool.true",
+      "XorCollatz.odd_descent_block_7": "Eq (XorCollatz.checkOddPow2 7 9 3586) Bool.true",
+      "XorCollatz.odd_descent_block_8": "Eq (XorCollatz.checkOddPow2 7 9 4098) Bool.true",
+      "XorCollatz.odd_descent_block_9": "Eq (XorCollatz.checkOddPow2 7 9 4610) Bool.true",
+      "XorCollatz.odd_descent_le_10000": "∀ {k : Nat},   instLENat.le 2 k →     instLTNat.lt k 5122 →       Exists fun t =>         And (instLENat.le 1 t)           (instLTNat.lt (Nat.iterate XorCollatz.T t (instHAdd.hAdd (instHMul.hMul 2 k) 1))             (instHAdd.hAdd (instHMul.hMul 2 k) 1))",
+      "XorCollatz.all_reach_three_le_10000": "∀ (n : Nat), instLENat.le 1 n → instLENat.le n 10000 → XorCollatz.ReachesThree n",
+      "XorCollatz.all_reach_three_le_1000": "∀ {n : Nat}, instLENat.le 1 n → instLENat.le n 1000 → XorCollatz.ReachesThree n",
+      "XorCollatz.paper_thm1_parity_and_carry": "And (∀ (b a i : Nat), Eq ((XorCollatz.bitDiff b a).testBit i) ((b.testBit i).and (a.testBit i).not))   (And     (∀ (n : Nat),       Eq (instHMod.hMod n 2) 1 →         And (Eq (instHMod.hMod (XorCollatz.h n) 2) 0)           (And             (Eq (XorCollatz.h n)               (instHAdd.hAdd (instHAdd.hAdd n 1)                 (instHMul.hMul 2 (XorCollatz.bitDiff (instHMul.hMul 2 n) (instHAdd.hAdd (instHMul.hMul 3 n) 1)))))             (And               (Eq (XorCollatz.h n)                 (instHAdd.hAdd (instHAdd.hAdd n 1)                   (instHMul.hMul 2                     (instHSub.hSub (instHMul.hMul 2 n)                       (instHAndOfAndOp.hAnd (instHAdd.hAdd (instHMul.hMul 3 n) 1) (instHMul.hMul 2 n))))))               (And                 (instLENat.le                   (instHAdd.hAdd (instHAdd.hAdd n 1)                     (instHPow.hPow 2 (instHAdd.hAdd (XorCollatz.v2 (instHAdd.hAdd n 1)) 1)))                   (XorCollatz.h n))                 (And (instLENat.le (instHAdd.hAdd n 5) (XorCollatz.h n))                   (instLENat.le (XorCollatz.h n) (instHAdd.hAdd (instHMul.hMul 5 n) 1)))))))     (∀ (k : Nat),       instLENat.le 1 k →         And           (∀ (n m : Nat),             Eq (instHMod.hMod n (instHPow.hPow 2 k)) (instHMod.hMod m (instHPow.hPow 2 k)) →               Eq (XorCollatz.parityVec k n) (XorCollatz.parityVec k m))           (And (∀ (n : Nat), Eq (XorCollatz.parityVecZMod k n.cast) (XorCollatz.parityVec k n))             (Function.Bijective (XorCollatz.parityVecZMod k)))))",
+      "XorCollatz.paper_thm2_walk_11_regime": "And   (∀ (x : Nat),     Iff (XorCollatz.in11Regime x)       (And (instLENat.le 3 x)         (And (Eq (x.testBit (instHSub.hSub (XorCollatz.bitLen x) 1)) Bool.true)           (Eq (x.testBit (instHSub.hSub (XorCollatz.bitLen x) 2)) Bool.true))))   (And     (∀ (x : Nat),       XorCollatz.in11Regime x →         And (XorCollatz.in11Regime (XorCollatz.T x))           (And             (Eq (instHMod.hMod x 2) 1 → Eq (XorCollatz.bitLen (XorCollatz.T x)) (instHAdd.hAdd (XorCollatz.bitLen x) 2))             (Eq (instHMod.hMod x 2) 0 →               Eq (XorCollatz.bitLen (XorCollatz.T x)) (instHSub.hSub (XorCollatz.bitLen x) 1))))     (And       (∀ (n : Nat),         instLENat.le 1 n →           Exists fun t =>             And (instLENat.le t (instHSub.hSub (instHMul.hMul 2 (XorCollatz.bitLen n)) 1))               (XorCollatz.in11Regime (Nat.iterate XorCollatz.T t n)))       (And         (∀ (x N : Nat),           XorCollatz.in11Regime x →             Eq (instHSub.hSub (XorCollatz.bitLen (Nat.iterate XorCollatz.T N x)).cast (XorCollatz.bitLen x).cast)               (instHSub.hSub (instHMul.hMul 2 (XorCollatz.oddSteps x N).cast) (XorCollatz.evenSteps x N).cast))         (And           (∀ (x N : Nat),             XorCollatz.in11Regime x →               instLENat.le 1 N →                 Eq (instHSub.hSub (XorCollatz.bitLen (Nat.iterate XorCollatz.T N x)).cast (XorCollatz.bitLen x).cast)                   (instHMul.hMul                     (instHSub.hSub (instHMul.hMul 3 (instHDiv.hDiv (XorCollatz.oddSteps x N).cast N.cast)) 1) N.cast))           (And (Eq (instHSub.hSub (instHMul.hMul 3 (1 / 3)) 1) 0)             (And               (∀ (x p : Nat),                 XorCollatz.IsCycle x p →                   And (XorCollatz.in11Regime x)                     (And (Eq (XorCollatz.evenSteps x p) (instHMul.hMul 2 (XorCollatz.oddSteps x p)))                       (And (Eq p (instHMul.hMul 3 (XorCollatz.oddSteps x p)))                         (And (instLENat.le 1 (XorCollatz.oddSteps x p))                           (Exists fun r =>                             And (instLTNat.lt r p)                               (XorCollatz.IsShortcutCycle (Nat.iterate XorCollatz.T r x)                                 (instHMul.hMul 2 (XorCollatz.oddSteps x p))))))))               (∀ (x L : Nat),                 XorCollatz.IsShortcutCycle x L →                   And (XorCollatz.in11Regime x)                     (And (Eq L (instHMul.hMul 2 (XorCollatz.shortcutOddSteps x L)))                       (Eq (XorCollatz.shortcutEvenSteps x L) (XorCollatz.shortcutOddSteps x L))))))))))",
+      "XorCollatz.paper_prop3_mersenne_collapse": "And   (∀ (m : Nat),     instLENat.le 1 m → Eq (XorCollatz.h (instHSub.hSub (instHPow.hPow 2 m) 1)) (instHMul.hMul 3 (instHPow.hPow 2 m)))   (And     (∀ (m : Nat),       instLENat.le 1 m →         ∀ (t : Nat),           instLENat.le 1 t →             instLENat.le t m →               And                 (Eq (Nat.iterate XorCollatz.T t (instHSub.hSub (instHPow.hPow 2 m) 1))                   (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHAdd.hAdd m 1) t))))                 (instLTNat.lt 3 (Nat.iterate XorCollatz.T t (instHSub.hSub (instHPow.hPow 2 m) 1))))     (∀ (m : Nat),       instLENat.le 1 m → Eq (Nat.iterate XorCollatz.T (instHAdd.hAdd m 1) (instHSub.hSub (instHPow.hPow 2 m) 1)) 3))",
+      "XorCollatz.paper_thm4_alternating": "And   (∀ (k : Nat),     instLENat.le 1 k →       And (Eq (XorCollatz.bitLen (XorCollatz.A k)) (instHSub.hSub (instHMul.hMul 2 k) 1))         (Eq (instHAdd.hAdd (instHMul.hMul 3 (XorCollatz.A k)) 1) (instHPow.hPow 4 k)))   (And     (∀ (k : Nat),       Eq (instHMul.hMul Polynomial.X (XorCollatz.D k))         (instHAdd.hAdd (instHPow.hPow (instHAdd.hAdd Polynomial.X 1) k) 1))     (And       (∀ (P : Polynomial (ZMod 2)),         Eq (XorCollatz.g (XorCollatz.h (XorCollatz.Phi P)))           (XorCollatz.Phi (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd Polynomial.X 1) P) 1)))       (And         (∀ (k : Nat),           instLENat.le 1 k →             And               (∀ (s : Nat),                 instLTNat.lt s (instHMul.hMul 2 k) →                   And (Eq (instHMod.hMod (Nat.iterate XorCollatz.T (instHMul.hMul 2 s) (XorCollatz.A k)) 2) 1)                     (Eq                       (instHMod.hMod (Nat.iterate XorCollatz.T (instHAdd.hAdd (instHMul.hMul 2 s) 1) (XorCollatz.A k))                         2)                       0))               (And                 (Eq (Nat.iterate XorCollatz.T (instHMul.hMul 4 k) (XorCollatz.A k)) (XorCollatz.Phi (XorCollatz.D k)))                 (And                   (Eq (Nat.iterate XorCollatz.S (instHMul.hMul 2 k) (XorCollatz.A k)) (XorCollatz.Phi (XorCollatz.D k)))                   (Eq (XorCollatz.Phi (XorCollatz.D k)) (instHMul.hMul 6 (XorCollatz.eval16 (XorCollatz.D k)))))))         (And           (∀ (j : Nat),             instLENat.le 1 j →               have k := instHPow.hPow 2 j;               And                 (Eq (Nat.iterate XorCollatz.T (instHSub.hSub (instHMul.hMul 4 k) 1) (XorCollatz.A k))                   (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 k) 2))))                 (And (Eq (Nat.iterate XorCollatz.T (instHSub.hSub (instHMul.hMul 8 k) 3) (XorCollatz.A k)) 3)                   (And                     (∀ (t : Nat),                       Ne t (instHSub.hSub (instHMul.hMul 4 k) 1) →                         instLTNat.lt (Nat.iterate XorCollatz.T t (XorCollatz.A k))                           (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 k) 2))))                     (And                       (∀ (t : Nat),                         instLTNat.lt t (instHSub.hSub (instHMul.hMul 8 k) 3) →                           Ne (Nat.iterate XorCollatz.T t (XorCollatz.A k)) 3)                       (Eq                         (instHDiv.hDiv (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 k) 2)))                           (instHPow.hPow (XorCollatz.A k).cast 2))                         (instHDiv.hDiv (27 / 4)                           (instHPow.hPow (instHSub.hSub 1 (instHPow.hPow (1 / 2) (instHMul.hMul 2 k))) 2)))))))           (And             (Filter.Tendsto               (fun j =>                 instHDiv.hDiv                   (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 (instHPow.hPow 2 j)) 2)))                   (instHPow.hPow (XorCollatz.A (instHPow.hPow 2 j)).cast 2))               Filter.atTop (nhds (27 / 4)))             (And (Eq (XorCollatz.A 1) 1)               (And (Eq (XorCollatz.T 1) 6)                 (And (Eq (Nat.iterate XorCollatz.T 2 1) 3)                   (And (∀ (t : Nat), instLENat.le t 2 → instLENat.le (Nat.iterate XorCollatz.T t 1) 6)                     (And (Ne 2 (instHSub.hSub (instHMul.hMul 8 1) 3))                       (Ne 6 (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 1) 2))))))))))))))",
+      "XorCollatz.paper_thm5_swapped": "And   (∀ (n t₁ t₂ : Nat),     instLENat.le 1 n →       instLENat.le t₁ t₂ →         Eq (instHMod.hMod (Nat.iterate XorCollatz.Ttilde t₂ n) 2) 1 →           instLENat.le (XorCollatz.bitLen (Nat.iterate XorCollatz.Ttilde t₂ n))             (XorCollatz.bitLen (Nat.iterate XorCollatz.Ttilde t₁ n)))   (And     (∀ (n : Nat),       instLENat.le 1 n →         Exists fun t =>           Or (XorCollatz.InSwappedLoop1 (Nat.iterate XorCollatz.Ttilde t n))             (XorCollatz.InSwappedLoop3 (Nat.iterate XorCollatz.Ttilde t n)))     (And       (∀ (x p : Nat),         instLENat.le 1 x →           instLENat.le 1 p →             Eq (Nat.iterate XorCollatz.Ttilde p x) x → Or (XorCollatz.InSwappedLoop1 x) (XorCollatz.InSwappedLoop3 x))       (And (Eq (XorCollatz.Ttilde 1) 4)         (And (Eq (XorCollatz.Ttilde 4) 2)           (And (Eq (XorCollatz.Ttilde 2) 1) (And (Eq (XorCollatz.Ttilde 3) 6) (Eq (XorCollatz.Ttilde 6) 3)))))))",
+      "XorCollatz.paper_prop6_kernel_verification": "And (∀ (x L : Nat), XorCollatz.IsShortcutCycle x L → instLENat.le L 12 → Or (Eq x 3) (Eq x 6))   (And (∀ (x p : Nat), XorCollatz.IsCycle x p → instLENat.le p 18 → XorCollatz.InTrivialLoop x)     (And (∀ (n : Nat), instLENat.le 1 n → instLENat.le n 10000 → XorCollatz.ReachesThree n)       (And         (And (Eq (XorCollatz.T 3) 12)           (And (Eq (XorCollatz.T 12) 6)             (And (Eq (XorCollatz.T 6) 3) (And (XorCollatz.IsCycle 3 3) (XorCollatz.IsShortcutCycle 3 2)))))         (And           (And (Eq (instHAdd.hAdd (instHMul.hMul 3 25) 1) 76)             (And (Eq (instHMul.hMul 2 25) 50) (And (Eq (XorCollatz.h 25) 126) (Eq (XorCollatz.T 25) 126))))           (And             (And (Eq (XorCollatz.h 5) 26)               (And (Eq (XorCollatz.h 13) 50) (And (Eq (XorCollatz.h 25) 126) (Eq (XorCollatz.h 63) 192))))             (And               (And (Eq (Nat.iterate XorCollatz.T 0 5) 5)                 (And (Eq (Nat.iterate XorCollatz.T 1 5) 26)                   (And (Eq (Nat.iterate XorCollatz.T 2 5) 13)                     (And (Eq (Nat.iterate XorCollatz.T 3 5) 50)                       (And (Eq (Nat.iterate XorCollatz.T 4 5) 25)                         (And (Eq (Nat.iterate XorCollatz.T 5 5) 126)                           (And (Eq (Nat.iterate XorCollatz.T 6 5) 63)                             (And (Eq (Nat.iterate XorCollatz.T 7 5) 192)                               (And (Eq (Nat.iterate XorCollatz.T 8 5) 96)                                 (And (Eq (Nat.iterate XorCollatz.T 9 5) 48)                                   (And (Eq (Nat.iterate XorCollatz.T 10 5) 24)                                     (And (Eq (Nat.iterate XorCollatz.T 11 5) 12)                                       (And (Eq (Nat.iterate XorCollatz.T 12 5) 6)                                         (Eq (Nat.iterate XorCollatz.T 13 5) 3))))))))))))))               (And                 (And (Eq (Nat.iterate XorCollatz.T 11 5) 12)                   (And (∀ (t : Nat), instLTNat.lt t 11 → Not (XorCollatz.InTrivialLoop (Nat.iterate XorCollatz.T t 5)))                     (And (Eq (Nat.iterate XorCollatz.T 13 5) 3)                       (And (∀ (t : Nat), instLTNat.lt t 13 → Ne (Nat.iterate XorCollatz.T t 5) 3)                         (And (Eq (XorCollatz.oddSteps 5 13) 4)                           (And (Eq (XorCollatz.evenSteps 5 13) 9)                             (And (Eq (Nat.iterate XorCollatz.T 7 5) 192)                               (∀ (t : Nat), instLENat.le (Nat.iterate XorCollatz.T t 5) 192))))))))                 (And (Eq (Nat.iterate XorCollatz.T 17 (instHSub.hSub (instHPow.hPow 2 16) 1)) 3)                   (And                     (And (Eq (Nat.iterate XorCollatz.T 40 179477) 4231065648)                       (And (Eq (Nat.iterate XorCollatz.T 143 179477) 12)                         (And (Eq (Nat.iterate XorCollatz.T 145 179477) 3) (Eq (XorCollatz.oddSteps 179477 143) 43))))                     (And                       (And (Eq (XorCollatz.A 9) 87381)                         (And (Eq (Nat.iterate XorCollatz.T 74 87381) 68719476732)                           (And (Eq (Nat.iterate XorCollatz.T 109 87381) 12)                             (Eq (Nat.iterate XorCollatz.T 111 87381) 3))))                       (And                         (And (Eq (Nat.iterate XorCollatz.T 38 764837) 67712054028)                           (And (Eq (Nat.iterate XorCollatz.T 157 764837) 12)                             (And (Eq (Nat.iterate XorCollatz.T 159 764837) 3)                               (Eq (XorCollatz.oddSteps 764837 157) 47))))                         (And                           (And                             (∀ (n : Nat),                               Eq                                 (instHXorOfXorOp.hXor (instHXorOfXorOp.hXor (instHMul.hMul 2 n) (instHAdd.hAdd n 1))                                   (instHMul.hMul 2 n))                                 (instHAdd.hAdd n 1))                             (And                               (Ne                                 (instHXorOfXorOp.hXor (instHXorOfXorOp.hXor (instHMul.hMul 2 3) (instHAdd.hAdd 3 1))                                   (instHMul.hMul 2 3))                                 12)                               (Ne                                 (instHXorOfXorOp.hXor (instHXorOfXorOp.hXor (instHMul.hMul 2 25) (instHAdd.hAdd 25 1))                                   (instHMul.hMul 2 25))                                 126)))                           (And                             (And (Eq (XorCollatz.A 1) 1)                               (And (Eq (Nat.iterate XorCollatz.T 2 1) 3)                                 (And (Ne 2 (instHSub.hSub (instHMul.hMul 8 1) 3))                                   (And (Eq (XorCollatz.T 1) 6)                                     (Ne 6 (instHMul.hMul 3 (instHPow.hPow 2 (instHSub.hSub (instHMul.hMul 4 1) 2))))))))                             (And                               (And (Not (XorCollatz.in11Regime 9))                                 (And (Eq (XorCollatz.h 9) 14)                                   (And (Eq (XorCollatz.bitLen 9) 4)                                     (And (Eq (XorCollatz.bitLen (XorCollatz.h 9)) 4)                                       (Ne (XorCollatz.bitLen (XorCollatz.h 9))                                         (instHAdd.hAdd (XorCollatz.bitLen 9) 2))))))                               (And (Eq (Nat.iterate XorCollatz.Ttilde 3 1) 1)                                 (And (Eq (Nat.iterate XorCollatz.Ttilde 2 3) 3)                                   (∀ (t : Nat), Ne (Nat.iterate XorCollatz.Ttilde t 1) 3)))))))))))))))))"
+    },
+    "trusted_definition_surface": [
+      "XorCollatz.A (XorCollatz.Alternating)",
+      "XorCollatz.D (XorCollatz.Alternating)",
+      "XorCollatz.DescInv (XorCollatz.Examples)",
+      "XorCollatz.Gstep (XorCollatz.Alternating)",
+      "XorCollatz.InSwappedLoop1 (XorCollatz.Swapped)",
+      "XorCollatz.InSwappedLoop3 (XorCollatz.Swapped)",
+      "XorCollatz.InTrivialLoop (XorCollatz.Defs)",
+      "XorCollatz.IsCycle (XorCollatz.Defs)",
+      "XorCollatz.IsShortcutCycle (XorCollatz.Defs)",
+      "XorCollatz.Phi (XorCollatz.Alternating)",
+      "XorCollatz.ReachesThree (XorCollatz.Defs)",
+      "XorCollatz.S (XorCollatz.Defs)",
+      "XorCollatz.Stilde (XorCollatz.Swapped)",
+      "XorCollatz.T (XorCollatz.Defs)",
+      "XorCollatz.Ttilde (XorCollatz.Swapped)",
+      "XorCollatz.add3Carry (XorCollatz.CycleExclusion)",
+      "XorCollatz.add3Carry._f (XorCollatz.CycleExclusion)",
+      "XorCollatz.add3Carry.match_1 (XorCollatz.CycleExclusion)",
+      "XorCollatz.bitDiff (XorCollatz.ParityAndCarry)",
+      "XorCollatz.bitLen (XorCollatz.Defs)",
+      "XorCollatz.checkBalancedPow2 (XorCollatz.CycleExclusion)",
+      "XorCollatz.checkBalancedPow2._f (XorCollatz.CycleExclusion)",
+      "XorCollatz.checkLevel (XorCollatz.CycleExclusion)",
+      "XorCollatz.checkOddPow2 (XorCollatz.Examples)",
+      "XorCollatz.checkOddPow2._f (XorCollatz.Examples)",
+      "XorCollatz.checkWitness (XorCollatz.CycleExclusion)",
+      "XorCollatz.cycleColC (XorCollatz.CycleExclusion)",
+      "XorCollatz.cycleColX (XorCollatz.CycleExclusion)",
+      "XorCollatz.cyclePat (XorCollatz.CycleExclusion)",
+      "XorCollatz.descendPow2 (XorCollatz.Examples)",
+      "XorCollatz.descendPow2._f (XorCollatz.Examples)",
+      "XorCollatz.descendPow2.match_1 (XorCollatz.Examples)",
+      "XorCollatz.descendStep (XorCollatz.Examples)",
+      "XorCollatz.descendStep.match_1 (XorCollatz.Examples)",
+      "XorCollatz.eval16 (XorCollatz.Alternating)",
+      "XorCollatz.evenSteps (XorCollatz.Walk11Regime)",
+      "XorCollatz.g (XorCollatz.Alternating)",
+      "XorCollatz.h (XorCollatz.Defs)",
+      "XorCollatz.in11Regime (XorCollatz.Defs)",
+      "XorCollatz.maj (XorCollatz.CycleExclusion)",
+      "XorCollatz.minRot (XorCollatz.CycleExclusion)",
+      "XorCollatz.minRotGo (XorCollatz.CycleExclusion)",
+      "XorCollatz.minRotGo._f (XorCollatz.CycleExclusion)",
+      "XorCollatz.minRotGo.match_1 (XorCollatz.CycleExclusion)",
+      "XorCollatz.minRotGo.match_3 (XorCollatz.CycleExclusion)",
+      "XorCollatz.oddSteps (XorCollatz.Walk11Regime)",
+      "XorCollatz.oddSteps._f (XorCollatz.Walk11Regime)",
+      "XorCollatz.oddSteps.match_1 (XorCollatz.Walk11Regime)",
+      "XorCollatz.packBits (XorCollatz.CycleExclusion)",
+      "XorCollatz.parityVec (XorCollatz.ParityAndCarry)",
+      "XorCollatz.parityVecZMod (XorCollatz.ParityAndCarry)",
+      "XorCollatz.popcountBits (XorCollatz.CycleExclusion)",
+      "XorCollatz.popcountBits._f (XorCollatz.CycleExclusion)",
+      "XorCollatz.popcountBits.match_1 (XorCollatz.CycleExclusion)",
+      "XorCollatz.reconstruct3 (XorCollatz.CycleExclusion)",
+      "XorCollatz.rotR (XorCollatz.CycleExclusion)",
+      "XorCollatz.runColAux (XorCollatz.CycleExclusion)",
+      "XorCollatz.runColAux._f (XorCollatz.CycleExclusion)",
+      "XorCollatz.runColAux.match_1 (XorCollatz.CycleExclusion)",
+      "XorCollatz.runColPow2 (XorCollatz.CycleExclusion)",
+      "XorCollatz.runColPow2._f (XorCollatz.CycleExclusion)",
+      "XorCollatz.runColPow2.match_1 (XorCollatz.CycleExclusion)",
+      "XorCollatz.runColPow2.match_3 (XorCollatz.CycleExclusion)",
+      "XorCollatz.runTrack (XorCollatz.Examples)",
+      "XorCollatz.runTrackAux (XorCollatz.Examples)",
+      "XorCollatz.runTrackAux._f (XorCollatz.Examples)",
+      "XorCollatz.runTrackAux.match_1 (XorCollatz.Examples)",
+      "XorCollatz.runTrackPow2 (XorCollatz.Examples)",
+      "XorCollatz.runTrackPow2._f (XorCollatz.Examples)",
+      "XorCollatz.runTrackPow2.match_1 (XorCollatz.Examples)",
+      "XorCollatz.runTrackPow2.match_3 (XorCollatz.Examples)",
+      "XorCollatz.shiftPoly (XorCollatz.Alternating)",
+      "XorCollatz.shortcutEvenSteps (XorCollatz.Walk11Regime)",
+      "XorCollatz.shortcutOddSteps (XorCollatz.Walk11Regime)",
+      "XorCollatz.shortcutOddSteps._f (XorCollatz.Walk11Regime)",
+      "XorCollatz.stepCol (XorCollatz.CycleExclusion)",
+      "XorCollatz.stepColNonzero (XorCollatz.CycleExclusion)",
+      "XorCollatz.stepColNonzero.match_1 (XorCollatz.CycleExclusion)",
+      "XorCollatz.stepTrack (XorCollatz.Examples)",
+      "XorCollatz.stepTrack.match_1 (XorCollatz.Examples)",
+      "XorCollatz.v2 (XorCollatz.ParityAndCarry)",
+      "XorCollatz.v2._proof_1 (XorCollatz.ParityAndCarry)",
+      "XorCollatz.witnesses10 (XorCollatz.CycleExclusion)",
+      "XorCollatz.witnesses12 (XorCollatz.CycleExclusion)",
+      "XorCollatz.witnesses2 (XorCollatz.CycleExclusion)",
+      "XorCollatz.witnesses4 (XorCollatz.CycleExclusion)",
+      "XorCollatz.witnesses6 (XorCollatz.CycleExclusion)",
+      "XorCollatz.witnesses8 (XorCollatz.CycleExclusion)"
+    ],
+    "custom_definition_count": 88,
+    "spec_comparator_checked": 35,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "XorCollatz.paper_thm1_parity_and_carry": "(∀ (b a i : ℕ), (XorCollatz.bitDiff b a).testBit i = (b.testBit i && !a.testBit i)) ∧ (∀ (n : ℕ), n % 2 = 1 → XorCollatz.h n % 2 = 0 ∧ XorCollatz.h n = n + 1 + 2 * XorCollatz.bitDiff (2 * n) (3 * n + 1) ∧ XorCollatz.h n = n + 1 + 2 * (2 * n - (3 * n + 1 &&& 2 * n)) ∧ n + 1 + 2 ^ (XorCollatz.v2 (n + 1) + 1) ≤ XorCollatz.h n ∧ n + 5 ≤ XorCollatz.h n ∧ XorCollatz.h n ≤ 5 * n + 1) ∧ ∀ (k : ℕ), 1 ≤ k → (∀ (n m : ℕ), n % 2 ^ k = m % 2 ^ k → XorCollatz.parityVec k n = XorCollatz.parityVec k m) ∧ (∀ (n : ℕ), XorCollatz.parityVecZMod k ↑n = XorCollatz.parityVec k n) ∧ Function.Bijective (XorCollatz.parityVecZMod k)",
+      "XorCollatz.paper_thm2_walk_11_regime": "(∀ (x : ℕ), XorCollatz.in11Regime x ↔ 3 ≤ x ∧ x.testBit (XorCollatz.bitLen x - 1) = true ∧ x.testBit (XorCollatz.bitLen x - 2) = true) ∧ (∀ (x : ℕ), XorCollatz.in11Regime x → XorCollatz.in11Regime (XorCollatz.T x) ∧ (x % 2 = 1 → XorCollatz.bitLen (XorCollatz.T x) = XorCollatz.bitLen x + 2) ∧ (x % 2 = 0 → XorCollatz.bitLen (XorCollatz.T x) = XorCollatz.bitLen x - 1)) ∧ (∀ (n : ℕ), 1 ≤ n → ∃ t ≤ 2 * XorCollatz.bitLen n - 1, XorCollatz.in11Regime (XorCollatz.T^[t] n)) ∧ (∀ (x N : ℕ), XorCollatz.in11Regime x → ↑(XorCollatz.bitLen (XorCollatz.T^[N] x)) - ↑(XorCollatz.bitLen x) = 2 * ↑(XorCollatz.oddSteps x N) - ↑(XorCollatz.evenSteps x N)) ∧ (∀ (x N : ℕ), XorCollatz.in11Regime x → 1 ≤ N → ↑(XorCollatz.bitLen (XorCollatz.T^[N] x)) - ↑(XorCollatz.bitLen x) = (3 * (↑(XorCollatz.oddSteps x N) / ↑N) - 1) * ↑N) ∧ 3 * (1 / 3) - 1 = 0 ∧ (∀ (x p : ℕ), XorCollatz.IsCycle x p → XorCollatz.in11Regime x ∧ XorCollatz.evenSteps x p = 2 * XorCollatz.oddSteps x p ∧ p = 3 * XorCollatz.oddSteps x p ∧ 1 ≤ XorCollatz.oddSteps x p ∧ ∃ r < p, XorCollatz.IsShortcutCycle (XorCollatz.T^[r] x) (2 * XorCollatz.oddSteps x p)) ∧ ∀ (x L : ℕ), XorCollatz.IsShortcutCycle x L → XorCollatz.in11Regime x ∧ L = 2 * XorCollatz.shortcutOddSteps x L ∧ XorCollatz.shortcutEvenSteps x L = XorCollatz.shortcutOddSteps x L",
+      "XorCollatz.paper_prop3_mersenne_collapse": "(∀ (m : ℕ), 1 ≤ m → XorCollatz.h (2 ^ m - 1) = 3 * 2 ^ m) ∧ (∀ (m : ℕ), 1 ≤ m → ∀ (t : ℕ), 1 ≤ t → t ≤ m → XorCollatz.T^[t] (2 ^ m - 1) = 3 * 2 ^ (m + 1 - t) ∧ 3 < XorCollatz.T^[t] (2 ^ m - 1)) ∧ ∀ (m : ℕ), 1 ≤ m → XorCollatz.T^[m + 1] (2 ^ m - 1) = 3",
+      "XorCollatz.paper_thm4_alternating": "(∀ (k : ℕ), 1 ≤ k → XorCollatz.bitLen (XorCollatz.A k) = 2 * k - 1 ∧ 3 * XorCollatz.A k + 1 = 4 ^ k) ∧\n  (∀ (k : ℕ), Polynomial.X * XorCollatz.D k = (Polynomial.X + 1) ^ k + 1) ∧\n    (∀ (P : Polynomial (ZMod 2)), XorCollatz.g (XorCollatz.h (XorCollatz.Phi P)) = XorCollatz.Phi ((Polynomial.X + 1) * P + 1)) ∧\n      (∀ (k : ℕ), 1 ≤ k → (∀ s < 2 * k, XorCollatz.T^[2 * s] (XorCollatz.A k) % 2 = 1 ∧ XorCollatz.T^[2 * s + 1] (XorCollatz.A k) % 2 = 0) ∧ XorCollatz.T^[4 * k] (XorCollatz.A k) = XorCollatz.Phi (XorCollatz.D k) ∧ XorCollatz.S^[2 * k] (XorCollatz.A k) = XorCollatz.Phi (XorCollatz.D k) ∧ XorCollatz.Phi (XorCollatz.D k) = 6 * XorCollatz.eval16 (XorCollatz.D k)) ∧\n        (∀ (j : ℕ),\n            1 ≤ j →\n              have k := 2 ^ j;\n              XorCollatz.T^[4 * k - 1] (XorCollatz.A k) = 3 * 2 ^ (4 * k - 2) ∧ XorCollatz.T^[8 * k - 3] (XorCollatz.A k) = 3 ∧ (∀ (t : ℕ), t ≠ 4 * k - 1 → XorCollatz.T^[t] (XorCollatz.A k) < 3 * 2 ^ (4 * k - 2)) ∧ (∀ t < 8 * k - 3, XorCollatz.T^[t] (XorCollatz.A k) ≠ 3) ∧ 3 * 2 ^ (4 * k - 2) / ↑(XorCollatz.A k) ^ 2 = 27 / 4 / (1 - (1 / 2) ^ (2 * k)) ^ 2) ∧\n          Filter.Tendsto (fun (j : ℕ) => 3 * 2 ^ (4 * 2 ^ j - 2) / ↑(XorCollatz.A (2 ^ j)) ^ 2) Filter.atTop (nhds (27 / 4)) ∧ XorCollatz.A 1 = 1 ∧ XorCollatz.T 1 = 6 ∧ XorCollatz.T^[2] 1 = 3 ∧ (∀ t ≤ 2, XorCollatz.T^[t] 1 ≤ 6) ∧ 2 ≠ 8 * 1 - 3 ∧ 6 ≠ 3 * 2 ^ (4 * 1 - 2)",
+      "XorCollatz.paper_thm5_swapped": "(∀ (n t₁ t₂ : ℕ), 1 ≤ n → t₁ ≤ t₂ → XorCollatz.Ttilde^[t₂] n % 2 = 1 → XorCollatz.bitLen (XorCollatz.Ttilde^[t₂] n) ≤ XorCollatz.bitLen (XorCollatz.Ttilde^[t₁] n)) ∧ (∀ (n : ℕ), 1 ≤ n → ∃ (t : ℕ), XorCollatz.InSwappedLoop1 (XorCollatz.Ttilde^[t] n) ∨ XorCollatz.InSwappedLoop3 (XorCollatz.Ttilde^[t] n)) ∧ (∀ (x p : ℕ), 1 ≤ x → 1 ≤ p → XorCollatz.Ttilde^[p] x = x → XorCollatz.InSwappedLoop1 x ∨ XorCollatz.InSwappedLoop3 x) ∧ XorCollatz.Ttilde 1 = 4 ∧ XorCollatz.Ttilde 4 = 2 ∧ XorCollatz.Ttilde 2 = 1 ∧ XorCollatz.Ttilde 3 = 6 ∧ XorCollatz.Ttilde 6 = 3",
+      "XorCollatz.paper_prop6_kernel_verification": "(∀ (x L : ℕ), XorCollatz.IsShortcutCycle x L → L ≤ 12 → x = 3 ∨ x = 6) ∧ (∀ (x p : ℕ), XorCollatz.IsCycle x p → p ≤ 18 → XorCollatz.InTrivialLoop x) ∧ (∀ (n : ℕ), 1 ≤ n → n ≤ 10000 → XorCollatz.ReachesThree n) ∧ (XorCollatz.T 3 = 12 ∧ XorCollatz.T 12 = 6 ∧ XorCollatz.T 6 = 3 ∧ XorCollatz.IsCycle 3 3 ∧ XorCollatz.IsShortcutCycle 3 2) ∧ (3 * 25 + 1 = 76 ∧ 2 * 25 = 50 ∧ XorCollatz.h 25 = 126 ∧ XorCollatz.T 25 = 126) ∧ (XorCollatz.h 5 = 26 ∧ XorCollatz.h 13 = 50 ∧ XorCollatz.h 25 = 126 ∧ XorCollatz.h 63 = 192) ∧ (XorCollatz.T^[0] 5 = 5 ∧ XorCollatz.T^[1] 5 = 26 ∧ XorCollatz.T^[2] 5 = 13 ∧ XorCollatz.T^[3] 5 = 50 ∧ XorCollatz.T^[4] 5 = 25 ∧ XorCollatz.T^[5] 5 = 126 ∧ XorCollatz.T^[6] 5 = 63 ∧ XorCollatz.T^[7] 5 = 192 ∧ XorCollatz.T^[8] 5 = 96 ∧ XorCollatz.T^[9] 5 = 48 ∧ XorCollatz.T^[10] 5 = 24 ∧ XorCollatz.T^[11] 5 = 12 ∧ XorCollatz.T^[12] 5 = 6 ∧ XorCollatz.T^[13] 5 = 3) ∧ (XorCollatz.T^[11] 5 = 12 ∧ (∀ t < 11, ¬XorCollatz.InTrivialLoop (XorCollatz.T^[t] 5)) ∧ XorCollatz.T^[13] 5 = 3 ∧ (∀ t < 13, XorCollatz.T^[t] 5 ≠ 3) ∧ XorCollatz.oddSteps 5 13 = 4 ∧ XorCollatz.evenSteps 5 13 = 9 ∧ XorCollatz.T^[7] 5 = 192 ∧ ∀ (t : ℕ), XorCollatz.T^[t] 5 ≤ 192) ∧ XorCollatz.T^[17] (2 ^ 16 - 1) = 3 ∧ (XorCollatz.T^[40] 179477 = 4231065648 ∧ XorCollatz.T^[143] 179477 = 12 ∧ XorCollatz.T^[145] 179477 = 3 ∧ XorCollatz.oddSteps 179477 143 = 43) ∧ (XorCollatz.A 9 = 87381 ∧ XorCollatz.T^[74] 87381 = 68719476732 ∧ XorCollatz.T^[109] 87381 = 12 ∧ XorCollatz.T^[111] 87381 = 3) ∧ (XorCollatz.T^[38] 764837 = 67712054028 ∧ XorCollatz.T^[157] 764837 = 12 ∧ XorCollatz.T^[159] 764837 = 3 ∧ XorCollatz.oddSteps 764837 157 = 47) ∧ ((∀ (n : ℕ), 2 * n ^^^ n + 1 ^^^ 2 * n = n + 1) ∧ 2 * 3 ^^^ 3 + 1 ^^^ 2 * 3 ≠ 12 ∧ 2 * 25 ^^^ 25 + 1 ^^^ 2 * 25 ≠ 126) ∧ (XorCollatz.A 1 = 1 ∧ XorCollatz.T^[2] 1 = 3 ∧ 2 ≠ 8 * 1 - 3 ∧ XorCollatz.T 1 = 6 ∧ 6 ≠ 3 * 2 ^ (4 * 1 - 2)) ∧ (¬XorCollatz.in11Regime 9 ∧ XorCollatz.h 9 = 14 ∧ XorCollatz.bitLen 9 = 4 ∧ XorCollatz.bitLen (XorCollatz.h 9) = 4 ∧ XorCollatz.bitLen (XorCollatz.h 9) ≠ XorCollatz.bitLen 9 + 2) ∧ XorCollatz.Ttilde^[3] 1 = 1 ∧ XorCollatz.Ttilde^[2] 3 = 3 ∧ ∀ (t : ℕ), XorCollatz.Ttilde^[t] 1 ≠ 3"
+    },
+    "statement_sha256": {
+      "XorCollatz.paper_thm1_parity_and_carry": "c8ded49885f671dc6e42e17af724cec6b1d9e16e03256d9e68eddca457f94b1c",
+      "XorCollatz.paper_thm2_walk_11_regime": "4b56652b9cf96fffac73e8c13ac8cf97b0233c28ecbf554ba76b88db020289d8",
+      "XorCollatz.paper_prop3_mersenne_collapse": "5bbd33aeb5fb37e641115432398ece14c6a1668bebdc7c6557d30d3cd1a83b34",
+      "XorCollatz.paper_thm4_alternating": "b54d749e51ac0870363615b4751ed5270765dea19469647b2abebd492cbcdaad",
+      "XorCollatz.paper_thm5_swapped": "41c8e8ed09678eebad2ed7f8877e400f27db13e1773ded2ffb767fc8d3fa10d8",
+      "XorCollatz.paper_prop6_kernel_verification": "01b712c1a0aff77ac1d2a88ae865f1f2716ea65f7d2e867fdcec3d058fdd77df"
+    },
+    "binders": {
+      "XorCollatz.paper_thm1_parity_and_carry": 0,
+      "XorCollatz.paper_thm2_walk_11_regime": 0,
+      "XorCollatz.paper_prop3_mersenne_collapse": 0,
+      "XorCollatz.paper_thm4_alternating": 0,
+      "XorCollatz.paper_thm5_swapped": 0,
+      "XorCollatz.paper_prop6_kernel_verification": 0
+    },
+    "nonvacuity": {
+      "XorCollatz.paper_thm1_parity_and_carry": "True",
+      "XorCollatz.paper_thm2_walk_11_regime": "True",
+      "XorCollatz.paper_prop3_mersenne_collapse": "True",
+      "XorCollatz.paper_thm4_alternating": "True",
+      "XorCollatz.paper_thm5_swapped": "True",
+      "XorCollatz.paper_prop6_kernel_verification": "True"
+    },
+    "witnesses": {
+      "XorCollatz.paper_prop3_mersenne_collapse": [],
+      "XorCollatz.paper_prop6_kernel_verification": [],
+      "XorCollatz.paper_thm1_parity_and_carry": [],
+      "XorCollatz.paper_thm2_walk_11_regime": [],
+      "XorCollatz.paper_thm4_alternating": [],
+      "XorCollatz.paper_thm5_swapped": []
+    },
+    "surface": [
+      "XorCollatz.parityVecZMod",
+      "XorCollatz.parityVec",
+      "XorCollatz.S",
+      "XorCollatz.h",
+      "XorCollatz.v2",
+      "XorCollatz.bitDiff",
+      "XorCollatz.shortcutEvenSteps",
+      "XorCollatz.shortcutOddSteps",
+      "XorCollatz.IsShortcutCycle",
+      "XorCollatz.IsCycle",
+      "XorCollatz.T",
+      "XorCollatz.evenSteps",
+      "XorCollatz.oddSteps",
+      "XorCollatz.bitLen",
+      "XorCollatz.in11Regime",
+      "XorCollatz.eval16",
+      "XorCollatz.Phi",
+      "XorCollatz.g",
+      "XorCollatz.D",
+      "XorCollatz.A",
+      "XorCollatz.InSwappedLoop3",
+      "XorCollatz.InSwappedLoop1",
+      "XorCollatz.Ttilde",
+      "XorCollatz.ReachesThree",
+      "XorCollatz.InTrivialLoop"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "XorCollatz.A",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XorCollatz.A",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "XorCollatz.S",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.S",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "XorCollatz.T",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.T",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "XorCollatz.Ttilde",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.Ttilde",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "XorCollatz.eval16",
+        "details": [
+          "Polynomial.natDegree"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XorCollatz.evenSteps",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XorCollatz.in11Regime",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XorCollatz.paper_prop3_mersenne_collapse",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XorCollatz.paper_prop6_kernel_verification",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.paper_thm1_parity_and_carry",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XorCollatz.paper_thm1_parity_and_carry",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "XorCollatz.paper_thm4_alternating",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.paper_thm4_alternating",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XorCollatz.paper_thm4_alternating",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.paper_thm5_swapped",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.parityVec",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "XorCollatz.shortcutEvenSteps",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "XorCollatz.v2",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.v2",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "XorCollatz.v2.eq_def",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "XorCollatz.v2.eq_def",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.InTrivialLoop"
+        ],
+        "name": "XorCollatzSanity.inTrivialLoop_pos",
+        "statement": "XorCollatz.InTrivialLoop 12"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.InTrivialLoop"
+        ],
+        "name": "XorCollatzSanity.inTrivialLoop_neg",
+        "statement": "¬XorCollatz.InTrivialLoop 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.v2"
+        ],
+        "name": "XorCollatzSanity.v2_pos",
+        "statement": "XorCollatz.v2 12 = 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.g"
+        ],
+        "name": "XorCollatzSanity.g_neg",
+        "statement": "XorCollatz.g 2 ≠ 12"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.ReachesThree"
+        ],
+        "name": "XorCollatzSanity.reachesThree_pos",
+        "statement": "XorCollatz.ReachesThree 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.eval16"
+        ],
+        "name": "XorCollatzSanity.eval16_neg",
+        "statement": "XorCollatz.eval16 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.Ttilde"
+        ],
+        "name": "XorCollatzSanity.Ttilde_pos",
+        "statement": "XorCollatz.Ttilde 1 = 4"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.evenSteps"
+        ],
+        "name": "XorCollatzSanity.evenSteps_neg",
+        "statement": "XorCollatz.evenSteps 3 3 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.Phi"
+        ],
+        "name": "XorCollatzSanity.Phi_pos",
+        "statement": "XorCollatz.Phi 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.in11Regime"
+        ],
+        "name": "XorCollatzSanity.in11Regime_neg",
+        "statement": "¬XorCollatz.in11Regime 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.bitDiff"
+        ],
+        "name": "XorCollatzSanity.bitDiff_pos",
+        "statement": "XorCollatz.bitDiff 6 10 = 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.InSwappedLoop3"
+        ],
+        "name": "XorCollatzSanity.inSwappedLoop3_pos",
+        "statement": "XorCollatz.InSwappedLoop3 6"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.bitLen"
+        ],
+        "name": "XorCollatzSanity.bitLen_neg",
+        "statement": "XorCollatz.bitLen 3 ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.IsCycle"
+        ],
+        "name": "XorCollatzSanity.isCycle_pos",
+        "statement": "XorCollatz.IsCycle 3 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.v2"
+        ],
+        "name": "XorCollatz.v2.eq_1",
+        "statement": "∀ (m : ℕ), XorCollatz.v2 m = if h0 : m = 0 then 0 else if m % 2 = 0 then XorCollatz.v2 (m / 2) + 1 else 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.g"
+        ],
+        "name": "XorCollatzSanity.g_pos",
+        "statement": "XorCollatz.g 2 = 13"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.D"
+        ],
+        "name": "XorCollatzSanity.D_neg",
+        "statement": "XorCollatz.D 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.S"
+        ],
+        "name": "XorCollatzSanity.S_pos",
+        "statement": "XorCollatz.S 3 = 6"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.shortcutEvenSteps"
+        ],
+        "name": "XorCollatzSanity.shortcutEvenSteps_pos",
+        "statement": "XorCollatz.shortcutEvenSteps 3 2 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.eval16"
+        ],
+        "name": "XorCollatzSanity.eval16_pos",
+        "statement": "XorCollatz.eval16 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.S"
+        ],
+        "name": "XorCollatzSanity.S_neg",
+        "statement": "XorCollatz.S 3 ≠ 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.parityVecZMod",
+          "XorCollatzSanity.parityVec_pos._proof_1"
+        ],
+        "name": "XorCollatzSanity.parityVecZMod_pos",
+        "statement": "XorCollatz.parityVecZMod 1 1 ⟨0, XorCollatzSanity.parityVec_pos._proof_1⟩ = true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.parityVecZMod",
+          "XorCollatzSanity.parityVec_pos._proof_1"
+        ],
+        "name": "XorCollatzSanity.parityVecZMod_neg",
+        "statement": "XorCollatz.parityVecZMod 1 0 ⟨0, XorCollatzSanity.parityVec_pos._proof_1⟩ ≠ true"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.h"
+        ],
+        "name": "XorCollatzSanity.h_pos",
+        "statement": "XorCollatz.h 3 = 12"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.IsCycle"
+        ],
+        "name": "XorCollatzSanity.isCycle_neg",
+        "statement": "¬XorCollatz.IsCycle 3 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.T"
+        ],
+        "name": "XorCollatzSanity.T_neg",
+        "statement": "XorCollatz.T 3 ≠ 10"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.eval16"
+        ],
+        "name": "XorCollatz.eval16.eq_1",
+        "statement": "∀ (P : Polynomial (ZMod 2)), XorCollatz.eval16 P = ∑ i ∈ Finset.range (P.natDegree + 1), (P.coeff i).val * 16 ^ i"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.IsShortcutCycle"
+        ],
+        "name": "XorCollatzSanity.isShortcutCycle_neg",
+        "statement": "¬XorCollatz.IsShortcutCycle 3 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.bitDiff"
+        ],
+        "name": "XorCollatzSanity.bitDiff_neg",
+        "statement": "XorCollatz.bitDiff 6 10 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.InSwappedLoop3"
+        ],
+        "name": "XorCollatzSanity.inSwappedLoop3_neg",
+        "statement": "¬XorCollatz.InSwappedLoop3 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.parityVec",
+          "XorCollatzSanity.parityVec_pos._proof_1"
+        ],
+        "name": "XorCollatzSanity.parityVec_neg",
+        "statement": "XorCollatz.parityVec 1 2 ⟨0, XorCollatzSanity.parityVec_pos._proof_1⟩ ≠ true"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.shortcutOddSteps"
+        ],
+        "name": "XorCollatzSanity.shortcutOddSteps_neg",
+        "statement": "XorCollatz.shortcutOddSteps 3 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.IsShortcutCycle"
+        ],
+        "name": "XorCollatzSanity.isShortcutCycle_pos",
+        "statement": "XorCollatz.IsShortcutCycle 3 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.InSwappedLoop1"
+        ],
+        "name": "XorCollatzSanity.inSwappedLoop1_neg",
+        "statement": "¬XorCollatz.InSwappedLoop1 3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.T"
+        ],
+        "name": "XorCollatzSanity.T_pos",
+        "statement": "XorCollatz.T 3 = 12"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.Phi"
+        ],
+        "name": "XorCollatzSanity.Phi_neg",
+        "statement": "XorCollatz.Phi 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.v2"
+        ],
+        "name": "XorCollatzSanity.v2_neg",
+        "statement": "XorCollatz.v2 12 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.shortcutEvenSteps"
+        ],
+        "name": "XorCollatzSanity.shortcutEvenSteps_neg",
+        "statement": "XorCollatz.shortcutEvenSteps 3 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.shortcutOddSteps"
+        ],
+        "name": "XorCollatzSanity.shortcutOddSteps_pos",
+        "statement": "XorCollatz.shortcutOddSteps 3 2 = 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.A"
+        ],
+        "name": "XorCollatzSanity.A_neg",
+        "statement": "XorCollatz.A 2 ≠ 4"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.oddSteps"
+        ],
+        "name": "XorCollatzSanity.oddSteps_pos",
+        "statement": "XorCollatz.oddSteps 3 3 = 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.evenSteps"
+        ],
+        "name": "XorCollatzSanity.evenSteps_pos",
+        "statement": "XorCollatz.evenSteps 3 3 = 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.bitLen"
+        ],
+        "name": "XorCollatzSanity.bitLen_pos",
+        "statement": "XorCollatz.bitLen 3 = 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.parityVec",
+          "XorCollatzSanity.parityVec_pos._proof_1"
+        ],
+        "name": "XorCollatzSanity.parityVec_pos",
+        "statement": "XorCollatz.parityVec 1 3 ⟨0, XorCollatzSanity.parityVec_pos._proof_1⟩ = true"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.in11Regime"
+        ],
+        "name": "XorCollatzSanity.in11Regime_pos",
+        "statement": "XorCollatz.in11Regime 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.InSwappedLoop1"
+        ],
+        "name": "XorCollatzSanity.inSwappedLoop1_pos",
+        "statement": "XorCollatz.InSwappedLoop1 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.D"
+        ],
+        "name": "XorCollatzSanity.D_pos",
+        "statement": "XorCollatz.D 0 = 0"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "XorCollatz.A"
+        ],
+        "name": "XorCollatzSanity.A_pos",
+        "statement": "XorCollatz.A 2 = 5"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.h"
+        ],
+        "name": "XorCollatzSanity.h_neg",
+        "statement": "XorCollatz.h 3 ≠ 10"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.Ttilde"
+        ],
+        "name": "XorCollatzSanity.Ttilde_neg",
+        "statement": "XorCollatz.Ttilde 1 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.oddSteps"
+        ],
+        "name": "XorCollatzSanity.oddSteps_neg",
+        "statement": "XorCollatz.oddSteps 3 3 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "XorCollatz.ReachesThree"
+        ],
+        "name": "XorCollatzSanity.reachesThree_neg",
+        "statement": "¬XorCollatz.ReachesThree 0"
+      }
+    ]
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "reader_sha256": "aebb5dd05e7ac287613ca1fefd6b3f8c158f3837a03a327c22b9b2c953825499",
+      "reason": "manifest-name-sync"
+    }
+  }
+}

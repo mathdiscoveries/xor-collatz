@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "kind": "fidelity-packet",
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "XorCollatz.paper_prop3_mersenne_collapse",
+      "statement": "(\u2200 (m : \u2115), 1 \u2264 m \u2192 XorCollatz.h (2 ^ m - 1) = 3 * 2 ^ m) \u2227 (\u2200 (m : \u2115), 1 \u2264 m \u2192 \u2200 (t : \u2115), 1 \u2264 t \u2192 t \u2264 m \u2192 XorCollatz.T^[t] (2 ^ m - 1) = 3 * 2 ^ (m + 1 - t) \u2227 3 < XorCollatz.T^[t] (2 ^ m - 1)) \u2227 \u2200 (m : \u2115), 1 \u2264 m \u2192 XorCollatz.T^[m + 1] (2 ^ m - 1) = 3",
+      "statement_sha256": "5bbd33aeb5fb37e641115432398ece14c6a1668bebdc7c6557d30d3cd1a83b34"
+    },
+    {
+      "name": "XorCollatz.paper_prop6_kernel_verification",
+      "statement": "(\u2200 (x L : \u2115), XorCollatz.IsShortcutCycle x L \u2192 L \u2264 12 \u2192 x = 3 \u2228 x = 6) \u2227 (\u2200 (x p : \u2115), XorCollatz.IsCycle x p \u2192 p \u2264 18 \u2192 XorCollatz.InTrivialLoop x) \u2227 (\u2200 (n : \u2115), 1 \u2264 n \u2192 n \u2264 10000 \u2192 XorCollatz.ReachesThree n) \u2227 (XorCollatz.T 3 = 12 \u2227 XorCollatz.T 12 = 6 \u2227 XorCollatz.T 6 = 3 \u2227 XorCollatz.IsCycle 3 3 \u2227 XorCollatz.IsShortcutCycle 3 2) \u2227 (3 * 25 + 1 = 76 \u2227 2 * 25 = 50 \u2227 XorCollatz.h 25 = 126 \u2227 XorCollatz.T 25 = 126) \u2227 (XorCollatz.h 5 = 26 \u2227 XorCollatz.h 13 = 50 \u2227 XorCollatz.h 25 = 126 \u2227 XorCollatz.h 63 = 192) \u2227 (XorCollatz.T^[0] 5 = 5 \u2227 XorCollatz.T^[1] 5 = 26 \u2227 XorCollatz.T^[2] 5 = 13 \u2227 XorCollatz.T^[3] 5 = 50 \u2227 XorCollatz.T^[4] 5 = 25 \u2227 XorCollatz.T^[5] 5 = 126 \u2227 XorCollatz.T^[6] 5 = 63 \u2227 XorCollatz.T^[7] 5 = 192 \u2227 XorCollatz.T^[8] 5 = 96 \u2227 XorCollatz.T^[9] 5 = 48 \u2227 XorCollatz.T^[10] 5 = 24 \u2227 XorCollatz.T^[11] 5 = 12 \u2227 XorCollatz.T^[12] 5 = 6 \u2227 XorCollatz.T^[13] 5 = 3) \u2227 (XorCollatz.T^[11] 5 = 12 \u2227 (\u2200 t < 11, \u00acXorCollatz.InTrivialLoop (XorCollatz.T^[t] 5)) \u2227 XorCollatz.T^[13] 5 = 3 \u2227 (\u2200 t < 13, XorCollatz.T^[t] 5 \u2260 3) \u2227 XorCollatz.oddSteps 5 13 = 4 \u2227 XorCollatz.evenSteps 5 13 = 9 \u2227 XorCollatz.T^[7] 5 = 192 \u2227 \u2200 (t : \u2115), XorCollatz.T^[t] 5 \u2264 192) \u2227 XorCollatz.T^[17] (2 ^ 16 - 1) = 3 \u2227 (XorCollatz.T^[40] 179477 = 4231065648 \u2227 XorCollatz.T^[143] 179477 = 12 \u2227 XorCollatz.T^[145] 179477 = 3 \u2227 XorCollatz.oddSteps 179477 143 = 43) \u2227 (XorCollatz.A 9 = 87381 \u2227 XorCollatz.T^[74] 87381 = 68719476732 \u2227 XorCollatz.T^[109] 87381 = 12 \u2227 XorCollatz.T^[111] 87381 = 3) \u2227 (XorCollatz.T^[38] 764837 = 67712054028 \u2227 XorCollatz.T^[157] 764837 = 12 \u2227 XorCollatz.T^[159] 764837 = 3 \u2227 XorCollatz.oddSteps 764837 157 = 47) \u2227 ((\u2200 (n : \u2115), 2 * n ^^^ n + 1 ^^^ 2 * n = n + 1) \u2227 2 * 3 ^^^ 3 + 1 ^^^ 2 * 3 \u2260 12 \u2227 2 * 25 ^^^ 25 + 1 ^^^ 2 * 25 \u2260 126) \u2227 (XorCollatz.A 1 = 1 \u2227 XorCollatz.T^[2] 1 = 3 \u2227 2 \u2260 8 * 1 - 3 \u2227 XorCollatz.T 1 = 6 \u2227 6 \u2260 3 * 2 ^ (4 * 1 - 2)) \u2227 (\u00acXorCollatz.in11Regime 9 \u2227 XorCollatz.h 9 = 14 \u2227 XorCollatz.bitLen 9 = 4 \u2227 XorCollatz.bitLen (XorCollatz.h 9) = 4 \u2227 XorCollatz.bitLen (XorCollatz.h 9) \u2260 XorCollatz.bitLen 9 + 2) \u2227 XorCollatz.Ttilde^[3] 1 = 1 \u2227 XorCollatz.Ttilde^[2] 3 = 3 \u2227 \u2200 (t : \u2115), XorCollatz.Ttilde^[t] 1 \u2260 3",
+      "statement_sha256": "01b712c1a0aff77ac1d2a88ae865f1f2716ea65f7d2e867fdcec3d058fdd77df"
+    },
+    {
+      "name": "XorCollatz.paper_thm1_parity_and_carry",
+      "statement": "(\u2200 (b a i : \u2115), (XorCollatz.bitDiff b a).testBit i = (b.testBit i && !a.testBit i)) \u2227 (\u2200 (n : \u2115), n % 2 = 1 \u2192 XorCollatz.h n % 2 = 0 \u2227 XorCollatz.h n = n + 1 + 2 * XorCollatz.bitDiff (2 * n) (3 * n + 1) \u2227 XorCollatz.h n = n + 1 + 2 * (2 * n - (3 * n + 1 &&& 2 * n)) \u2227 n + 1 + 2 ^ (XorCollatz.v2 (n + 1) + 1) \u2264 XorCollatz.h n \u2227 n + 5 \u2264 XorCollatz.h n \u2227 XorCollatz.h n \u2264 5 * n + 1) \u2227 \u2200 (k : \u2115), 1 \u2264 k \u2192 (\u2200 (n m : \u2115), n % 2 ^ k = m % 2 ^ k \u2192 XorCollatz.parityVec k n = XorCollatz.parityVec k m) \u2227 (\u2200 (n : \u2115), XorCollatz.parityVecZMod k \u2191n = XorCollatz.parityVec k n) \u2227 Function.Bijective (XorCollatz.parityVecZMod k)",
+      "statement_sha256": "c8ded49885f671dc6e42e17af724cec6b1d9e16e03256d9e68eddca457f94b1c",
+      "statement_typed": "(\u2200 (b a i : \u2115), (XorCollatz.bitDiff b a).testBit i = (b.testBit i && !a.testBit i)) \u2227 (\u2200 (n : \u2115), n % 2 = 1 \u2192 XorCollatz.h n % 2 = 0 \u2227 XorCollatz.h n = n + 1 + 2 * XorCollatz.bitDiff (2 * n) (3 * n + 1) \u2227 XorCollatz.h n = n + 1 + 2 * (2 * n - (3 * n + 1 &&& 2 * n)) \u2227 n + 1 + 2 ^ (XorCollatz.v2 (n + 1) + 1) \u2264 XorCollatz.h n \u2227 n + 5 \u2264 XorCollatz.h n \u2227 XorCollatz.h n \u2264 5 * n + 1) \u2227 \u2200 (k : \u2115), 1 \u2264 k \u2192 (\u2200 (n m : \u2115), n % 2 ^ k = m % 2 ^ k \u2192 XorCollatz.parityVec k n = XorCollatz.parityVec k m) \u2227 (\u2200 (n : \u2115), XorCollatz.parityVecZMod k (\u2191n : ZMod (2 ^ k)) = XorCollatz.parityVec k n) \u2227 Function.Bijective (XorCollatz.parityVecZMod k)",
+      "cast_targets": [
+        "Nat.cast : \u2115 \u2192 ZMod (2 ^ k)"
+      ]
+    },
+    {
+      "name": "XorCollatz.paper_thm2_walk_11_regime",
+      "statement": "(\u2200 (x : \u2115), XorCollatz.in11Regime x \u2194 3 \u2264 x \u2227 x.testBit (XorCollatz.bitLen x - 1) = true \u2227 x.testBit (XorCollatz.bitLen x - 2) = true) \u2227 (\u2200 (x : \u2115), XorCollatz.in11Regime x \u2192 XorCollatz.in11Regime (XorCollatz.T x) \u2227 (x % 2 = 1 \u2192 XorCollatz.bitLen (XorCollatz.T x) = XorCollatz.bitLen x + 2) \u2227 (x % 2 = 0 \u2192 XorCollatz.bitLen (XorCollatz.T x) = XorCollatz.bitLen x - 1)) \u2227 (\u2200 (n : \u2115), 1 \u2264 n \u2192 \u2203 t \u2264 2 * XorCollatz.bitLen n - 1, XorCollatz.in11Regime (XorCollatz.T^[t] n)) \u2227 (\u2200 (x N : \u2115), XorCollatz.in11Regime x \u2192 \u2191(XorCollatz.bitLen (XorCollatz.T^[N] x)) - \u2191(XorCollatz.bitLen x) = 2 * \u2191(XorCollatz.oddSteps x N) - \u2191(XorCollatz.evenSteps x N)) \u2227 (\u2200 (x N : \u2115), XorCollatz.in11Regime x \u2192 1 \u2264 N \u2192 \u2191(XorCollatz.bitLen (XorCollatz.T^[N] x)) - \u2191(XorCollatz.bitLen x) = (3 * (\u2191(XorCollatz.oddSteps x N) / \u2191N) - 1) * \u2191N) \u2227 3 * (1 / 3) - 1 = 0 \u2227 (\u2200 (x p : \u2115), XorCollatz.IsCycle x p \u2192 XorCollatz.in11Regime x \u2227 XorCollatz.evenSteps x p = 2 * XorCollatz.oddSteps x p \u2227 p = 3 * XorCollatz.oddSteps x p \u2227 1 \u2264 XorCollatz.oddSteps x p \u2227 \u2203 r < p, XorCollatz.IsShortcutCycle (XorCollatz.T^[r] x) (2 * XorCollatz.oddSteps x p)) \u2227 \u2200 (x L : \u2115), XorCollatz.IsShortcutCycle x L \u2192 XorCollatz.in11Regime x \u2227 L = 2 * XorCollatz.shortcutOddSteps x L \u2227 XorCollatz.shortcutEvenSteps x L = XorCollatz.shortcutOddSteps x L",
+      "statement_sha256": "4b56652b9cf96fffac73e8c13ac8cf97b0233c28ecbf554ba76b88db020289d8",
+      "statement_typed": "(\u2200 (x : \u2115), XorCollatz.in11Regime x \u2194 3 \u2264 x \u2227 x.testBit (XorCollatz.bitLen x - 1) = true \u2227 x.testBit (XorCollatz.bitLen x - 2) = true) \u2227 (\u2200 (x : \u2115), XorCollatz.in11Regime x \u2192 XorCollatz.in11Regime (XorCollatz.T x) \u2227 (x % 2 = 1 \u2192 XorCollatz.bitLen (XorCollatz.T x) = XorCollatz.bitLen x + 2) \u2227 (x % 2 = 0 \u2192 XorCollatz.bitLen (XorCollatz.T x) = XorCollatz.bitLen x - 1)) \u2227 (\u2200 (n : \u2115), 1 \u2264 n \u2192 \u2203 t \u2264 2 * XorCollatz.bitLen n - 1, XorCollatz.in11Regime (XorCollatz.T^[t] n)) \u2227 (\u2200 (x N : \u2115), XorCollatz.in11Regime x \u2192 (\u2191(XorCollatz.bitLen (XorCollatz.T^[N] x)) : \u2124) - (\u2191(XorCollatz.bitLen x) : \u2124) = 2 * (\u2191(XorCollatz.oddSteps x N) : \u2124) - (\u2191(XorCollatz.evenSteps x N) : \u2124)) \u2227 (\u2200 (x N : \u2115), XorCollatz.in11Regime x \u2192 1 \u2264 N \u2192 (\u2191(XorCollatz.bitLen (XorCollatz.T^[N] x)) : \u211a) - (\u2191(XorCollatz.bitLen x) : \u211a) = (3 * ((\u2191(XorCollatz.oddSteps x N) : \u211a) / (\u2191N : \u211a)) - 1) * (\u2191N : \u211a)) \u2227 3 * (1 / 3) - 1 = 0 \u2227 (\u2200 (x p : \u2115), XorCollatz.IsCycle x p \u2192 XorCollatz.in11Regime x \u2227 XorCollatz.evenSteps x p = 2 * XorCollatz.oddSteps x p \u2227 p = 3 * XorCollatz.oddSteps x p \u2227 1 \u2264 XorCollatz.oddSteps x p \u2227 \u2203 r < p, XorCollatz.IsShortcutCycle (XorCollatz.T^[r] x) (2 * XorCollatz.oddSteps x p)) \u2227 \u2200 (x L : \u2115), XorCollatz.IsShortcutCycle x L \u2192 XorCollatz.in11Regime x \u2227 L = 2 * XorCollatz.shortcutOddSteps x L \u2227 XorCollatz.shortcutEvenSteps x L = XorCollatz.shortcutOddSteps x L",
+      "cast_targets": [
+        "Nat.cast : \u2115 \u2192 \u211a",
+        "Nat.cast : \u2115 \u2192 \u2124"
+      ]
+    },
+    {
+      "name": "XorCollatz.paper_thm4_alternating",
+      "statement": "(\u2200 (k : \u2115), 1 \u2264 k \u2192 XorCollatz.bitLen (XorCollatz.A k) = 2 * k - 1 \u2227 3 * XorCollatz.A k + 1 = 4 ^ k) \u2227\n  (\u2200 (k : \u2115), Polynomial.X * XorCollatz.D k = (Polynomial.X + 1) ^ k + 1) \u2227\n    (\u2200 (P : Polynomial (ZMod 2)), XorCollatz.g (XorCollatz.h (XorCollatz.Phi P)) = XorCollatz.Phi ((Polynomial.X + 1) * P + 1)) \u2227\n      (\u2200 (k : \u2115), 1 \u2264 k \u2192 (\u2200 s < 2 * k, XorCollatz.T^[2 * s] (XorCollatz.A k) % 2 = 1 \u2227 XorCollatz.T^[2 * s + 1] (XorCollatz.A k) % 2 = 0) \u2227 XorCollatz.T^[4 * k] (XorCollatz.A k) = XorCollatz.Phi (XorCollatz.D k) \u2227 XorCollatz.S^[2 * k] (XorCollatz.A k) = XorCollatz.Phi (XorCollatz.D k) \u2227 XorCollatz.Phi (XorCollatz.D k) = 6 * XorCollatz.eval16 (XorCollatz.D k)) \u2227\n        (\u2200 (j : \u2115),\n            1 \u2264 j \u2192\n              have k := 2 ^ j;\n              XorCollatz.T^[4 * k - 1] (XorCollatz.A k) = 3 * 2 ^ (4 * k - 2) \u2227 XorCollatz.T^[8 * k - 3] (XorCollatz.A k) = 3 \u2227 (\u2200 (t : \u2115), t \u2260 4 * k - 1 \u2192 XorCollatz.T^[t] (XorCollatz.A k) < 3 * 2 ^ (4 * k - 2)) \u2227 (\u2200 t < 8 * k - 3, XorCollatz.T^[t] (XorCollatz.A k) \u2260 3) \u2227 3 * 2 ^ (4 * k - 2) / \u2191(XorCollatz.A k) ^ 2 = 27 / 4 / (1 - (1 / 2) ^ (2 * k)) ^ 2) \u2227\n          Filter.Tendsto (fun (j : \u2115) => 3 * 2 ^ (4 * 2 ^ j - 2) / \u2191(XorCollatz.A (2 ^ j)) ^ 2) Filter.atTop (nhds (27 / 4)) \u2227 XorCollatz.A 1 = 1 \u2227 XorCollatz.T 1 = 6 \u2227 XorCollatz.T^[2] 1 = 3 \u2227 (\u2200 t \u2264 2, XorCollatz.T^[t] 1 \u2264 6) \u2227 2 \u2260 8 * 1 - 3 \u2227 6 \u2260 3 * 2 ^ (4 * 1 - 2)",
+      "statement_sha256": "b54d749e51ac0870363615b4751ed5270765dea19469647b2abebd492cbcdaad",
+      "statement_typed": "(\u2200 (k : \u2115), 1 \u2264 k \u2192 XorCollatz.bitLen (XorCollatz.A k) = 2 * k - 1 \u2227 3 * XorCollatz.A k + 1 = 4 ^ k) \u2227\n  (\u2200 (k : \u2115), Polynomial.X * XorCollatz.D k = (Polynomial.X + 1) ^ k + 1) \u2227\n    (\u2200 (P : Polynomial (ZMod 2)), XorCollatz.g (XorCollatz.h (XorCollatz.Phi P)) = XorCollatz.Phi ((Polynomial.X + 1) * P + 1)) \u2227\n      (\u2200 (k : \u2115), 1 \u2264 k \u2192 (\u2200 s < 2 * k, XorCollatz.T^[2 * s] (XorCollatz.A k) % 2 = 1 \u2227 XorCollatz.T^[2 * s + 1] (XorCollatz.A k) % 2 = 0) \u2227 XorCollatz.T^[4 * k] (XorCollatz.A k) = XorCollatz.Phi (XorCollatz.D k) \u2227 XorCollatz.S^[2 * k] (XorCollatz.A k) = XorCollatz.Phi (XorCollatz.D k) \u2227 XorCollatz.Phi (XorCollatz.D k) = 6 * XorCollatz.eval16 (XorCollatz.D k)) \u2227\n        (\u2200 (j : \u2115),\n            1 \u2264 j \u2192\n              have k := 2 ^ j;\n              XorCollatz.T^[4 * k - 1] (XorCollatz.A k) = 3 * 2 ^ (4 * k - 2) \u2227 XorCollatz.T^[8 * k - 3] (XorCollatz.A k) = 3 \u2227 (\u2200 (t : \u2115), t \u2260 4 * k - 1 \u2192 XorCollatz.T^[t] (XorCollatz.A k) < 3 * 2 ^ (4 * k - 2)) \u2227 (\u2200 t < 8 * k - 3, XorCollatz.T^[t] (XorCollatz.A k) \u2260 3) \u2227 3 * 2 ^ (4 * k - 2) / (\u2191(XorCollatz.A k) : \u211d) ^ 2 = 27 / 4 / (1 - (1 / 2) ^ (2 * k)) ^ 2) \u2227\n          Filter.Tendsto (fun (j : \u2115) => 3 * 2 ^ (4 * 2 ^ j - 2) / (\u2191(XorCollatz.A (2 ^ j)) : \u211d) ^ 2) Filter.atTop (nhds (27 / 4)) \u2227 XorCollatz.A 1 = 1 \u2227 XorCollatz.T 1 = 6 \u2227 XorCollatz.T^[2] 1 = 3 \u2227 (\u2200 t \u2264 2, XorCollatz.T^[t] 1 \u2264 6) \u2227 2 \u2260 8 * 1 - 3 \u2227 6 \u2260 3 * 2 ^ (4 * 1 - 2)",
+      "cast_targets": [
+        "Nat.cast : \u2115 \u2192 \u211d"
+      ]
+    },
+    {
+      "name": "XorCollatz.paper_thm5_swapped",
+      "statement": "(\u2200 (n t\u2081 t\u2082 : \u2115), 1 \u2264 n \u2192 t\u2081 \u2264 t\u2082 \u2192 XorCollatz.Ttilde^[t\u2082] n % 2 = 1 \u2192 XorCollatz.bitLen (XorCollatz.Ttilde^[t\u2082] n) \u2264 XorCollatz.bitLen (XorCollatz.Ttilde^[t\u2081] n)) \u2227 (\u2200 (n : \u2115), 1 \u2264 n \u2192 \u2203 (t : \u2115), XorCollatz.InSwappedLoop1 (XorCollatz.Ttilde^[t] n) \u2228 XorCollatz.InSwappedLoop3 (XorCollatz.Ttilde^[t] n)) \u2227 (\u2200 (x p : \u2115), 1 \u2264 x \u2192 1 \u2264 p \u2192 XorCollatz.Ttilde^[p] x = x \u2192 XorCollatz.InSwappedLoop1 x \u2228 XorCollatz.InSwappedLoop3 x) \u2227 XorCollatz.Ttilde 1 = 4 \u2227 XorCollatz.Ttilde 4 = 2 \u2227 XorCollatz.Ttilde 2 = 1 \u2227 XorCollatz.Ttilde 3 = 6 \u2227 XorCollatz.Ttilde 6 = 3",
+      "statement_sha256": "41c8e8ed09678eebad2ed7f8877e400f27db13e1773ded2ffb767fc8d3fa10d8"
+    }
+  ],
+  "definitions": [
+    {
+      "name": "XorCollatz.A",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115",
+      "value": "fun (k : \u2115) => (4 ^ k - 1) / 3"
+    },
+    {
+      "name": "XorCollatz.D",
+      "kind": "def",
+      "type": "\u2115 \u2192 Polynomial (ZMod 2)",
+      "value": "fun (k : \u2115) => Nat.rec 0 (fun (x : \u2115) (acc : Polynomial (ZMod 2)) => (Polynomial.X + 1) * acc + 1) k"
+    },
+    {
+      "name": "XorCollatz.InSwappedLoop1",
+      "kind": "def",
+      "type": "\u2115 \u2192 Prop",
+      "value": "fun (n : \u2115) => n = 1 \u2228 n = 4 \u2228 n = 2"
+    },
+    {
+      "name": "XorCollatz.InSwappedLoop3",
+      "kind": "def",
+      "type": "\u2115 \u2192 Prop",
+      "value": "fun (n : \u2115) => n = 3 \u2228 n = 6"
+    },
+    {
+      "name": "XorCollatz.InTrivialLoop",
+      "kind": "def",
+      "type": "\u2115 \u2192 Prop",
+      "value": "fun (n : \u2115) => n = 3 \u2228 n = 12 \u2228 n = 6"
+    },
+    {
+      "name": "XorCollatz.IsCycle",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115 \u2192 Prop",
+      "value": "fun (x p : \u2115) => 1 \u2264 x \u2227 1 \u2264 p \u2227 XorCollatz.T^[p] x = x"
+    },
+    {
+      "name": "XorCollatz.IsShortcutCycle",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115 \u2192 Prop",
+      "value": "fun (x L : \u2115) => 1 \u2264 x \u2227 1 \u2264 L \u2227 XorCollatz.S^[L] x = x"
+    },
+    {
+      "name": "XorCollatz.Phi",
+      "kind": "def",
+      "type": "Polynomial (ZMod 2) \u2192 \u2115",
+      "value": "fun (P : Polynomial (ZMod 2)) => 6 * XorCollatz.eval16 P"
+    },
+    {
+      "name": "XorCollatz.ReachesThree",
+      "kind": "def",
+      "type": "\u2115 \u2192 Prop",
+      "value": "fun (n : \u2115) => \u2203 (t : \u2115), XorCollatz.T^[t] n = 3"
+    },
+    {
+      "name": "XorCollatz.S",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115",
+      "value": "fun (n : \u2115) => if n % 2 = 0 then n / 2 else XorCollatz.h n / 2"
+    },
+    {
+      "name": "XorCollatz.T",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115",
+      "value": "fun (n : \u2115) => if n % 2 = 0 then n / 2 else XorCollatz.h n"
+    },
+    {
+      "name": "XorCollatz.Ttilde",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115",
+      "value": "fun (n : \u2115) => if n % 2 = 0 then n / 2 else (n ^^^ 2 * n) + 1"
+    },
+    {
+      "name": "XorCollatz.bitDiff",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115 \u2192 \u2115",
+      "value": "fun (b a : \u2115) => b &&& (a ^^^ b)"
+    },
+    {
+      "name": "XorCollatz.bitLen",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115",
+      "value": "fun (n : \u2115) => if n = 0 then 0 else n.log2 + 1"
+    },
+    {
+      "name": "XorCollatz.eval16",
+      "kind": "def",
+      "type": "Polynomial (ZMod 2) \u2192 \u2115",
+      "value": "fun (P : Polynomial (ZMod 2)) => \u2211 i \u2208 Finset.range (P.natDegree + 1), (P.coeff i).val * 16 ^ i",
+      "value_typed": "fun (P : Polynomial (ZMod 2)) => \u2211 i \u2208 Finset.range (P.natDegree + 1), ((P.coeff : \u2115 \u2192 ZMod 2) i).val * 16 ^ i"
+    },
+    {
+      "name": "XorCollatz.evenSteps",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115 \u2192 \u2115",
+      "value": "fun (x N : \u2115) => N - XorCollatz.oddSteps x N"
+    },
+    {
+      "name": "XorCollatz.g",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115",
+      "value": "fun (b : \u2115) => 3 * b + 2 ^^^ 2 * b ^^^ 1"
+    },
+    {
+      "name": "XorCollatz.h",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115",
+      "value": "fun (n : \u2115) => 3 * n + 1 ^^^ 2 * n"
+    },
+    {
+      "name": "XorCollatz.in11Regime",
+      "kind": "def",
+      "type": "\u2115 \u2192 Prop",
+      "value": "fun (x : \u2115) => 3 \u2264 x \u2227 3 * 2 ^ (XorCollatz.bitLen x - 2) \u2264 x \u2227 x < 2 ^ XorCollatz.bitLen x"
+    },
+    {
+      "name": "XorCollatz.oddSteps",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115 \u2192 \u2115",
+      "value": "fun (x x_1 : \u2115) => Nat.brecOn x_1 (XorCollatz.oddSteps._f x)",
+      "equations": [
+        {
+          "name": "XorCollatz.oddSteps.eq_1",
+          "statement": "\u2200 (x : \u2115), XorCollatz.oddSteps x 0 = 0"
+        },
+        {
+          "name": "XorCollatz.oddSteps.eq_2",
+          "statement": "\u2200 (x N : \u2115), XorCollatz.oddSteps x N.succ = XorCollatz.oddSteps x N + if XorCollatz.T^[N] x % 2 = 1 then 1 else 0"
+        }
+      ]
+    },
+    {
+      "name": "XorCollatz.parityVec",
+      "kind": "def",
+      "type": "(k : \u2115) \u2192 \u2115 \u2192 Fin k \u2192 Bool",
+      "value": "fun (k n : \u2115) (i : Fin k) => decide (XorCollatz.S^[\u2191i] n % 2 = 1)",
+      "value_typed": "fun (k n : \u2115) (i : Fin k) => decide (XorCollatz.S^[(\u2191i : \u2115)] n % 2 = 1)"
+    },
+    {
+      "name": "XorCollatz.parityVecZMod",
+      "kind": "def",
+      "type": "(k : \u2115) \u2192 ZMod (2 ^ k) \u2192 Fin k \u2192 Bool",
+      "value": "fun (k : \u2115) (z : ZMod (2 ^ k)) => XorCollatz.parityVec k z.val"
+    },
+    {
+      "name": "XorCollatz.shortcutEvenSteps",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115 \u2192 \u2115",
+      "value": "fun (x L : \u2115) => L - XorCollatz.shortcutOddSteps x L"
+    },
+    {
+      "name": "XorCollatz.shortcutOddSteps",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115 \u2192 \u2115",
+      "value": "fun (x x_1 : \u2115) => Nat.brecOn x_1 (XorCollatz.shortcutOddSteps._f x)",
+      "equations": [
+        {
+          "name": "XorCollatz.shortcutOddSteps.eq_1",
+          "statement": "\u2200 (x : \u2115), XorCollatz.shortcutOddSteps x 0 = 0"
+        },
+        {
+          "name": "XorCollatz.shortcutOddSteps.eq_2",
+          "statement": "\u2200 (x N : \u2115), XorCollatz.shortcutOddSteps x N.succ = XorCollatz.shortcutOddSteps x N + if XorCollatz.S^[N] x % 2 = 1 then 1 else 0"
+        }
+      ]
+    },
+    {
+      "name": "XorCollatz.v2",
+      "kind": "def",
+      "type": "\u2115 \u2192 \u2115",
+      "value": "WellFounded.Nat.fix (fun (x : \u2115) => x)\n  fun (m : \u2115) (a : (y : \u2115) \u2192 InvImage (fun (x1 x2 : \u2115) => x1 < x2) (fun (x : \u2115) => x) y m \u2192 \u2115) =>\n  if h0 : m = 0 then 0 else if h : m % 2 = 0 then a (m / 2) \u22ef + 1 else 0",
+      "equations": [
+        {
+          "name": "XorCollatz.v2.eq_1",
+          "statement": "\u2200 (m : \u2115), XorCollatz.v2 m = if h0 : m = 0 then 0 else if m % 2 = 0 then XorCollatz.v2 (m / 2) + 1 else 0"
+        }
+      ]
+    }
+  ],
+  "footguns": [
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.A",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.A",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.S",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.S",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.T",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.T",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.Ttilde",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.Ttilde",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "XorCollatz.eval16",
+      "details": [
+        "Polynomial.natDegree"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.evenSteps",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.in11Regime",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_prop3_mersenne_collapse",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_prop6_kernel_verification",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm1_parity_and_carry",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_thm1_parity_and_carry",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_thm2_walk_11_regime",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.paper_thm4_alternating",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm4_alternating",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.paper_thm4_alternating",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.paper_thm5_swapped",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.parityVec",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "XorCollatz.shortcutEvenSteps",
+      "details": [
+        "HSub.hSub at Nat"
+      ]
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.v2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.v2",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.v2.eq_def",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ]
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.v2.eq_def",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "files": [
+    {
+      "path": "README.md",
+      "source_sha256": "5f10a0d0f9175060472a70c649659653ec381390d8723b3051003c7b0c3cd993",
+      "source_lines": 25,
+      "reader_sha256": "80c8f602a5cdb826e9160b263e1e1dea23734b3f6faa4d0f99781eb9d600f4fa",
+      "reader_lines": 27,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "XorCollatz/fidelity.json",
+      "source_sha256": "012e07e8c420406d62f53f005178ed305ff69dbcc9f3daaeb0dacbe2aae7a53c",
+      "source_lines": 224,
+      "reader_sha256": "9532cd10044342041b2619593eea0af0f721016a420ed4f214c75e78c0080745",
+      "reader_lines": 195,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "XorCollatz/receipt.json",
+      "source_sha256": "1870326c00ef4fa616ea5808e35aa45f6bbabc7c2d78090e1bcc6a6d6e8f85ae",
+      "source_lines": 3321,
+      "reader_sha256": "2b79415ae09ff6a08a8a5ff2d5cc0c93f974aabc2d47b8ee86b3037f5f0f76aa",
+      "reader_lines": 3210,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "lake-manifest.json",
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "source_lines": 96,
+      "reader_sha256": "aebb5dd05e7ac287613ca1fefd6b3f8c158f3837a03a327c22b9b2c953825499",
+      "reader_lines": 117,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

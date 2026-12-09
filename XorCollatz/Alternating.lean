@@ -34,9 +34,15 @@ Formalizes Theorem 4 (`thm:alternating`) of the XOR Collatz preprint in pure-ker
    - attains its strict global maximum `3 * 2^(4k - 2)` at plain step `4k - 1`,
    - reaches `3` in exactly `8k - 3` plain steps (never hitting `3` earlier),
    - satisfies the exact peak-to-square ratio `(3 * 2^(4k - 2)) / A_k^2 = (27/4) / (1 - 2^(-2k))^2`,
-     which tends to `27/4 = 6.75` as `j → ∞`.
-   - At the sole exception `j = 0` (`k = 1`), `A 1 = 1 → 6 → 3` reaches `3` in `2` steps with
-     peak `6`.
+     which tends to `27/4 = 6.75` as `j → ∞` (the ratio formula itself is an algebraic identity
+     valid for every `k ≥ 1`; this file proves that its numerator is the strict orbit maximum
+     for `k = 2^j`, `j ≥ 1`, and makes no claim about whether it is the orbit maximum for any
+     other `k`).
+   - In the case `j = 0` (`k = 1`), `A 1 = 1 → 6 → 3` reaches `3` in `2` steps rather than
+     `8k - 3 = 5`, and its maximum through this first hit of `3` is `6`; the orbit then cycles
+     `3 → 12 → 6 → 3`, so `12 = 3 * 2^(4k - 2)` is also its global maximum, attained at step `3`
+     but not strictly (it recurs on the cycle); this `k = 1` global-maximum fact is a direct
+     computation recorded here, not part of any theorem statement.
 -/
 
 @[expose] public section
@@ -488,9 +494,8 @@ theorem g_h_Phi (P : Polynomial (ZMod 2)) :
 
 /-- Recursive polynomials `D_k ∈ (ZMod 2)[X]` defined by `D_0 = 0`, `D_{k+1} = (X + 1) D_k + 1`,
 satisfying `X · D_k = (X + 1)^k + 1`. -/
-noncomputable def D : ℕ → Polynomial (ZMod 2)
-  | 0 => 0
-  | k + 1 => (X + 1) * D k + 1
+noncomputable def D (k : ℕ) : Polynomial (ZMod 2) :=
+  Nat.rec 0 (fun _ acc => (X + 1) * acc + 1) k
 
 theorem D_zero : D 0 = 0 := rfl
 
@@ -505,11 +510,11 @@ theorem two_mul_poly_eq_zero (P : Polynomial (ZMod 2)) : P + P = 0 := by
 theorem X_mul_D (k : ℕ) : X * D k = (X + 1) ^ k + 1 := by
   induction k with
   | zero =>
-    simp [D, two_mul_poly_eq_zero]
+    simp [D_zero, two_mul_poly_eq_zero]
   | succ k ih =>
-    unfold D
-    calc X * ((X + 1) * D k + 1)
-        = (X + 1) * (X * D k) + X := by ring
+    calc X * D (k + 1)
+        = X * ((X + 1) * D k + 1) := rfl
+      _ = (X + 1) * (X * D k) + X := by ring
       _ = (X + 1) * ((X + 1) ^ k + 1) + X := by rw [ih]
       _ = (X + 1) ^ (k + 1) + 1 + (X + X) := by ring
       _ = (X + 1) ^ (k + 1) + 1 := by rw [two_mul_poly_eq_zero, add_zero]
@@ -522,7 +527,7 @@ theorem alternating_invariant (k : ℕ) : ∀ m ≤ k,
   intro m hm
   induction m with
   | zero =>
-    simp [D, Phi, eval16_zero]
+    simp [D_zero, Phi, eval16_zero]
   | succ m ih =>
     rcases ih (by omega) with ⟨hTm, hSm⟩
     have hrem : 1 ≤ k - m := by omega
@@ -557,7 +562,8 @@ theorem alternating_at_4k_sub_one {k : ℕ} (hk : 1 ≤ k) :
   rw [hsplit, Function.iterate_add_apply, hprev, hstrip.2.2.2.2.1, g_h_Phi]
   have hDk : (X + 1) * D (k - 1) + 1 = D k := by
     have heq : k = (k - 1) + 1 := by omega
-    conv_rhs => rw [heq, D]
+    conv_rhs => rw [heq]
+    rfl
   rw [hDk]
   simp [A_zero]
 
@@ -801,8 +807,12 @@ theorem alternating_two_pow_strict_peak_and_first_hit {j : ℕ} (hj : 1 ≤ j) :
           Nat.pow_le_pow_right (by omega) (by omega)
         omega
 
-/-- Exact rational peak-to-square ratio formula for every `k ≥ 1`:
-`(3 * 2^(4k - 2)) / A_k^2 = (27 / 4) / (1 - (1/2)^(2k))^2`. -/
+/-- Algebraic identity for every `k ≥ 1`:
+`(3 * 2^(4k - 2)) / A_k^2 = (27 / 4) / (1 - (1/2)^(2k))^2`. This theorem does not assert that
+`3 * 2^(4k - 2)` is the maximum of the orbit of `A k`. The strict-global-maximum statement is
+proved here for `k = 2^j` with `j ≥ 1` (`alternating_two_pow_strict_peak_and_first_hit`); for
+`k = 1` the value `12` is also the orbit maximum, though not strictly (direct computation
+`1 → 6 → 3 → 12 → 6 → …`, not stated as a theorem); no claim is made for other `k`. -/
 theorem alternating_peak_ratio_eq {k : ℕ} (hk : 1 ≤ k) :
     (3 * (2 : ℝ) ^ (4 * k - 2)) / ((A k : ℝ) ^ 2) =
       (27 / 4 : ℝ) / (1 - (1 / 2 : ℝ) ^ (2 * k)) ^ 2 := by
@@ -862,8 +872,10 @@ theorem alternating_peak_ratio_tendsto :
     tendsto_const_nhds.div hden (by norm_num : (1 - (0 : ℝ)) ^ 2 ≠ 0)
   simpa using hquot
 
-/-- Sole exception `j = 0` (`k = 1`): `A 1 = 1 → 6 → 3` reaches `3` in `2` steps with peak `6`
-before `3` (distinct from `8 * 1 - 3 = 5` and `3 * 2^(4 * 1 - 2) = 12`). -/
+/-- Case `j = 0` (`k = 1`): `A 1 = 1 → 6 → 3` reaches `3` in `2` steps (not `8 * 1 - 3 = 5`),
+with maximum `6` through this first hit of `3` (not `3 * 2^(4 * 1 - 2) = 12`). The global orbit
+maximum is `12 = 3 * 2^(4 * 1 - 2)`, reached afterwards on the cycle `3 → 12 → 6 → 3` and
+recurring, so it is not strict (direct computation, not part of this theorem's statement). -/
 theorem alternating_j0_exception :
     A 1 = 1 ∧ T 1 = 6 ∧ T^[2] 1 = 3 ∧
     (∀ t ≤ 2, T^[t] 1 ≤ 6) ∧ (2 ≠ 8 * 1 - 3) ∧ (6 ≠ 3 * 2 ^ (4 * 1 - 2)) := by

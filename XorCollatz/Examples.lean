@@ -25,10 +25,12 @@ Formalizes in pure-kernel Lean 4 (`0 sorry`, `0 native_decide`):
      (entering `{3, 6, 12}` at step `11`, reaching `3` at step `13`, `4` odd steps, `9` halvings,
      global peak `192` at step `7`, plus Table 1 odd steps `5, 13, 25, 63`).
    - Section 1 Python box (`2^16 - 1` reaches `3` in `17` steps).
-   - Key sweep benchmarks from Proposition 6: `n = 179,477` (enters loop at step `143`),
-     `n = 87,381 = A_9` (reaches `3` in `111` steps, peak `68,719,476,732` at step `74`),
-     and `n = 764,837` (enters loop at step `157`, reaches `3` at step `159`, `47` odd steps,
-     peak `67,712,054,028` at step `38`).
+   - Orbit checkpoints for three benchmark starts from Proposition 6: `n = 179,477`
+     (`T^[143] = 12`, `T^[145] = 3`), `n = 87,381 = A_9` (`T^[74] = 68,719,476,732`,
+     `T^[111] = 3`), and `n = 764,837` (`T^[157] = 12`, `T^[159] = 3`, `47` odd steps,
+     `T^[38] = 67,712,054,028`). The sweep-wide extremal rankings that single out these starts
+     (longest entry, largest peak) are external computational observations from the companion
+     materials and are not proved here.
 2. **All 4 negative-mutation controls** from `recompute.py`.
 3. **Pure-kernel exhaustive convergence sweep (`1 ≤ n ≤ 10,000`):** every integer `1 ≤ n ≤ 10,000`
    reaches `3` under `T`, proved via sound fuel-bounded descent and strong induction.
@@ -198,8 +200,10 @@ theorem runTrack_eq {n : ℕ} (hn : n < 1024) (x : ℕ) :
   have h := runTrackAux_eq 10 0 n x 0 (by omega)
   simpa using h
 
-/-- Benchmark `n = 179,477` (longest entry `≤ 2^18`): enters `{3, 6, 12}` at step `143` (`12`),
-reaches `3` at step `145`, peak `4,231,065,648` at step `40`. -/
+/-- Benchmark `n = 179,477`: orbit checkpoints `T^[40] = 4,231,065,648`, `T^[143] = 12`,
+`T^[145] = 3`, and `43` odd steps among the first `143`. The companion sweep reports this start
+as the longest entry into `{3, 6, 12}` for `n ≤ 2^18` and step `40` as its peak; those rankings
+are external computational observations, not established by this theorem. -/
 theorem benchmark_179477 :
     T^[40] 179477 = 4231065648 ∧
     T^[143] 179477 = 12 ∧
@@ -215,8 +219,10 @@ theorem benchmark_179477 :
   rcases Prod.mk.inj h143 with ⟨h143a, h143b⟩
   exact ⟨h40, h143a, h145, h143b⟩
 
-/-- Benchmark `n = 87,381 = A_9` (largest peak `≤ 2^18`): peak `68,719,476,732` at step `74`,
-enters `{3, 6, 12}` at step `109`, reaches `3` at step `111`. -/
+/-- Benchmark `n = 87,381 = A_9`: orbit checkpoints `T^[74] = 68,719,476,732`, `T^[109] = 12`,
+and `T^[111] = 3`. The companion sweep reports this start as having the largest peak for
+`n ≤ 2^18`; that ranking is an external computational observation, not established by this
+theorem. -/
 theorem benchmark_87381 :
     A 9 = 87381 ∧
     T^[74] 87381 = 68719476732 ∧
@@ -232,8 +238,10 @@ theorem benchmark_87381 :
   dsimp only at h74 h109 h111
   exact ⟨hA, h74, h109, h111⟩
 
-/-- Benchmark `n = 764,837` (longest entry `≤ 10^6`): peak `67,712,054,028` at step `38`,
-enters `{3, 6, 12}` at step `157` (`12`), reaches `3` at step `159`, with `47` odd steps. -/
+/-- Benchmark `n = 764,837`: orbit checkpoints `T^[38] = 67,712,054,028`, `T^[157] = 12`,
+`T^[159] = 3`, and `47` odd steps among the first `157`. The companion sweep reports this start
+as the longest entry into `{3, 6, 12}` for `n ≤ 10^6` and step `38` as its peak; those rankings
+are external computational observations, not established by this theorem. -/
 theorem benchmark_764837 :
     T^[38] 764837 = 67712054028 ∧
     T^[157] 764837 = 12 ∧
@@ -263,8 +271,11 @@ theorem mutation1_no_carries_trivial :
   rw [Nat.testBit_xor, Nat.testBit_xor]
   cases (2 * n).testBit i <;> cases (n + 1).testBit i <;> rfl
 
-/-- Mutation 2: `k = 1` (`j = 0`, `A_1 = 1`) is a genuine exception to the `j ≥ 1` formulas
-`8k - 3 = 5` steps and peak `3 * 2^(4k - 2) = 12` (it reaches `3` in `2` steps with peak `6`). -/
+/-- Mutation 2: `k = 1` (`j = 0`, `A_1 = 1`) departs from the `j ≥ 1` first-hit formula: it
+reaches `3` in `2` steps rather than `8k - 3 = 5`, with maximum `6` (not `3 * 2^(4k - 2) = 12`)
+through this first hit of `3`. Its global orbit maximum is `12`, attained on the cycle
+`3 → 12 → 6 → 3` and recurring, so not strict (direct computation, not part of this
+theorem's statement). -/
 theorem mutation2_alternating_k1_exception :
     A 1 = 1 ∧ T^[2] 1 = 3 ∧ (2 ≠ 8 * 1 - 3) ∧ (T 1 = 6) ∧ (6 ≠ 3 * 2 ^ (4 * 1 - 2)) := by
   decide

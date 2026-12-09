@@ -13,3 +13,4 @@ public import XorCollatz.Alternating
 public import XorCollatz.Swapped
 public import XorCollatz.CycleExclusion
 public import XorCollatz.Examples
+public import XorCollatz.PaperDraft2
