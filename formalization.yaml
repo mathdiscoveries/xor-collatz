@@ -24,15 +24,15 @@ project:
 
 classification:
   arxiv: ["math.NT", "math.DS"]
-  msc2020: ["11B83", "11A63", "11Y55", "68V20"]
+  msc2020: ["11B83", "11A63", "11Y55"]
 
 sources:
   - title: "XOR Collatz: Structural Companion Theorems, Two-Phase Carry Drift, and Computational Evidence Below 2^36"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/xor-collatz"
+    id: "https://doi.org/10.5281/zenodo.25338021"
     type: paper
-    location: "https://mathdiscoveries.org/results/xor-collatz"
+    location: "https://doi.org/10.5281/zenodo.25338021"
     relationship: formalizes
     author_endorsement: participated
     note: >-
@@ -46,6 +46,7 @@ sources:
       Conjecture 7 (global convergence of every n >= 1 to 3 -> 12 -> 6 -> 3) remains open, and
       secondary Proposition 8 (computational sweeps below 2^36) sits outside Lean. Generated and
       checked by AI systems. No human mathematician has yet refereed the proof.
+      Companion page: https://mathdiscoveries.org/results/xor-collatz.
   - title: "The 3x+1 problem: An annotated bibliography (1963-1999)"
     authors:
       - "Jeffrey C. Lagarias"
@@ -73,6 +74,68 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "OEIS entry read in full; records the nearest carry-less relative in the family (a*n + 1) XOR (a - 1)*n."
+  - title: "A polynomial analogue of the 3n + 1 problem"
+    authors:
+      - "K. Hicks"
+      - "G. L. Mullen"
+      - "J. L. Yucas"
+      - "R. Zavislak"
+    id: "doi:10.1080/00029890.2008.11920572"
+    type: paper
+    location: "The American Mathematical Monthly 115(7) (2008), 615-622"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text not read; consulted only via Lagarias's annotated bibliographies (items 35, 107) and secondary summaries. Introduces the polynomial Collatz map over F_2[x] with odd branch P -> (x + 1)P + 1 (when P(0) = 1) and even branch P/x (when P(0) = 0); Theorem 4 embeds that odd branch unconditionally on all P in F_2[x] into the integer XOR map via g o h (sharing only the odd branch), so Theorem 4's contribution is this base-16 embedding and the resulting A_k climb/peak bounds, not the polynomial map itself."
+  - title: "On Collatz Conjecture for binary polynomials"
+    authors:
+      - "Luis H. Gallardo"
+      - "Olivier Rahavandrainy"
+    id: "https://arxiv.org/abs/2308.01181"
+    type: paper
+    location: "arXiv:2308.01181 (2023)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract read only; full text not read. Neighbouring Collatz variant for polynomials over F_2, distinct from the integer XOR map."
+  - title: "On the stopping time of the Collatz map in F_2[x]"
+    authors:
+      - "Gil Alon"
+      - "Angelot Behajaina"
+      - "Elad Paran"
+    id: "https://arxiv.org/abs/2401.03210"
+    type: paper
+    location: "arXiv:2401.03210 (2024)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract read only; full text not read. Bounds stopping times for the Collatz map in F_2[x] by O(deg(f)^1.5), distinct from the integer XOR map."
+  - title: "A variant of Collatz's Conjecture over Binary Polynomials"
+    authors:
+      - "Luis H. Gallardo"
+      - "Olivier Rahavandrainy"
+    id: "https://arxiv.org/abs/2510.07530"
+    type: paper
+    location: "arXiv:2510.07530 (2025)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Abstract read only; full text not read. Neighbouring Collatz analogue over F_2[x]; abstract names no integer XOR map."
+  - title: "A generalization of the Syracuse algorithm in F_q[x]"
+    authors:
+      - "K. R. Matthews"
+      - "G. M. Leigh"
+    id: "doi:10.1016/0022-314X(87)90032-1"
+    type: paper
+    location: "Journal of Number Theory 25(3) (1987), 274-278"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text not read; consulted only via Lagarias's annotated bibliography (Part I, item 122) and secondary summaries. Background on generalized Syracuse maps over F_q[x]."
+  - title: "A stopping time problem on the positive integers"
+    authors:
+      - "Riho Terras"
+    id: "doi:10.4064/aa-30-3-241-252"
+    type: paper
+    location: "Acta Arithmetica 30(3) (1976), 241-252"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text not read; consulted via Lagarias's annotated bibliography and secondary summaries. Classical parity-vector equidistribution theorem for 3n + 1 providing context for Theorem 1."
 
 related_formalizations: []
 
@@ -98,20 +161,14 @@ automation:
     - method: agent
       models: []
       framework: "AI systems"
-      tool_setup: "Lean 4.35 + Mathlib with local lake build and XorCollatz/VerifyDraft2.lean axiom checks; Palomar Comparator checks Solution.lean against Challenge.lean when the package is replayed after submission."
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first pure-kernel Lean 4 formalization of the structural XOR Collatz theorems."
   spend_usd: "not tracked"
-  notes: >-
-    The human author handled problem selection, workflow operation, and release
-    curation; AI systems carried out mathematical discovery and Lean 4 formalization; mechanical
-    checking was performed locally by lake build, the Lean 4.35 kernel, and
-    XorCollatz/VerifyDraft2.lean; Palomar Comparator replay follows submission. Specific AI model identities and versions are unrecorded (models: []). No
-    human mathematician has yet refereed the proof.
-
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
 fidelity:
   divergences: >-
     None on the 6 compared headline theorems (paper_thm1_parity_and_carry,
@@ -141,8 +198,9 @@ alignment:
     - name: "paper_prop3_mersenne_collapse"
       informal: "Proposition 3: for every m >= 1, h(2^m - 1) = 3*2^m, intermediate iterates exceed 3, and T^[m + 1](2^m - 1) = 3."
     - name: "paper_thm4_alternating"
-      informal: "Theorem 4: alternating-bit climb A_k = (4^k - 1)/3, base-16 F_2[x] dynamics, strict peak 3*2^(4k - 2) at k = 2^j with peak/A_k^2 -> 27/4, and sole j = 0 exception."
+      informal: "Theorem 4: alternating-bit climb A_k = (4^k - 1)/3, base-16 F_2[x] dynamics, strict peak 3*2^(4k - 2) at k = 2^j with peak/A_k^2 -> 27/4, and sole j = 0 exception. Embeds the odd branch P -> (x + 1)P + 1 of the Hicks-Mullen-Yucas-Zavislak (2008) polynomial 3n + 1 analogue into the integer XOR map via g o h, unconditionally on all P in F_2[x] (sharing only the odd branch); the contribution is this base-16 embedding and the resulting A_k climb/peak bounds, not the polynomial map itself."
     - name: "paper_thm5_swapped"
       informal: "Theorem 5: non-increasing odd bit lengths and global convergence of Ttilde to {1, 4, 2} or {3, 6}."
     - name: "paper_prop6_kernel_verification"
       informal: "Proposition 6: pure-kernel short-cycle exclusion (L <= 12 shortcut, p <= 18 plain), convergence for 1 <= n <= 10,000, worked orbits, benchmarks, and four negative controls."
+acknowledgements: "Built on Lean 4 and Mathlib; background literature and neighbouring polynomial Collatz results are credited in sources."

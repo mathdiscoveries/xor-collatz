@@ -14,7 +14,7 @@ import Mathlib.Tactic
 /-!
 # Exact `2`-Adic Column Automaton and Short-Cycle Exclusion (`L ≤ 12`)
 
-Formalizes the exact `2`-adic finite-state column automaton (Section 4.2, eq. (7) of Draft 1)
+Formalizes the exact `2`-adic finite-state column automaton
 and proves in pure-kernel Lean 4 that NO cycle of `T` other than `3 → 12 → 6 → 3` exists with
 shortcut length `1 ≤ L ≤ 12` (equivalently plain period `1 ≤ p ≤ 18`), regardless of element
 magnitude:
@@ -329,7 +329,7 @@ theorem testBit_rotR {L v : ℕ} (hL : 1 ≤ L) (hv : v < 2 ^ L) (i : ℕ) :
       Nat.testBit_eq_false_of_lt (lt_of_lt_of_le hv (Nat.pow_le_pow_right (by omega) (by omega)))
     simp [hnotlast, hfalse]
 
-/-- One column step of the exact `2`-adic finite-state automaton (eq. (7) in Draft 1). -/
+/-- One column step of the exact `2`-adic finite-state automaton. -/
 def stepCol (L pat : ℕ) (st : ℕ × ℕ) : ℕ × ℕ :=
   let prevX := st.1
   let carry := st.2

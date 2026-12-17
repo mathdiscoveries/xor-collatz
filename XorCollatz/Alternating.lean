@@ -186,7 +186,7 @@ theorem bitLen_A {k : ℕ} (hk : 1 ≤ k) : bitLen (A k) = 2 * k - 1 := by
   · rw [hsub]; omega
   · omega
 
-/-- **Step 1 (Tail-stripping identity, eq. (5) in Draft 1):** For all `a ≥ 0` and `r ≥ 1`,
+/-- **Step 1 (Tail-stripping identity):** For all `a ≥ 0` and `r ≥ 1`,
 letting `x = a * 4^r + A r`:
 - `x` and `S x` are both odd,
 - `h x = h a * 4^r + 2 * A r`,
@@ -483,7 +483,7 @@ theorem Gstep_Phi : ∀ (d : ℕ) (P : Polynomial (ZMod 2)), P.natDegree ≤ d �
       rw [hval_add]
       ring
 
-/-- **Step 2 (Base-16 nibble reduction, eq. (6) in Draft 1):**
+/-- **Step 2 (Base-16 nibble reduction):**
 `g (h (Phi P)) = Phi ((X + 1) * P + 1)` for every `P : Polynomial (ZMod 2)`. -/
 theorem g_h_Phi (P : Polynomial (ZMod 2)) :
     g (h (Phi P)) = Phi ((X + 1) * P + 1) := by

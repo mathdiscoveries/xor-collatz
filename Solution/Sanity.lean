@@ -11,5 +11,5 @@ public import XorCollatz.Sanity
 # Legacy Compatibility Wrapper for `XorCollatz.Sanity`
 
 Re-exports the pure-kernel `XorCollatz.Sanity` calibration suite bound to the
-Draft 2/3 `XorCollatz.PaperDraft2` headline formalization.
+`XorCollatz.PaperDraft2` headline formalization.
 -/

@@ -17,9 +17,9 @@ public import XorCollatz.Examples
 import Mathlib.Tactic
 
 /-!
-# Draft 2 Headline Bundles for `xor-collatz` (`XorCollatz.PaperDraft2`)
+# Headline Theorem Bundles for `xor-collatz` (`XorCollatz.PaperDraft2`)
 
-Pure-kernel, 100% additive headline theorem bundles aligning Draft 2 Theorems 1--2,
+Pure-kernel, 100% additive headline theorem bundles aligning Theorems 1--2,
 Proposition 3, Theorems 4--5, and Proposition 6 one-to-one with the formal library
 (`XorCollatz`, zero `sorry`, zero `native_decide`, standard 3 axioms only):
 
@@ -51,7 +51,7 @@ namespace XorCollatz
 
 open Polynomial
 
-/-- **Draft 2 Theorem 1 (Fair-Parity Bijection and Carry Identity):**
+/-- **Theorem 1 (Fair-Parity Bijection and Carry Identity):**
 1. Bit-level semantics of `bitDiff b a` (`b & ¬a`);
 2. For every odd `n ≥ 1`, `h(n)` is even, satisfies `h(n) = (n + 1) + 2 * bitDiff (2n) (3n + 1)`
    (equivalently `(n + 1) + 2 * (2n - ((3n + 1) & 2n))`), `(n + 1) + 2^(v2(n + 1) + 1) ≤ h(n)`,
@@ -77,7 +77,7 @@ theorem paper_thm1_parity_and_carry :
      fun n => parityVecZMod_natCast k n,
      parityVec_bijective_zmod hk⟩⟩
 
-/-- **Draft 2 Theorem 2 (The `11`-Regime and Exact Bit-Length Walk):**
+/-- **Theorem 2 (The `11`-Regime and Exact Bit-Length Walk):**
 1. Equivalence of `in11Regime x` with `3 ≤ x` and leading two binary digits `11`;
 2. Closure of `in11Regime` under `T` with exact bit-length steps `+2` (odd) and `-1` (even);
 3. Universal entry within at most `2 * bitLen n - 1` plain steps for every `n ≥ 1`;
@@ -126,7 +126,7 @@ theorem paper_thm2_walk_11_regime :
   subst hL
   exact ⟨h11, hev, hp_eq, ho_pos, r, hr, hsc⟩
 
-/-- **Draft 2 Proposition 3 (Mersenne Collapse):**
+/-- **Proposition 3 (Mersenne Collapse):**
 For every `m ≥ 1`, `h(2^m - 1) = 3 * 2^m`, every intermediate step `1 ≤ t ≤ m` satisfies
 `T^[t] (2^m - 1) = 3 * 2^(m + 1 - t) > 3`, and `T^[m + 1] (2^m - 1) = 3` (returning to `3`
 after `3` steps when `m = 2`). -/
@@ -139,7 +139,7 @@ theorem paper_prop3_mersenne_collapse :
    fun _ hm _ ht1 htm => mersenne_orbit_before_three hm ht1 htm,
    fun _ hm => mersenne_reaches_three hm⟩
 
-/-- **Draft 2 Theorem 4 (Alternating-Bit Climb and Hidden `𝔽₂[x]` Dynamics):**
+/-- **Theorem 4 (Alternating-Bit Climb and Hidden `𝔽₂[x]` Dynamics):**
 1. For every `k ≥ 1`, `A k = (4^k - 1) / 3` has `bitLen (A k) = 2k - 1` and `3 * A k + 1 = 4^k`;
 2. `X * D k = (X + 1)^k + 1` in `(ZMod 2)[X]` and `g (h (Phi P)) = Phi ((X + 1) * P + 1)`;
 3. For every `k ≥ 1`, the first `4k` plain steps from `A k` alternate odd and even and arrive at
@@ -186,7 +186,7 @@ theorem paper_thm4_alternating :
     have hk : 1 ≤ 2 ^ j := Nat.one_le_two_pow
     exact ⟨h1.1, h1.2.2, h2.1, h2.2, alternating_peak_ratio_eq hk⟩
 
-/-- **Draft 2 Theorem 5 (Convergence of the Swapped-Order Companion):**
+/-- **Theorem 5 (Convergence of the Swapped-Order Companion):**
 Along every `Ttilde`-orbit from `n ≥ 1`, odd iterates have non-increasing bit length, every
 `n ≥ 1` enters either `1 → 4 → 2 → 1` or `3 → 6 → 3`, and every positive cycle lies in
 `{1, 4, 2}` or `{3, 6}`. -/
@@ -199,7 +199,7 @@ theorem paper_thm5_swapped :
   ⟨theorem5_swapped.1, theorem5_swapped.2.1, theorem5_swapped.2.2,
    ⟨Ttilde_one, Ttilde_four, Ttilde_two, Ttilde_three, Ttilde_six⟩⟩
 
-/-- **Draft 2 Proposition 6 (Pure-Kernel Short-Cycle Exclusion, Local Convergence Sweep, Worked
+/-- **Proposition 6 (Pure-Kernel Short-Cycle Exclusion, Local Convergence Sweep, Worked
 Examples, Verified Benchmarks, and Mutation Controls):**
 1. Pure-kernel exact `2`-adic column-automaton exclusion: no nontrivial shortcut cycle of length
    `1 ≤ L ≤ 12` (`x = 3 ∨ x = 6`) and no nontrivial plain cycle of period `1 ≤ p ≤ 18`

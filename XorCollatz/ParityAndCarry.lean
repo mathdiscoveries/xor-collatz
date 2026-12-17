@@ -165,7 +165,7 @@ theorem bitDiff_le_left (b a : ℕ) : bitDiff b a ≤ b := by
 
 /-! ## Section 2: Carry Identity and Strict Bounds for `h(n)` -/
 
-/-- Exact carry identity (eq. (3) in Draft 1): `h(n) = (n + 1) + 2 * (2n & ~(3n + 1))`. -/
+/-- Exact carry identity: `h(n) = (n + 1) + 2 * (2n & ~(3n + 1))`. -/
 theorem h_carry_identity (n : ℕ) :
     h n = (n + 1) + 2 * bitDiff (2 * n) (3 * n + 1) := by
   unfold h
@@ -408,7 +408,7 @@ theorem testBit_add_two_pow_self (a j : ℕ) :
   · have h2 : (q + 1) % 2 = 1 := by omega
     simp [h1, h2]
 
-/-- Key bit-flip lemma (eq. (4) in Draft 1): for `k ≥ 2`,
+/-- Key bit-flip lemma: for `k ≥ 2`,
 `S(n + 2^(k - 1)) ≡ S(n) + 2^(k - 2) (mod 2^(k - 1))`. -/
 theorem S_add_pow_two_mod {k : ℕ} (hk : 2 ≤ k) (n : ℕ) :
     S (n + 2 ^ (k - 1)) % 2 ^ (k - 1) = (S n + 2 ^ (k - 2)) % 2 ^ (k - 1) := by

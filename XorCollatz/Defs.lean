@@ -15,7 +15,7 @@ import Mathlib.Tactic
 # Core Definitions and Foundational Lemmas for `XorCollatz`
 
 Formalizes the core definitions, basic arithmetic/bit-length toolkit, and open conjecture
-statement for the XOR Collatz map (`xor-collatz`, S01):
+statement for the XOR Collatz map (`xor-collatz`):
 
 1. Odd branch `h(n) = (3n + 1) ⊕ 2n`, plain map `T(n)`, and shortcut map `S(n)`.
 2. Binary bit length `bitLen(n) = ⌊log₂ n⌋ + 1` (for `n ≥ 1`, `0` at `0`) and its equivalence
@@ -74,12 +74,12 @@ def IsShortcutCycle (x L : ℕ) : Prop :=
 def ReachesThree (n : ℕ) : Prop :=
   ∃ t : ℕ, T^[t] n = 3
 
-/-- **Open Conjecture (`xor-collatz`, S01, Conj. 8 part 1):** every integer `n ≥ 1` eventually
+/-- **Open Conjecture (`xor-collatz`, Conjecture 7 part 1):** every integer `n ≥ 1` eventually
 reaches `3` under repeated iteration of `T`. Stated faithfully; NOT claimed proved. -/
 def XorCollatzConjecture : Prop :=
   ∀ n : ℕ, 1 ≤ n → ReachesThree n
 
-/-- **Open Problem (Conj. 8 part 2):** every positive cycle of `T` lies in the trivial loop
+/-- **Open Problem (Conjecture 7 part 2):** every positive cycle of `T` lies in the trivial loop
 `3 → 12 → 6 → 3`. Stated faithfully; NOT claimed proved. -/
 def NoNontrivialCyclesConjecture : Prop :=
   ∀ x p : ℕ, IsCycle x p → InTrivialLoop x

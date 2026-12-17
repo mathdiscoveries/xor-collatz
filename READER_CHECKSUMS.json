@@ -1,30 +1,1001 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
+      "path": ".zenodo.json",
+      "source_sha256": "187716626c249f60dff5653ecad497ccd8c03b2312c076d74199dae76bde790b",
+      "source_lines": 61,
+      "reader_sha256": "782f486aa0eacfaa51a58c5a5fad74933b571de38251492f0071f93afc82c720",
+      "reader_lines": 76,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "README.md",
-      "source_sha256": "5f10a0d0f9175060472a70c649659653ec381390d8723b3051003c7b0c3cd993",
-      "source_lines": 25,
-      "reader_sha256": "80c8f602a5cdb826e9160b263e1e1dea23734b3f6faa4d0f99781eb9d600f4fa",
-      "reader_lines": 27,
+      "source_sha256": "0662f1737a428aa4eb52638a5dcff9b656a0ca8cc87fd2802be4d55b0050b85f",
+      "source_lines": 31,
+      "reader_sha256": "e184ede5aaf35411441d293c6b57bba5557c64b66f027d89cee7f8fe8c9cfe42",
+      "reader_lines": 33,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "XorCollatz/Alternating.lean",
+      "source_sha256": "5132c85603e421c98bbb8972f94b3b690d54b579bcbbb47cdcde25140afdda5c",
+      "source_lines": 910,
+      "reader_sha256": "5132c85603e421c98bbb8972f94b3b690d54b579bcbbb47cdcde25140afdda5c",
+      "reader_lines": 910,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "5e949af7d364e9fd0aa2b15fd23d13fcb3c21ca499fe372dd87199523f096d02",
+      "dossier_code_sha256": "374591bf5b51ea34be5f5e6cb81f19f87a870f2a2e0d103d61e46a6e4d3ab8e5",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "mod_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          392,
+          false,
+          "mod_doc"
+        ],
+        [
+          392,
+          false,
+          "decl_doc"
+        ],
+        [
+          401,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          431,
+          false,
+          "decl_doc"
+        ],
+        [
+          438,
+          false,
+          "decl_doc"
+        ],
+        [
+          452,
+          false,
+          "mod_doc"
+        ],
+        [
+          452,
+          false,
+          "decl_doc"
+        ],
+        [
+          462,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "decl_doc"
+        ],
+        [
+          509,
+          false,
+          "decl_doc"
+        ],
+        [
+          541,
+          false,
+          "decl_doc"
+        ],
+        [
+          594,
+          false,
+          "decl_doc"
+        ],
+        [
+          671,
+          false,
+          "decl_doc"
+        ],
+        [
+          701,
+          false,
+          "decl_doc"
+        ],
+        [
+          727,
+          false,
+          "decl_doc"
+        ],
+        [
+          733,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "XorCollatz/CycleExclusion.lean",
+      "source_sha256": "25d7e15bd3c34f8f12a1d9ce90eba2776bc54aecaf578034085fc2f23fb0d49f",
+      "source_lines": 970,
+      "reader_sha256": "25d7e15bd3c34f8f12a1d9ce90eba2776bc54aecaf578034085fc2f23fb0d49f",
+      "reader_lines": 970,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f14ba99efc001246b825e81ac2c445f4161dabb1af02da69dd908be7d07617f4",
+      "dossier_code_sha256": "607daa9aefb3bef0cb49c684559bb887fce3a263ac114e41dd9136c64510eb25",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "mod_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          312,
+          false,
+          "decl_doc"
+        ],
+        [
+          354,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ],
+        [
+          413,
+          false,
+          "decl_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          466,
+          false,
+          "mod_doc"
+        ],
+        [
+          466,
+          false,
+          "decl_doc"
+        ],
+        [
+          487,
+          false,
+          "decl_doc"
+        ],
+        [
+          523,
+          false,
+          "decl_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          621,
+          false,
+          "decl_doc"
+        ],
+        [
+          650,
+          false,
+          "decl_doc"
+        ],
+        [
+          683,
+          false,
+          "decl_doc"
+        ],
+        [
+          697,
+          false,
+          "decl_doc"
+        ],
+        [
+          711,
+          false,
+          "decl_doc"
+        ],
+        [
+          754,
+          false,
+          "mod_doc"
+        ],
+        [
+          791,
+          false,
+          "decl_doc"
+        ],
+        [
+          803,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "XorCollatz/Defs.lean",
+      "source_sha256": "b14f6d77825d84d45a9fb8474411c67ed13be8c55eff329f2455b53487ace8cb",
+      "source_lines": 370,
+      "reader_sha256": "b14f6d77825d84d45a9fb8474411c67ed13be8c55eff329f2455b53487ace8cb",
+      "reader_lines": 370,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "a8e703062cc64adc5e4a2982aa2928fbc7570143ea5a0125a8ed54eaad36060d",
+      "dossier_code_sha256": "a4852aea708a850095bd580ae88cd01ae9f3252936faf6b8204f56480efd1366",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "mod_doc"
+        ],
+        [
+          178,
+          false,
+          "mod_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "XorCollatz/Examples.lean",
+      "source_sha256": "307285590cfc77ce8b5ab05ead6e97e03e694923d62c23a7841511445124c426",
+      "source_lines": 466,
+      "reader_sha256": "307285590cfc77ce8b5ab05ead6e97e03e694923d62c23a7841511445124c426",
+      "reader_lines": 466,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "8416da3c9c01ea4e1ce6be88c470e7d9d5cacb075b07a73a85cb1ede67853450",
+      "dossier_code_sha256": "89adf15ca073b5546ec7030f4f4f25bbf33f4ce4f9a1307dc9ee7178f40565ba",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "mod_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "mod_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "dossier_sha256s": [
+        "8416da3c9c01ea4e1ce6be88c470e7d9d5cacb075b07a73a85cb1ede67853450",
+        "013a26e9f04844773fd57474ac38d6339d1f7dbd8cc0aba01150e25b9dd5558c"
+      ]
+    },
+    {
+      "path": "XorCollatz/PaperDraft2.lean",
+      "source_sha256": "b7d1f771c8adbb2bf5924e42c4f0f4f2e9b4a8c77789fc28d88a4f9cec546713",
+      "source_lines": 259,
+      "reader_sha256": "b7d1f771c8adbb2bf5924e42c4f0f4f2e9b4a8c77789fc28d88a4f9cec546713",
+      "reader_lines": 259,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "3f84bc8c0414bdbab9e8d7299e4320fa050c4b1a1a9fa3872ffd88bc852e5f0a",
+      "dossier_code_sha256": "4676f443c1b788e33972b7c36016a84912941a764af7886de93dd023789489fb",
+      "dossier_doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "XorCollatz/ParityAndCarry.lean",
+      "source_sha256": "92f40631479ef174436bddd1b82958a84004befa46902b1bf11a4ac8e70218e1",
+      "source_lines": 601,
+      "reader_sha256": "92f40631479ef174436bddd1b82958a84004befa46902b1bf11a4ac8e70218e1",
+      "reader_lines": 601,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "16c4cfc067d3fdde4c0187f4644de1986ff32bff230c5d0d7fe703114f59982e",
+      "dossier_code_sha256": "fc5fc23b1d62760d28375777f6e7a2bab2702321549a9f42f5ff2b4b556b6354",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "mod_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "mod_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          259,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          324,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          461,
+          false,
+          "decl_doc"
+        ],
+        [
+          468,
+          false,
+          "decl_doc"
+        ],
+        [
+          475,
+          false,
+          "decl_doc"
+        ],
+        [
+          483,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "XorCollatz/Verify.lean",
+      "source_sha256": "ba1661a344a49f6843d7fa409608e28de03945b86b17ab303bfce780a3d8cbc2",
+      "source_lines": 314,
+      "reader_sha256": "ba1661a344a49f6843d7fa409608e28de03945b86b17ab303bfce780a3d8cbc2",
+      "reader_lines": 314,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "7828e7ef1c1d680d5a850bc8bc3317cba5f23e44cd20ec2812c5b6f69696ef77",
+      "dossier_code_sha256": "ce62f2689e6bd915edabe6df5f9b6703965a4da31dbefd559091d3ab83482f78",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "XorCollatz/Walk11Regime.lean",
+      "source_sha256": "1f8aace315778657618500cbb4f148b04ffc601a07a4071b7ed3ed021ed99ab2",
+      "source_lines": 673,
+      "reader_sha256": "1f8aace315778657618500cbb4f148b04ffc601a07a4071b7ed3ed021ed99ab2",
+      "reader_lines": 673,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "c1ae620b4517b145cbc25420cb811182650c9f0b925fb60d5f6c93e5df99bc5b",
+      "dossier_code_sha256": "308de7d635d7b5a9e5e1b781612c9ab7ec67eca4156f5652556b407ce0ef529b",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "mod_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "mod_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          394,
+          false,
+          "decl_doc"
+        ],
+        [
+          400,
+          false,
+          "mod_doc"
+        ],
+        [
+          400,
+          false,
+          "decl_doc"
+        ],
+        [
+          403,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          435,
+          false,
+          "decl_doc"
+        ],
+        [
+          464,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          542,
+          false,
+          "decl_doc"
+        ]
+      ]
     },
     {
       "path": "XorCollatz/fidelity.json",
       "source_sha256": "012e07e8c420406d62f53f005178ed305ff69dbcc9f3daaeb0dacbe2aae7a53c",
       "source_lines": 224,
-      "reader_sha256": "9532cd10044342041b2619593eea0af0f721016a420ed4f214c75e78c0080745",
-      "reader_lines": 195,
+      "reader_sha256": "c19699b2e1dad7f68f919be68ded04644fa9c4e5cff9874a2a181ff2aaa18b76",
+      "reader_lines": 204,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "XorCollatz/receipt.json",
-      "source_sha256": "1870326c00ef4fa616ea5808e35aa45f6bbabc7c2d78090e1bcc6a6d6e8f85ae",
-      "source_lines": 3321,
-      "reader_sha256": "2b79415ae09ff6a08a8a5ff2d5cc0c93f974aabc2d47b8ee86b3037f5f0f76aa",
-      "reader_lines": 3210,
+      "source_sha256": "e63b100d743f891a100608eee8af4669da5ead66756d9993a978dfb1213cc70d",
+      "source_lines": 3480,
+      "reader_sha256": "c3888ddd69e356661f3f4f2fb7bb600936c078711cd9b3bc37ec4b0e5e41b270",
+      "reader_lines": 3209,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "6d6e6118b6a738568a9459fff59d338ed124ead97722ba91e387a574dffecd0c",
+      "source_lines": 207,
+      "reader_sha256": "1474e6cf602d3d3f0e73c1f7565c51b7b11572ebd0d518314693f7a2562e970f",
+      "reader_lines": 206,
+      "summary": "standalone reader metadata export"
     },
     {
       "path": "lake-manifest.json",

@@ -8,10 +8,11 @@ module
 public import XorCollatz.PaperDraft2
 
 /-!
-# Complete Unified Pure-Kernel Axiom Verification Audit for `XorCollatz` (Draft 2)
+# Complete Unified Pure-Kernel Axiom Verification Audit for `XorCollatz`
 
-Prints the Lean 4 kernel axioms used by every public theorem and lemma in
-`XorCollatz`. A clean audit must show ONLY Lean's standard axioms
+Prints the Lean 4 kernel axioms used by the 278 explicitly queried public theorems
+and lemmas in `XorCollatz` (excluding compiler-generated auxiliary theorems such as
+`*.eq_1` and unqueried definitions). A clean audit must show ONLY Lean's standard axioms
 (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`,
 `Lean.ofReduceBool`, `Lean.trustCompiler`, or any custom axiom.
 -/
@@ -304,7 +305,7 @@ Prints the Lean 4 kernel axioms used by every public theorem and lemma in
 #print axioms XorCollatz.all_reach_three_le_10000
 #print axioms XorCollatz.all_reach_three_le_1000
 
--- PaperDraft2.lean (6 public Draft 2 headline theorems)
+-- PaperDraft2.lean (6 public headline theorems)
 #print axioms XorCollatz.paper_thm1_parity_and_carry
 #print axioms XorCollatz.paper_thm2_walk_11_regime
 #print axioms XorCollatz.paper_prop3_mersenne_collapse

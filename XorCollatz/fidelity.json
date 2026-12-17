@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target": "XorCollatz",
-  "sources_sha256": "fb5824ebb2386b6d6a87d2bfeefdf5bc4f8e2e68f303fe90276b35cf6afab4b2",
+  "sources_sha256": "9366d55e921c3fac7ad0ab9bd476c221fa6d4861f35e957b1c8250bea58196a0",
   "claims": [
     {
       "claim_id": "C1",
@@ -188,8 +188,17 @@
       "kind": "modulo_operator",
       "declaration": "XorCollatz.v2",
       "justification": "m % 2 = 0 tests evenness of a nonzero m; v2(0) = 0 junk is unreachable in the the formal specification (only v2(n+1) with n+1 >= 2 is used)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "XorCollatz.v2.eq_def",
+      "justification": "Auto-generated unfolding equation of v2; same justification as v2 (exact halving of a nonzero even m)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "XorCollatz.v2.eq_def",
+      "justification": "Auto-generated unfolding equation of v2; same parity test as v2."
     }
   ],
-  "omitted_internal_footgun_signoffs": 2,
   "shipped_source_files": 16
 }

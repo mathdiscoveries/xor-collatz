@@ -18,7 +18,7 @@ import Mathlib.Tactic
 
 Formalizes in pure-kernel Lean 4 (`0 sorry`, `0 native_decide`):
 
-1. **Worked examples (Draft 1 Sections 1–2, Table 1, Proposition 6 part 1):**
+1. **Worked examples (introductory examples, Table 1, Proposition 6 part 3):**
    - The `3`-cycle `3 → 12 → 6 → 3`.
    - `h(25) = 126` (`3 * 25 + 1 = 76`, `2 * 25 = 50`).
    - Full `13`-step orbit of `5`: `5 → 26 → 13 → 50 → 25 → 126 → 63 → 192 → 96 → 48 → 24 → 12 → 6 → 3`
@@ -31,7 +31,7 @@ Formalizes in pure-kernel Lean 4 (`0 sorry`, `0 native_decide`):
      `T^[38] = 67,712,054,028`). The sweep-wide extremal rankings that single out these starts
      (longest entry, largest peak) are external computational observations from the companion
      materials and are not proved here.
-2. **All 4 negative-mutation controls** from `recompute.py`.
+2. **All 4 negative-mutation controls** from the companion verification script.
 3. **Pure-kernel exhaustive convergence sweep (`1 ≤ n ≤ 10,000`):** every integer `1 ≤ n ≤ 10,000`
    reaches `3` under `T`, proved via sound fuel-bounded descent and strong induction.
 -/
@@ -257,7 +257,7 @@ theorem benchmark_764837 :
   rcases Prod.mk.inj h157 with ⟨h157a, h157b⟩
   exact ⟨h38, h157a, h159, h157b⟩
 
-/-! ## Section 2: Four Negative-Mutation Controls (`recompute.py`) -/
+/-! ## Section 2: Four Negative-Mutation Controls -/
 
 /-- Mutation 1: dropping carries `((2n ⊕ (n + 1)) ⊕ 2n)` returns `n + 1` identically, breaking
 both `h(3) = 12` and `h(25) = 126`. -/
