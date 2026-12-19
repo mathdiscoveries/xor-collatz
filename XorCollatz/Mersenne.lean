@@ -17,7 +17,7 @@ Formalizes Proposition 3 (`prop:mersenne`) of the XOR Collatz preprint in pure-k
 For every integer `m ≥ 1`:
 1. `h (2 ^ m - 1) = 3 * 2 ^ m` (and `T (2 ^ m - 1) = 3 * 2 ^ m`).
 2. `m` consecutive halvings satisfy `T^[k] (3 * 2 ^ m) = 3 * 2 ^ (m - k)` for all `k ≤ m`.
-3. `2 ^ m - 1` reaches `3` in exactly `m + 1` plain steps (`T^[m + 1] (2 ^ m - 1) = 3`, and
+3. `2 ^ m - 1` has first positive time `m + 1` at `3` (`T^[m + 1] (2 ^ m - 1) = 3`, and
    `T^[t] (2 ^ m - 1) ≠ 3` for all `1 ≤ t ≤ m`, returning to `3` after `3` steps when `m = 2`).
 -/
 
@@ -140,7 +140,7 @@ theorem mersenne_reaches_three {m : ℕ} (hm : 1 ≤ m) :
   rw [Function.iterate_succ_apply, T_mersenne hm, T_iterate_three_mul_pow_two m m le_rfl]
   simp
 
-/-- Exact hitting time: for `1 ≤ t ≤ m`, `T^[t] (2^m - 1) = 3 * 2^(m + 1 - t) > 3`. -/
+/-- Intermediate iterates before first positive visit to `3` (first return at `m = 2`): for `1 ≤ t ≤ m`, `T^[t] (2^m - 1) = 3 * 2^(m + 1 - t) > 3`. -/
 theorem mersenne_orbit_before_three {m t : ℕ} (hm : 1 ≤ m) (ht1 : 1 ≤ t) (htm : t ≤ m) :
     T^[t] (2 ^ m - 1) = 3 * 2 ^ (m + 1 - t) ∧ 3 < T^[t] (2 ^ m - 1) := by
   have hts : t = (t - 1) + 1 := by omega

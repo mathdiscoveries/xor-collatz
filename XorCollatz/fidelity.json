@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target": "XorCollatz",
-  "sources_sha256": "9366d55e921c3fac7ad0ab9bd476c221fa6d4861f35e957b1c8250bea58196a0",
+  "sources_sha256": "a45047300d135781ffcbb9fa4038962499c3e8bd0812337c87861d4af07b5706",
   "claims": [
     {
       "claim_id": "C1",

@@ -30,8 +30,8 @@ Proposition 3, Theorems 4--5, and Proposition 6 one-to-one with the formal libra
   formula `(3q - 1) * N` and its algebraic neutral point `q = 1/3` (plain-step odd share; a
   deterministic identity, not a probabilistic theorem), and `2:1` cycle balance with
   induced even-period balanced shortcut cycle).
-- `paper_prop3_mersenne_collapse`: Proposition 3 (`h(2^m - 1) = 3 * 2^m`, exact intermediate
-  halving trajectory `3 * 2^(m + 1 - t) > 3`, and exact `(m + 1)`-step hitting time to `3`).
+- `paper_prop3_mersenne_collapse`: Proposition 3 (`h(2^m - 1) = 3 * 2^m`, intermediate
+  halvings `3 * 2^(m + 1 - t) > 3`, and first positive time `m + 1` at `3` (first return at `m = 2`)).
 - `paper_thm4_alternating`: Theorem 4 (bit length `2k - 1` and `3 * A k + 1 = 4^k`, polynomial
   identity `X * D k = (X + 1)^k + 1`, base-16 nibble step `g(h(Phi P)) = Phi((X + 1)*P + 1)`,
   alternating `4k`-step climb to `6 * eval16 (D k)`, power-of-two strict global peak

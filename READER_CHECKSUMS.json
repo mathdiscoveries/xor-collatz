@@ -621,13 +621,55 @@
       ]
     },
     {
+      "path": "XorCollatz/Mersenne.lean",
+      "source_sha256": "ac1d19bff4b940a6c0e12b00a1bb936098b91d6a6ad3e5856244ca600cf1c5ff",
+      "source_lines": 168,
+      "reader_sha256": "ac1d19bff4b940a6c0e12b00a1bb936098b91d6a6ad3e5856244ca600cf1c5ff",
+      "reader_lines": 168,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "3a7275a3dd95b9164bc02d7226902fe40fb44138099a6f990f672d95130a2cf7",
+      "dossier_code_sha256": "5be03944624c2993b99a07a5149a9a29fc9ba30fef947bd7c0f839892915436f",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "XorCollatz/PaperDraft2.lean",
-      "source_sha256": "b7d1f771c8adbb2bf5924e42c4f0f4f2e9b4a8c77789fc28d88a4f9cec546713",
+      "source_sha256": "1d80d87a2d8901d8d38a5d141ad8a47ca2abd25a21adc1a58852fbb7f53f376b",
       "source_lines": 259,
-      "reader_sha256": "b7d1f771c8adbb2bf5924e42c4f0f4f2e9b4a8c77789fc28d88a4f9cec546713",
+      "reader_sha256": "1d80d87a2d8901d8d38a5d141ad8a47ca2abd25a21adc1a58852fbb7f53f376b",
       "reader_lines": 259,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "3f84bc8c0414bdbab9e8d7299e4320fa050c4b1a1a9fa3872ffd88bc852e5f0a",
+      "dossier_sha256": "b7d1f771c8adbb2bf5924e42c4f0f4f2e9b4a8c77789fc28d88a4f9cec546713",
       "dossier_code_sha256": "4676f443c1b788e33972b7c36016a84912941a764af7886de93dd023789489fb",
       "dossier_doc_slots": [
         [
@@ -665,6 +707,10 @@
           false,
           "decl_doc"
         ]
+      ],
+      "dossier_sha256s": [
+        "b7d1f771c8adbb2bf5924e42c4f0f4f2e9b4a8c77789fc28d88a4f9cec546713",
+        "3f84bc8c0414bdbab9e8d7299e4320fa050c4b1a1a9fa3872ffd88bc852e5f0a"
       ]
     },
     {
@@ -977,15 +1023,15 @@
       "path": "XorCollatz/fidelity.json",
       "source_sha256": "012e07e8c420406d62f53f005178ed305ff69dbcc9f3daaeb0dacbe2aae7a53c",
       "source_lines": 224,
-      "reader_sha256": "c19699b2e1dad7f68f919be68ded04644fa9c4e5cff9874a2a181ff2aaa18b76",
+      "reader_sha256": "52cdae2b87023d448211c716df919059facb47e822add1369d6d54de29a9bf27",
       "reader_lines": 204,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "XorCollatz/receipt.json",
-      "source_sha256": "e63b100d743f891a100608eee8af4669da5ead66756d9993a978dfb1213cc70d",
-      "source_lines": 3480,
-      "reader_sha256": "c3888ddd69e356661f3f4f2fb7bb600936c078711cd9b3bc37ec4b0e5e41b270",
+      "source_sha256": "bf5bcc5c647442801de9d08ad646baa423ff526d9e1846fa5d2bff87537ff4dd",
+      "source_lines": 3501,
+      "reader_sha256": "2d7d3f24c8f920ff8db48f1eec9832a2cc3cfc564f8afe9a69ac15c3f2d9fbf9",
       "reader_lines": 3209,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
