@@ -1,0 +1,1 @@
+rand262144_0 bits=262144 steps=1050804 peakbits=263033 ratio=1.0034 end=12

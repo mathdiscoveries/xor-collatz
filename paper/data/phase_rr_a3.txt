@@ -1,0 +1,4 @@
+a=3 b=4096 #0 steps=16117 (3.93 b) peak=4124 bits (1.007 b) at step 4689 (1.14 b) drift[0,1.4b)=-0.0016 drift[1.8b,end)=-0.4086
+a=3 b=4096 #1 steps=16361 (3.99 b) peak=4143 bits (1.011 b) at step 5682 (1.39 b) drift[0,1.4b)=+0.0044 drift[1.8b,end)=-0.4026
+a=3 b=4096 #2 steps=16392 (4.00 b) peak=4251 bits (1.038 b) at step 5395 (1.32 b) drift[0,1.4b)=+0.0223 drift[1.8b,end)=-0.4160
+a=3 b=4096 #3 steps=16553 (4.04 b) peak=4130 bits (1.008 b) at step 2146 (0.52 b) drift[0,1.4b)=+0.0017 drift[1.8b,end)=-0.3919

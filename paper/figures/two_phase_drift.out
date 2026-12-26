@@ -1,0 +1,4 @@
+two_phase_drift.png generated: 7.40in x 2.85in at 300 DPI
+4 random 2,048-bit starts (seed 20261119), 256-step odd-share windows
+XOR: phase-1 +0.0006 (q=0.3337), phase-2 -0.4050 (q=0.1983)
+Collatz: phase-1 -0.1334 (q=0.3353), phase-2 -0.1373 (q=0.3337)

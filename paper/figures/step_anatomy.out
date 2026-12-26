@@ -1,0 +1,3 @@
+step_anatomy.png generated: 7.40in x 3.30in at 300 DPI
+Panel A: n=3 -> 12, n=5 -> 26, n=25 -> 126
+Panel B: A_16 = 1431655765 (31 bits), 125 steps to 3, peak 13835058055282163712 (64 bits)

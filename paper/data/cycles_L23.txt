@@ -1,0 +1,50 @@
+START 2026-11-19T02:03:42Z s=1 L=23 v=[0,2097152)
+L=23 vrange=[0,2097152) necklaces=361937 integer=1 maxcols=3768209 at pattern=0xbffff
+real 291.61
+user 146.50
+sys 1.88
+EXIT 0
+START 2026-11-19T02:08:34Z s=1 L=23 v=[2097152,4194304)
+L=23 vrange=[2097152,4194304) necklaces=2786 integer=0 maxcols=96468971 at pattern=0x3fffff
+real 54.00
+user 40.65
+sys 0.16
+EXIT 0
+START 2026-11-19T02:09:28Z s=1 L=23 v=[4194304,6291456)
+L=23 vrange=[4194304,6291456) necklaces=0 integer=0 maxcols=0 at pattern=0x0
+real 0.02
+user 0.00
+sys 0.00
+EXIT 0
+START 2026-11-19T02:09:28Z s=1 L=23 v=[6291456,8388608)
+L=23 vrange=[6291456,8388608) necklaces=1 integer=0 maxcols=2 at pattern=0x7fffff
+real 0.02
+user 0.00
+sys 0.00
+EXIT 0
+START 2026-11-19T02:09:28Z s=2 L=23 v=[0,2097152)
+L=23 vrange=[0,2097152) necklaces=361937 integer=1 maxcols=17938117 at pattern=0x1fbfff
+real 285.39
+user 192.45
+sys 1.75
+EXIT 0
+START 2026-11-19T02:14:13Z s=2 L=23 v=[2097152,4194304)
+L=23 vrange=[2097152,4194304) necklaces=2786 integer=0 maxcols=93453626 at pattern=0x3fffff
+real 33.76
+user 28.41
+sys 0.20
+EXIT 0
+START 2026-11-19T02:14:47Z s=2 L=23 v=[4194304,6291456)
+L=23 vrange=[4194304,6291456) necklaces=0 integer=0 maxcols=0 at pattern=0x0
+real 0.03
+user 0.00
+sys 0.00
+EXIT 0
+START 2026-11-19T02:14:47Z s=2 L=23 v=[6291456,8388608)
+L=23 pattern(LSB=p0)=11111111111111111111111 x0=1 (mu=2)
+L=23 vrange=[6291456,8388608) necklaces=1 integer=1 maxcols=3 at pattern=0x7fffff
+real 0.03
+user 0.00
+sys 0.00
+EXIT 0
+ALLDONE

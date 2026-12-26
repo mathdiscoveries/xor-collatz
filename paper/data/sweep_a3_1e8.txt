@@ -1,0 +1,1 @@
+a=3 N=100000000 ends_at_1or2=0 ends_main=100000000 longest=236 at n=98193693 max(peak/n)=6.063e+08 at n=89478485 fallback=0

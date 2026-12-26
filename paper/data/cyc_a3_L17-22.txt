@@ -1,0 +1,9 @@
+L=17 necklaces(nonzero)=7711 integer=0 undecided=0 maxcols=1605614 at p=7fff
+L=18 integer p=101010101010101010 x0=3 cols=4
+L=18 necklaces(nonzero)=14601 integer=1 undecided=0 maxcols=259969 at p=57ff
+L=19 necklaces(nonzero)=27595 integer=0 undecided=0 maxcols=13213106 at p=3ffff
+L=20 integer p=10101010101010101010 x0=3 cols=4
+L=20 necklaces(nonzero)=52487 integer=1 undecided=0 maxcols=16656307 at p=7ffff
+L=21 necklaces(nonzero)=99879 integer=0 undecided=0 maxcols=32774238 at p=fffff
+L=22 integer p=1010101010101010101010 x0=3 cols=4
+L=22 necklaces(nonzero)=190745 integer=1 undecided=0 maxcols=33536001 at p=fffff

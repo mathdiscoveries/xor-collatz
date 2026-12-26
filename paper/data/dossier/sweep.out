@@ -1,0 +1,8 @@
+XOR rule (to enter 3, 12, 6), starts 1..200000: all arrive: True; longest 143 steps at n = 179477; mean 52.7 steps; largest peak/start 7.864e+05 at n = 87381
+ordinary Collatz (to 1), starts 1..200000: all arrive: True; longest 382 steps at n = 156159; mean 114.7 steps; largest peak/start 1.079e+05 at n = 159487
+  XOR rule, starts up to     10: longest  12 steps at n = 10
+  XOR rule, starts up to    100: longest  36 steps at n = 93
+  XOR rule, starts up to   1000: longest  57 steps at n = 733
+  XOR rule, starts up to  10000: longest  96 steps at n = 5981
+  XOR rule, starts up to 100000: longest 127 steps at n = 92837
+wrote steps.png

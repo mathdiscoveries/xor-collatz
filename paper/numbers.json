@@ -1,0 +1,875 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "three_cycle",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "h25_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "orbit5_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "orbit5_stats",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "carries5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "carry_identity_100k",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_1_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_2_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_3_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_4_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_5_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_6_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_7_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_8_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_9_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_10_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_11_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "parity_mod_12_0",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm1_bijection_le12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm2_11regime_16",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop3_mersenne_le64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm4_poly_deg10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm4_ak_le64",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm4_j0_exception",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm4_pow2_j1_6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "thm5_swapped_10k",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "benchmarks_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sweep_2_18_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "cycles_2adic_le12",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "drift_exact_values",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "section1_python_box",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "negative_mutations_4_of_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_sweep_below_2e35_log_and_live",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_sweep_2e35_to_2e36_log_and_live",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_sweep_1e8_log_and_live",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_cycles_le24_all_shards_burnside",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_stress_shadows_special_huge",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ext_drift_16k_4k_slowfam",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "drift_phase1_steps",
+      "note": "input_param: Phase-1 window length floor(1.4 * 2048)",
+      "raw": "2867"
+    },
+    {
+      "key": "drift_phase2_floor",
+      "note": "input_param: Phase-2 stopping bit-length threshold b / 4",
+      "raw": "512"
+    },
+    {
+      "key": "drift_phase2_start",
+      "note": "input_param: Phase-2 start step floor(1.8 * 2048)",
+      "raw": "3686"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "drift_rows": "XOR start $0$ & $+0.0028$ & $0.3345$ & $-0.4107$ & $0.1964$ \\\\\nXOR start $1$ & $-0.0126$ & $0.3296$ & $-0.3880$ & $0.2040$ \\\\\nXOR start $2$ & $+0.0056$ & $0.3352$ & $-0.4043$ & $0.1986$ \\\\\nXOR start $3$ & $+0.0066$ & $0.3355$ & $-0.4169$ & $0.1944$ \\\\\n\\midrule\nXOR mean ($4$ runs) & $+0.0006$ & $0.3337$ & $-0.4050$ & $0.1983$ \\\\\nCollatz mean ($4$ runs) & $-0.1334$ & $0.3353$ & $-0.1373$ & $0.3337$ \\\\\nXOR fair-coin ($q = 1/3$) & $+0.0000$ & $0.3333$ & $+0.0000$ & $0.3333$ \\\\",
+    "orbit5_rows": "$5$ & $16 = 10000_2$ & $10 = 01010_2$ & $11010_2 = 26$ \\\\\n$13$ & $40 = 101000_2$ & $26 = 011010_2$ & $110010_2 = 50$ \\\\\n$25$ & $76 = 1001100_2$ & $50 = 0110010_2$ & $1111110_2 = 126$ \\\\\n$63$ & $190 = 10111110_2$ & $126 = 01111110_2$ & $11000000_2 = 192$ \\\\"
+  },
+  "values": {
+    "alt_bits_k16": {
+      "auxiliary": false,
+      "key": "alt_bits_k16",
+      "note": "Bit length of A_16",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "alt_halvings_k16": {
+      "auxiliary": false,
+      "key": "alt_halvings_k16",
+      "note": "Consecutive halvings from peak 3 * 2^62 to 3",
+      "ratio": null,
+      "raw": "62",
+      "tex": "62",
+      "word": "sixty-two"
+    },
+    "alt_peak_step_k16": {
+      "auxiliary": false,
+      "key": "alt_peak_step_k16",
+      "note": "Step of peak 3 * 2^62 from A_16",
+      "ratio": null,
+      "raw": "63",
+      "tex": "63",
+      "word": "sixty-three"
+    },
+    "alt_ratio_k16": {
+      "auxiliary": false,
+      "key": "alt_ratio_k16",
+      "note": "peak / A_16^2 rounded to 6 decimals",
+      "ratio": null,
+      "raw": "6.750000",
+      "tex": "6.750000",
+      "word": null
+    },
+    "alt_ratio_k2": {
+      "auxiliary": false,
+      "key": "alt_ratio_k2",
+      "note": "peak / A_2^2 rounded to 6 decimals",
+      "ratio": null,
+      "raw": "7.680000",
+      "tex": "7.680000",
+      "word": null
+    },
+    "alt_steps_j1": {
+      "auxiliary": false,
+      "key": "alt_steps_j1",
+      "note": "Plain steps from A_(2^1) to 3",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "alt_steps_j2": {
+      "auxiliary": false,
+      "key": "alt_steps_j2",
+      "note": "Plain steps from A_(2^2) to 3",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    },
+    "alt_steps_j3": {
+      "auxiliary": false,
+      "key": "alt_steps_j3",
+      "note": "Plain steps from A_(2^3) to 3",
+      "ratio": null,
+      "raw": "61",
+      "tex": "61",
+      "word": "sixty-one"
+    },
+    "alt_steps_j4": {
+      "auxiliary": false,
+      "key": "alt_steps_j4",
+      "note": "Plain steps from A_(2^4) to 3",
+      "ratio": null,
+      "raw": "125",
+      "tex": "125",
+      "word": "one hundred twenty-five"
+    },
+    "alt_steps_j5": {
+      "auxiliary": false,
+      "key": "alt_steps_j5",
+      "note": "Plain steps from A_(2^5) to 3",
+      "ratio": null,
+      "raw": "253",
+      "tex": "253",
+      "word": "two hundred fifty-three"
+    },
+    "alt_steps_j6": {
+      "auxiliary": false,
+      "key": "alt_steps_j6",
+      "note": "Plain steps from A_(2^6) to 3",
+      "ratio": null,
+      "raw": "509",
+      "tex": "509",
+      "word": "five hundred nine"
+    },
+    "balanced_le12": {
+      "auxiliary": false,
+      "key": "balanced_le12",
+      "note": "Balanced necklaces for even 2 <= L <= 12",
+      "ratio": null,
+      "raw": "123",
+      "tex": "123",
+      "word": "one hundred twenty-three"
+    },
+    "collatz200k_max": {
+      "auxiliary": false,
+      "key": "collatz200k_max",
+      "note": "Classical Collatz maximum steps to hit 1 over 1 <= n <= 200,000",
+      "ratio": null,
+      "raw": "382",
+      "tex": "382",
+      "word": "three hundred eighty-two"
+    },
+    "collatz200k_max_n": {
+      "auxiliary": false,
+      "key": "collatz200k_max_n",
+      "note": "Start achieving classical Collatz maximum over 1 <= n <= 200,000",
+      "ratio": null,
+      "raw": "156159",
+      "tex": "156{,}159",
+      "word": "one hundred fifty-six thousand one hundred fifty-nine"
+    },
+    "collatz200k_mean": {
+      "auxiliary": false,
+      "key": "collatz200k_mean",
+      "note": "Classical Collatz mean steps to hit 1 over 1 <= n <= 200,000",
+      "ratio": null,
+      "raw": "114.7",
+      "tex": "114.7",
+      "word": null
+    },
+    "drift_col_p1": {
+      "auxiliary": false,
+      "key": "drift_col_p1",
+      "note": "Mean classical Collatz Phase-1 drift",
+      "ratio": null,
+      "raw": "-0.1334",
+      "tex": "-0.1334",
+      "word": null
+    },
+    "drift_col_p2": {
+      "auxiliary": false,
+      "key": "drift_col_p2",
+      "note": "Mean classical Collatz Phase-2 drift",
+      "ratio": null,
+      "raw": "-0.1373",
+      "tex": "-0.1373",
+      "word": null
+    },
+    "drift_phase1_steps": {
+      "auxiliary": false,
+      "key": "drift_phase1_steps",
+      "note": "input_param: Phase-1 window length floor(1.4 * 2048)",
+      "ratio": null,
+      "raw": "2867",
+      "tex": "2{,}867",
+      "word": "two thousand eight hundred sixty-seven"
+    },
+    "drift_phase2_floor": {
+      "auxiliary": false,
+      "key": "drift_phase2_floor",
+      "note": "input_param: Phase-2 stopping bit-length threshold b / 4",
+      "ratio": null,
+      "raw": "512",
+      "tex": "512",
+      "word": "five hundred twelve"
+    },
+    "drift_phase2_start": {
+      "auxiliary": false,
+      "key": "drift_phase2_start",
+      "note": "input_param: Phase-2 start step floor(1.8 * 2048)",
+      "ratio": null,
+      "raw": "3686",
+      "tex": "3{,}686",
+      "word": "three thousand six hundred eighty-six"
+    },
+    "drift_xor_p1": {
+      "auxiliary": false,
+      "key": "drift_xor_p1",
+      "note": "Mean XOR Phase-1 drift (bits/step)",
+      "ratio": null,
+      "raw": "+0.0006",
+      "tex": "+0.0006",
+      "word": null
+    },
+    "drift_xor_p2": {
+      "auxiliary": false,
+      "key": "drift_xor_p2",
+      "note": "Mean XOR Phase-2 drift (bits/step)",
+      "ratio": null,
+      "raw": "-0.4050",
+      "tex": "-0.4050",
+      "word": null
+    },
+    "drift_xor_p2_short": {
+      "auxiliary": false,
+      "key": "drift_xor_p2_short",
+      "note": "Mean XOR Phase-2 drift rounded to 3 decimals",
+      "ratio": null,
+      "raw": "-0.405",
+      "tex": "-0.405",
+      "word": null
+    },
+    "ext_16k_p1_mean": {
+      "auxiliary": false,
+      "key": "ext_16k_p1_mean",
+      "note": "Mean Phase-1 drift over 8 random 16,384-bit starts",
+      "ratio": null,
+      "raw": "+0.0038",
+      "tex": "+0.0038",
+      "word": null
+    },
+    "ext_16k_p1_se": {
+      "auxiliary": false,
+      "key": "ext_16k_p1_se",
+      "note": "Standard error of Phase-1 drift over 8 random 16,384-bit starts",
+      "ratio": null,
+      "raw": "0.0019",
+      "tex": "0.0019",
+      "word": null
+    },
+    "ext_16k_p2_mean": {
+      "auxiliary": false,
+      "key": "ext_16k_p2_mean",
+      "note": "Mean Phase-2 drift over 8 random 16,384-bit starts",
+      "ratio": null,
+      "raw": "-0.3990",
+      "tex": "-0.3990",
+      "word": null
+    },
+    "ext_16k_p2_se": {
+      "auxiliary": false,
+      "key": "ext_16k_p2_se",
+      "note": "Standard error of Phase-2 drift over 8 random 16,384-bit starts",
+      "ratio": null,
+      "raw": "0.0027",
+      "tex": "0.0027",
+      "word": null
+    },
+    "ext_4k_p1_hi": {
+      "auxiliary": false,
+      "key": "ext_4k_p1_hi",
+      "note": "Max Phase-1 drift over 4 random 4,096-bit starts",
+      "ratio": null,
+      "raw": "+0.0223",
+      "tex": "+0.0223",
+      "word": null
+    },
+    "ext_4k_p1_lo": {
+      "auxiliary": false,
+      "key": "ext_4k_p1_lo",
+      "note": "Min Phase-1 drift over 4 random 4,096-bit starts",
+      "ratio": null,
+      "raw": "-0.0016",
+      "tex": "-0.0016",
+      "word": null
+    },
+    "ext_4k_p2_hi": {
+      "auxiliary": false,
+      "key": "ext_4k_p2_hi",
+      "note": "Max Phase-2 drift over 4 random 4,096-bit starts",
+      "ratio": null,
+      "raw": "-0.3919",
+      "tex": "-0.3919",
+      "word": null
+    },
+    "ext_4k_p2_lo": {
+      "auxiliary": false,
+      "key": "ext_4k_p2_lo",
+      "note": "Min Phase-2 drift over 4 random 4,096-bit starts",
+      "ratio": null,
+      "raw": "-0.4160",
+      "tex": "-0.4160",
+      "word": null
+    },
+    "ext_desc_2e35": {
+      "auxiliary": false,
+      "key": "ext_desc_2e35",
+      "note": "Longest first descent below 2^35 (archived sweep + live witness replay)",
+      "ratio": null,
+      "raw": "259",
+      "tex": "259",
+      "word": "two hundred fifty-nine"
+    },
+    "ext_desc_2e35_n": {
+      "auxiliary": false,
+      "key": "ext_desc_2e35_n",
+      "note": "Start achieving longest descent below 2^35",
+      "ratio": null,
+      "raw": "2908181973",
+      "tex": "2{,}908{,}181{,}973",
+      "word": null
+    },
+    "ext_desc_2e36": {
+      "auxiliary": false,
+      "key": "ext_desc_2e36",
+      "note": "Longest first descent on [2^35, 2^36) (archived sweep + live witness replay)",
+      "ratio": null,
+      "raw": "247",
+      "tex": "247",
+      "word": "two hundred forty-seven"
+    },
+    "ext_desc_2e36_n": {
+      "auxiliary": false,
+      "key": "ext_desc_2e36_n",
+      "note": "Start achieving longest descent on [2^35, 2^36)",
+      "ratio": null,
+      "raw": "46081332561",
+      "tex": "46{,}081{,}332{,}561",
+      "word": null
+    },
+    "ext_entry_1e8": {
+      "auxiliary": false,
+      "key": "ext_entry_1e8",
+      "note": "Longest loop-entry step count through 10^8 (archived sweep + live replay)",
+      "ratio": null,
+      "raw": "236",
+      "tex": "236",
+      "word": "two hundred thirty-six"
+    },
+    "ext_entry_1e8_n": {
+      "auxiliary": false,
+      "key": "ext_entry_1e8_n",
+      "note": "Start achieving longest loop entry through 10^8",
+      "ratio": null,
+      "raw": "98193693",
+      "tex": "98{,}193{,}693",
+      "word": null
+    },
+    "ext_maxcols_l24": {
+      "auxiliary": false,
+      "key": "ext_maxcols_l24",
+      "note": "Maximum columns checked for a single necklace at L <= 24",
+      "ratio": null,
+      "raw": "234880999",
+      "tex": "234{,}880{,}999",
+      "word": null
+    },
+    "ext_necklaces_23": {
+      "auxiliary": false,
+      "key": "ext_necklaces_23",
+      "note": "Exact nonzero binary necklaces at L = 23 (Burnside + archived shard log)",
+      "ratio": null,
+      "raw": "364723",
+      "tex": "364{,}723",
+      "word": "three hundred sixty-four thousand seven hundred twenty-three"
+    },
+    "ext_necklaces_24": {
+      "auxiliary": false,
+      "key": "ext_necklaces_24",
+      "note": "Exact nonzero binary necklaces at L = 24 (Burnside + archived shard logs)",
+      "ratio": null,
+      "raw": "699251",
+      "tex": "699{,}251",
+      "word": "six hundred ninety-nine thousand two hundred fifty-one"
+    },
+    "ext_peakbits_2e36": {
+      "auxiliary": false,
+      "key": "ext_peakbits_2e36",
+      "note": "Largest peak bit length observed on [2^35, 2^36)",
+      "ratio": null,
+      "raw": "72",
+      "tex": "72",
+      "word": "seventy-two"
+    },
+    "ext_ratio_a14": {
+      "auxiliary": false,
+      "key": "ext_ratio_a14",
+      "note": "Peak-to-start ratio (x 10^8) at A_14 through 10^8",
+      "ratio": null,
+      "raw": "6.06",
+      "tex": "6.06",
+      "word": null
+    },
+    "ext_shadow_count": {
+      "auxiliary": false,
+      "key": "ext_shadow_count",
+      "note": "Cycle-shadow starts tested at truncation depth 2,048",
+      "ratio": null,
+      "raw": "2367",
+      "tex": "2{,}367",
+      "word": "two thousand three hundred sixty-seven"
+    },
+    "ext_shadow_exact_2048": {
+      "auxiliary": false,
+      "key": "ext_shadow_exact_2048",
+      "note": "Cycle-shadow starts with exact bit length 2,048",
+      "ratio": null,
+      "raw": "383",
+      "tex": "383",
+      "word": "three hundred eighty-three"
+    },
+    "ext_shadow_max_bits": {
+      "auxiliary": false,
+      "key": "ext_shadow_max_bits",
+      "note": "Maximum start bit length among the 2,367 cycle-shadow starts",
+      "ratio": null,
+      "raw": "3072",
+      "tex": "3{,}072",
+      "word": "three thousand seventy-two"
+    },
+    "ext_slow13_hi": {
+      "auxiliary": false,
+      "key": "ext_slow13_hi",
+      "note": "Shallowest post-peak drift for 1^3 0 shadow across K=1024,4096,16384",
+      "ratio": null,
+      "raw": "-0.2611",
+      "tex": "-0.2611",
+      "word": null
+    },
+    "ext_slow13_lo": {
+      "auxiliary": false,
+      "key": "ext_slow13_lo",
+      "note": "Steepest post-peak drift for 1^3 0 shadow across K=1024,4096,16384",
+      "ratio": null,
+      "raw": "-0.2644",
+      "tex": "-0.2644",
+      "word": null
+    },
+    "ext_slow19_hi": {
+      "auxiliary": false,
+      "key": "ext_slow19_hi",
+      "note": "Shallowest post-peak drift for 1^9 0 shadow across K=1024,4096,16384",
+      "ratio": null,
+      "raw": "-0.1785",
+      "tex": "-0.1785",
+      "word": null
+    },
+    "ext_slow19_lo": {
+      "auxiliary": false,
+      "key": "ext_slow19_lo",
+      "note": "Steepest post-peak drift for 1^9 0 shadow across K=1024,4096,16384",
+      "ratio": null,
+      "raw": "-0.1905",
+      "tex": "-0.1905",
+      "word": null
+    },
+    "ext_special_count": {
+      "auxiliary": false,
+      "key": "ext_special_count",
+      "note": "Special algebraic starts tested",
+      "ratio": null,
+      "raw": "4648",
+      "tex": "4{,}648",
+      "word": "four thousand six hundred forty-eight"
+    },
+    "ext_special_max_bits": {
+      "auxiliary": false,
+      "key": "ext_special_max_bits",
+      "note": "Maximum start bit length among the 4,648 special algebraic starts",
+      "ratio": null,
+      "raw": "8478",
+      "tex": "8{,}478",
+      "word": "eight thousand four hundred seventy-eight"
+    },
+    "fair_collatz_drift": {
+      "auxiliary": false,
+      "key": "fair_collatz_drift",
+      "note": "Fair-coin classical Collatz drift log2(3)/3 - 2/3",
+      "ratio": null,
+      "raw": "-0.1383",
+      "tex": "-0.1383",
+      "word": null
+    },
+    "max_entry_16": {
+      "auxiliary": false,
+      "key": "max_entry_16",
+      "note": "Maximum observed entry steps to 11-regime for 1 <= n < 2^16",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "mutation_controls_caught": {
+      "auxiliary": true,
+      "key": "mutation_controls_caught",
+      "note": "Negative-mutation controls caught (4 of 4)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "necklaces_le12": {
+      "auxiliary": false,
+      "key": "necklaces_le12",
+      "note": "Total nonzero binary necklaces for 1 <= L <= 12",
+      "ratio": null,
+      "raw": "789",
+      "tex": "789",
+      "word": "seven hundred eighty-nine"
+    },
+    "parity_residues_12": {
+      "auxiliary": false,
+      "key": "parity_residues_12",
+      "note": "Residue classes verified at k = 12 for fair-parity bijection",
+      "ratio": null,
+      "raw": "4096",
+      "tex": "4{,}096",
+      "word": "four thousand ninety-six"
+    },
+    "poly_deg10_count": {
+      "auxiliary": false,
+      "key": "poly_deg10_count",
+      "note": "Polynomials of degree < 10 checked for base-16 step",
+      "ratio": null,
+      "raw": "1024",
+      "tex": "1{,}024",
+      "word": "one thousand twenty-four"
+    },
+    "q_col_p1": {
+      "auxiliary": false,
+      "key": "q_col_p1",
+      "note": "Mean classical Collatz Phase-1 odd share",
+      "ratio": null,
+      "raw": "0.3353",
+      "tex": "0.3353",
+      "word": null
+    },
+    "q_col_p2": {
+      "auxiliary": false,
+      "key": "q_col_p2",
+      "note": "Mean classical Collatz Phase-2 odd share",
+      "ratio": null,
+      "raw": "0.3337",
+      "tex": "0.3337",
+      "word": null
+    },
+    "q_xor_p1": {
+      "auxiliary": false,
+      "key": "q_xor_p1",
+      "note": "Mean XOR Phase-1 odd share",
+      "ratio": null,
+      "raw": "0.3337",
+      "tex": "0.3337",
+      "word": null
+    },
+    "q_xor_p2": {
+      "auxiliary": false,
+      "key": "q_xor_p2",
+      "note": "Mean XOR Phase-2 odd share",
+      "ratio": null,
+      "raw": "0.1983",
+      "tex": "0.1983",
+      "word": null
+    },
+    "ratio_h25": {
+      "auxiliary": false,
+      "key": "ratio_h25",
+      "note": "Ratio h(25) / 25 = 126 / 25",
+      "ratio": null,
+      "raw": "5.04",
+      "tex": "5.04",
+      "word": null
+    },
+    "regime11_count_16": {
+      "auxiliary": false,
+      "key": "regime11_count_16",
+      "note": "Count of 11-regime integers below 2^16",
+      "ratio": null,
+      "raw": "32767",
+      "tex": "32{,}767",
+      "word": "thirty-two thousand seven hundred sixty-seven"
+    },
+    "swapped_c142": {
+      "auxiliary": false,
+      "key": "swapped_c142",
+      "note": "Count of 1 <= n <= 10,000 entering {1, 4, 2} under swapped map",
+      "ratio": null,
+      "raw": "7500",
+      "tex": "7{,}500",
+      "word": "seven thousand five hundred"
+    },
+    "swapped_c36": {
+      "auxiliary": false,
+      "key": "swapped_c36",
+      "note": "Count of 1 <= n <= 10,000 entering {3, 6} under swapped map",
+      "ratio": null,
+      "raw": "2500",
+      "tex": "2{,}500",
+      "word": "two thousand five hundred"
+    },
+    "sweep18_limit": {
+      "auxiliary": false,
+      "key": "sweep18_limit",
+      "note": "Upper bound 2^18 of local exhaustive Python sweep",
+      "ratio": null,
+      "raw": "262144",
+      "tex": "262{,}144",
+      "word": "two hundred sixty-two thousand one hundred forty-four"
+    },
+    "sweep18_longest": {
+      "auxiliary": false,
+      "key": "sweep18_longest",
+      "note": "Longest first loop entry over 1 <= n <= 2^18",
+      "ratio": null,
+      "raw": "143",
+      "tex": "143",
+      "word": "one hundred forty-three"
+    },
+    "sweep18_longest_n": {
+      "auxiliary": false,
+      "key": "sweep18_longest_n",
+      "note": "Start achieving longest first loop entry over 1 <= n <= 2^18",
+      "ratio": null,
+      "raw": "179477",
+      "tex": "179{,}477",
+      "word": "one hundred seventy-nine thousand four hundred seventy-seven"
+    },
+    "sweep18_mean": {
+      "auxiliary": false,
+      "key": "sweep18_mean",
+      "note": "Mean steps to enter {3,6,12} over 1 <= n <= 2^18",
+      "ratio": null,
+      "raw": "54.02",
+      "tex": "54.02",
+      "word": null
+    },
+    "sweep18_peak": {
+      "auxiliary": false,
+      "key": "sweep18_peak",
+      "note": "Largest peak over 1 <= n <= 2^18",
+      "ratio": null,
+      "raw": "68719476732",
+      "tex": "68{,}719{,}476{,}732",
+      "word": null
+    },
+    "sweep18_peak_n": {
+      "auxiliary": false,
+      "key": "sweep18_peak_n",
+      "note": "Start A_9 achieving largest peak over 1 <= n <= 2^18",
+      "ratio": null,
+      "raw": "87381",
+      "tex": "87{,}381",
+      "word": "eighty-seven thousand three hundred eighty-one"
+    },
+    "sweep200k_mean": {
+      "auxiliary": false,
+      "key": "sweep200k_mean",
+      "note": "Mean steps to enter {3,6,12} over 1 <= n <= 200,000",
+      "ratio": null,
+      "raw": "52.73",
+      "tex": "52.73",
+      "word": null
+    },
+    "trivial_reps_le12": {
+      "auxiliary": false,
+      "key": "trivial_reps_le12",
+      "note": "Repetitions of 3 <-> 6 among 1 <= L <= 12",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    }
+  }
+}

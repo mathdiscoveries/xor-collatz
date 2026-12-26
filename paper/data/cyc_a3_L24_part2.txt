@@ -1,0 +1,1 @@
+L=24 range=[200000,300000) necklaces(nonzero)=63334 integer=0 undecided=0 maxcols=15578839 at p=2fffff
