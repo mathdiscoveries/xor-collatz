@@ -496,7 +496,7 @@
     "ext_desc_2e35": {
       "auxiliary": false,
       "key": "ext_desc_2e35",
-      "note": "Longest first descent below 2^35 (archived sweep + live witness replay)",
+      "note": "Most steps until an orbit first falls below its start, over the odd starts 5 <= n < 2^35 (archived log; the recorded start is replayed here). The starts 1 and 3 never fall below themselves; they enter the cycle and are not counted",
       "ratio": null,
       "raw": "259",
       "tex": "259",
@@ -505,7 +505,7 @@
     "ext_desc_2e35_n": {
       "auxiliary": false,
       "key": "ext_desc_2e35_n",
-      "note": "Start achieving longest descent below 2^35",
+      "note": "Odd start with the longest first descent for 5 <= n < 2^35",
       "ratio": null,
       "raw": "2908181973",
       "tex": "2{,}908{,}181{,}973",
@@ -514,7 +514,7 @@
     "ext_desc_2e36": {
       "auxiliary": false,
       "key": "ext_desc_2e36",
-      "note": "Longest first descent on [2^35, 2^36) (archived sweep + live witness replay)",
+      "note": "Most steps until an orbit first falls below its start, over the odd starts in [2^35, 2^36) (archived log; the recorded start is replayed here)",
       "ratio": null,
       "raw": "247",
       "tex": "247",
@@ -523,7 +523,7 @@
     "ext_desc_2e36_n": {
       "auxiliary": false,
       "key": "ext_desc_2e36_n",
-      "note": "Start achieving longest descent on [2^35, 2^36)",
+      "note": "Odd start with the longest first descent in [2^35, 2^36)",
       "ratio": null,
       "raw": "46081332561",
       "tex": "46{,}081{,}332{,}561",

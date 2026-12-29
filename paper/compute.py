@@ -7,7 +7,9 @@ classical Collatz comparison through 200,000), exact 2-adic column-automaton sho
 exclusion (1 <= L <= 12 shortcut steps), deterministic two-phase drift measurement on
 four 2,048-bit starts (seed 20261119), the Section 1 Python box verbatim, and 4/4
 negative-mutation controls. Uses Python standard library only and emits every computed
-number and generated table via `ouropen_emit.Emitter`.
+number and generated table via `ouropen_emit.Emitter`. For the larger ranges (starts
+below 2^36, cycles through L = 24) it reads the archived logs in data/ and checks their
+intervals, exit records, counts and recorded extremal orbits; it does not repeat those runs.
 """
 
 from __future__ import annotations
@@ -643,6 +645,11 @@ def check_archived_external_logs(e: GroupedEmitter) -> None:
     data_dir = Path(__file__).resolve().parent / "data"
 
     # 1. Below-2^35 exact C sweep (total line-by-line state machine: binds every exit line to its own chunk)
+    # The C program that wrote this log skips every start below 4 and every even start
+    # (an even start falls at once). It follows each odd start n >= 5 until its orbit first
+    # falls below n. "all descend" in the log and the maximum 259 are about those starts.
+    # The starts 1 and 3 never fall below themselves: 3 lies on the cycle and 1 -> 6 -> 3.
+    # They are checked here directly, with 2 -> 1.
     lines_35 = [ln.strip() for ln in (data_dir / "sweep_a3_2e35.txt").read_text(encoding="utf-8").splitlines() if ln.strip()]
     cov_ok_35 = True
     cursor = 1
@@ -694,9 +701,10 @@ def check_archived_external_logs(e: GroupedEmitter) -> None:
         and chunks_seen == 6
         and cursor == (1 << 35)
     )
-    e.check("ext_sweep_below_2e35_log_and_live", cov_ok_35 and max_d35 == 259 and max_d35_n == 2908181973)
-    e.emit("ext_desc_2e35", max_d35, note="Longest first descent below 2^35 (archived sweep + live witness replay)")
-    e.emit("ext_desc_2e35_n", max_d35_n, note="Start achieving longest descent below 2^35")
+    starts_below_4 = (step(1), step(6), step(2)) == (6, 3, 1) and (step(3), step(12)) == (12, 6)
+    e.check("ext_sweep_below_2e35_log_and_live", starts_below_4 and cov_ok_35 and max_d35 == 259 and max_d35_n == 2908181973)
+    e.emit("ext_desc_2e35", max_d35, note="Most steps until an orbit first falls below its start, over the odd starts 5 <= n < 2^35 (archived log; the recorded start is replayed here). The starts 1 and 3 never fall below themselves; they enter the cycle and are not counted")
+    e.emit("ext_desc_2e35_n", max_d35_n, note="Odd start with the longest first descent for 5 <= n < 2^35")
 
     # 2. [2^35, 2^36) exact descent sweep (total block parser: binds EVERY block's result range to its START header BEFORE selection)
     lines_36 = [ln.strip() for ln in (data_dir / "sweeps_ext.txt").read_text(encoding="utf-8").splitlines() if ln.strip()]
@@ -789,8 +797,8 @@ def check_archived_external_logs(e: GroupedEmitter) -> None:
         "ext_sweep_2e35_to_2e36_log_and_live",
         cov_ok_36 and max_d36 == 247 and max_d36_n == 46081332561 and max_pb36 == 72,
     )
-    e.emit("ext_desc_2e36", max_d36, note="Longest first descent on [2^35, 2^36) (archived sweep + live witness replay)")
-    e.emit("ext_desc_2e36_n", max_d36_n, note="Start achieving longest descent on [2^35, 2^36)")
+    e.emit("ext_desc_2e36", max_d36, note="Most steps until an orbit first falls below its start, over the odd starts in [2^35, 2^36) (archived log; the recorded start is replayed here)")
+    e.emit("ext_desc_2e36_n", max_d36_n, note="Odd start with the longest first descent in [2^35, 2^36)")
     e.emit("ext_peakbits_2e36", max_pb36, note="Largest peak bit length observed on [2^35, 2^36)")
 
     # 3. Third-program 10^6 and 10^8 sweeps + live witness replay (single exact summary row each)

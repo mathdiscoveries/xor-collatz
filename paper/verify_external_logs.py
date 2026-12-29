@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Fail-closed verifier for archived external sweep, L <= 24 cycle, and stress logs.
 
-Independently checks:
+It reads the logs and does not repeat the runs behind them. It checks:
   1. Contiguous interval coverage [1, 2^35) (exit 0) and [2^35, 2^36) (8 chunks, EXIT 0)
      with live exact-integer replay of the extremum witnesses (2,908,181,973 and 46,081,332,561).
+     The first program skipped starts below 4 and even starts, and followed every odd n >= 5
+     until its orbit first fell below n; "all descend" and the maximum 259 are about those n.
+     The starts 1 and 3 never fall below themselves: 3 is on the cycle and 1 -> 6 -> 3. They
+     are checked here directly, with 2 -> 1. The second program followed every odd n.
   2. Complete 10^6 and 10^8 third-program sweep logs with live replay of 764,837, 98,193,693, and A_14.
   3. Complete L = 1..24 exact 2-adic cycle exclusion logs (all shards, contiguous L=24 hex ranges,
      zero undecided cases, only trivial x0=3 alternating cycles on even L, exact Burnside necklace sums).
@@ -123,6 +127,8 @@ def main(argv: list[str] | None = None) -> int:
     assert idx35 == len(lines_35) - 1 and lines_35[idx35] == "ALL DONE", "below-2^35 missing/trailing lines around ALL DONE"
     assert chunks_seen == 6 and cur == (1 << 35), "below-2^35 incomplete"
     assert md35 == 259 and mn35 == 2908181973
+    # Starts below 4, which the sweep skipped: 1 and 2 enter the cycle {3, 12, 6}, and 3 is on it.
+    assert (step(1), step(6), step(2)) == (6, 3, 1) and (step(3), step(12)) == (12, 6)
 
     # 2. [2^35, 2^36) contiguous 8 chunks (total block parser: binds EVERY block's result range to its START header BEFORE selection)
     lines_36 = [ln.strip() for ln in (data_dir / "sweeps_ext.txt").read_text(encoding="utf-8").splitlines() if ln.strip()]
@@ -471,7 +477,7 @@ def main(argv: list[str] | None = None) -> int:
     assert srows.get(col_sw_id) == "all arrive: True; longest 382 steps at n = 156159; mean 114.7 steps; largest peak/start 1.079e+05 at n = 159487", "sweep.out Collatz 200k summary mismatch"
 
     print(
-        f"EXTERNAL LOG AUDIT PASSED: [1,2^35) 6/6 chunks + [2^35,2^36) 8/8 chunks (live max 259, 247, peak 72b); "
+        f"EXTERNAL LOG AUDIT PASSED: [1,2^35) 6/6 chunks (odd n >= 5; 1, 2, 3 checked directly) + [2^35,2^36) 8/8 chunks (live max 259, 247, peak 72b); "
         f"10^8 live max 236 & A_14 6.06e8; L<=24 Burnside 364723/699251 (maxcols {maxcols}, 0 undecided); "
         f"shadows 2367 (2..3072b, 383 at 2048b); special 4648 (<=8478b); 16384b +0.0038+-0.0019 / -0.3990+-0.0027."
     )
