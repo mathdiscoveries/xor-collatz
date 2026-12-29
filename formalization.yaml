@@ -136,6 +136,34 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Full text not read; consulted via Lagarias's annotated bibliography and secondary summaries. Classical parity-vector equidistribution theorem for 3n + 1 providing context for Theorem 1."
+  - title: "Analogues of the $3x + 1$ Problem in Polynomial Rings of Characteristic 2"
+    authors:
+      - "Daniel Nichols"
+    id: "arXiv:1610.02545"
+    type: paper
+    location: "https://arxiv.org/abs/1610.02545"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The Collatz map analogue in polynomial rings and in completions"
+    authors:
+      - "Angelot Behajaina"
+      - "Elad Paran"
+    id: "arXiv:2312.00390"
+    type: paper
+    location: "https://arxiv.org/abs/2312.00390"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the average stopping time of the Collatz map in $\\mathbb{F}_2[x]$"
+    authors:
+      - "Manuel Inselmann"
+    id: "arXiv:2401.12781"
+    type: paper
+    location: "https://arxiv.org/abs/2401.12781"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
