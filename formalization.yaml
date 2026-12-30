@@ -73,7 +73,7 @@ sources:
     location: "https://oeis.org/A245471"
     relationship: background
     author_endorsement: not-contacted
-    note: "OEIS entry read in full; records the nearest carry-less relative in the family (a*n + 1) XOR (a - 1)*n."
+    note: "OEIS entry read in full; records the a = 2 member of the family that halves even n and sends odd n to (a*n + 1) XOR (a - 1)*n."
   - title: "A polynomial analogue of the 3n + 1 problem"
     authors:
       - "K. Hicks"
@@ -144,7 +144,7 @@ sources:
     location: "https://arxiv.org/abs/1610.02545"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "arXiv text consulted at Section 2 (Theorem 2.2 and Lemma 2.3) in the prior-work search; no full reading is recorded. Neighbouring 3x+1 analogues over polynomial rings of characteristic 2, distinct from the integer XOR map."
   - title: "The Collatz map analogue in polynomial rings and in completions"
     authors:
       - "Angelot Behajaina"
@@ -154,7 +154,7 @@ sources:
     location: "https://arxiv.org/abs/2312.00390"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "arXiv text consulted at Section 1 (Theorems 1.1, 1.2 and 1.4) in the prior-work search; no full reading is recorded. Neighbouring Collatz analogue over polynomial rings, distinct from the integer XOR map."
   - title: "On the average stopping time of the Collatz map in $\\mathbb{F}_2[x]$"
     authors:
       - "Manuel Inselmann"
@@ -163,7 +163,7 @@ sources:
     location: "https://arxiv.org/abs/2401.12781"
     relationship: background
     author_endorsement: not-contacted
-    note: "Background prior-work reference surfaced in litsearch."
+    note: "arXiv text consulted at Section 1 (Theorem 1.1) in the prior-work search; no full reading is recorded. Neighbouring stopping-time result for the Collatz map in F_2[x], distinct from the integer XOR map."
 
 related_formalizations: []
 
@@ -220,7 +220,7 @@ alignment:
   namespace: "XorCollatz"
   theorems:
     - name: "paper_thm1_parity_and_carry"
-      informal: "Theorem 1: bit-level carry identity, sharp bounds n + 5 <= h(n) <= 5n + 1 and 2-adic lower bound, and fair-parity bijection ZMod (2^k) -> (Fin k -> Bool)."
+      informal: "Theorem 1: bit-level carry identity, sharp bounds n + 5 <= h(n) <= 5n + 1 and 2-adic lower bound for odd n >= 1, and fair-parity bijection ZMod (2^k) -> (Fin k -> Bool) for k >= 1."
     - name: "paper_thm2_walk_11_regime"
       informal: "Theorem 2: 11-regime closure with +2/-1 bit-length walk, universal entry within 2*bitLen(n) - 1 steps, algebraic drift neutral point q = 1/3 of 3q - 1 (q = plain-step odd share; not a probabilistic theorem), and E = 2O (p = 3O) cycle balance."
     - name: "paper_prop3_mersenne_collapse"
