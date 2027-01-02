@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Generate Figure 2: Bit-by-bit carry XOR step (n = 3, 5, 25) and alternating climb grid.
+"""Generate Figure 1 showing the carry and XOR steps at 3, 5 and 25 and the alternating climb.
 
-2-panel wide figure (7.40 in x 3.05 in at 300 DPI):
+Two panels on a 7.40 in × 3.30 in canvas at 300 DPI.
   Panel A: Carry addition 2n + (n + 1) = 3n + 1 and XOR back-off for n = 3, 5, 25.
   Panel B: Right-aligned binary bit grid of A_16 = (4^16 - 1)/3 = 1010...101_2 (31 bits,
            125 steps to 3, peak 3*2^62 at step 63), exhibiting the F_2[x] Sierpinski pattern

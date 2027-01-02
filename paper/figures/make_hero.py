@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Page-1 wide-banner Hero Graphic for `xor-collatz` (Draft 1).
+"""Generate the page-one graphic for `xor-collatz`.
 
 Designed at 1:1 print scale (6.50 in x 1.56 in at 300 DPI, aspect ratio 4.17:1)
 for placement at width=0.96\\linewidth inside hughes-article.cls.
