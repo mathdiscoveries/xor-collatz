@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "XOR Collatz: Structural Companion Theorems, Two-Phase Carry Drift, and Computational Evidence Below 2^36"
+  name: "XOR Collatz ((3n+1) XOR 2n) convergence conjecture"
   description: >-
     Studies the XOR Collatz map T(n) = n/2 (even) and h(n) = (3n + 1) XOR 2n (odd) on positive
     integers. Around the open conjecture that every n >= 1 reaches 3 -> 12 -> 6 -> 3, this Lean 4
@@ -27,7 +27,7 @@ classification:
   msc2020: ["11B83", "11A63", "11Y55"]
 
 sources:
-  - title: "XOR Collatz: Structural Companion Theorems, Two-Phase Carry Drift, and Computational Evidence Below 2^36"
+  - title: "XOR Collatz ((3n+1) XOR 2n) convergence conjecture"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25338021"

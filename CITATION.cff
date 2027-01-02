@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
-title: "XOR Collatz: Structural Companion Theorems, Two-Phase Carry Drift, and Computational Evidence Below 2^36 (Lean 4 Formalization)"
+title: "XOR Collatz ((3n+1) XOR 2n) convergence conjecture"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
