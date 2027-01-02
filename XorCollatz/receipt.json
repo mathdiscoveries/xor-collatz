@@ -1,8 +1,7 @@
 {
   "status": "PASS",
   "verify_file": "XorCollatz/Verify.lean",
-  "declarations_verified": 278,
-  "axioms_stdout_sha256": "8818b0d662e3565e5d49082db526b4e4d2e8d67868eb50026922ae7deaa7b49f",
+  "print_axioms_statements": 278,
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -424,6 +423,1396 @@
     },
     "errors": []
   },
+  "target": "XorCollatz",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "XorCollatz/Sanity.lean",
+  "source_files": 16,
+  "sources_sha256": "a45047300d135781ffcbb9fa4038962499c3e8bd0812337c87861d4af07b5706",
+  "per_file_sha256": {
+    "XorCollatz.lean": "6278541dec49b31996198556cc542236d8ffbf9fccb55b7137554ba8bb7d914f",
+    "XorCollatz/Alternating.lean": "5132c85603e421c98bbb8972f94b3b690d54b579bcbbb47cdcde25140afdda5c",
+    "XorCollatz/Basic.lean": "da604820570d2e84c3e38edccc5f24206019d936d100dbc6cdd4e4ec849f797b",
+    "XorCollatz/CycleExclusion.lean": "25d7e15bd3c34f8f12a1d9ce90eba2776bc54aecaf578034085fc2f23fb0d49f",
+    "XorCollatz/Defs.lean": "b14f6d77825d84d45a9fb8474411c67ed13be8c55eff329f2455b53487ace8cb",
+    "XorCollatz/Examples.lean": "307285590cfc77ce8b5ab05ead6e97e03e694923d62c23a7841511445124c426",
+    "XorCollatz/Mersenne.lean": "ac1d19bff4b940a6c0e12b00a1bb936098b91d6a6ad3e5856244ca600cf1c5ff",
+    "XorCollatz/PaperDraft2.lean": "1d80d87a2d8901d8d38a5d141ad8a47ca2abd25a21adc1a58852fbb7f53f376b",
+    "XorCollatz/Parity.lean": "0fd7878003ee1b1302df5e82aaa76124140a7a2e052d09ada93b4c3c3d3bf847",
+    "XorCollatz/ParityAndCarry.lean": "92f40631479ef174436bddd1b82958a84004befa46902b1bf11a4ac8e70218e1",
+    "XorCollatz/Sanity.lean": "87d3988d1da2b80c6fe4cdfc8f2dcadc4147edaa33a80f937a355c772da457b9",
+    "XorCollatz/Swapped.lean": "ee7f7c36d5f48084e24d7b0184cc264688cac4718053b60842446dde690c6763",
+    "XorCollatz/Verify.lean": "ba1661a344a49f6843d7fa409608e28de03945b86b17ab303bfce780a3d8cbc2",
+    "XorCollatz/VerifyDraft2.lean": "62b664929cae1692d3e123883686104960af99779a322bae54fa0904868d2f17",
+    "XorCollatz/Walk.lean": "4d6120bd5b404c4cc116b5c9f24d8cca4fa8e119e2140975b0e616b1b0d06e8a",
+    "XorCollatz/Walk11Regime.lean": "1f8aace315778657618500cbb4f148b04ffc601a07a4071b7ed3ed021ed99ab2"
+  },
+  "inputs_sha256": {
+    "XorCollatz/Verify.lean": "ba1661a344a49f6843d7fa409608e28de03945b86b17ab303bfce780a3d8cbc2",
+    "XorCollatz.lean": "6278541dec49b31996198556cc542236d8ffbf9fccb55b7137554ba8bb7d914f",
+    "XorCollatz/Alternating.lean": "5132c85603e421c98bbb8972f94b3b690d54b579bcbbb47cdcde25140afdda5c",
+    "XorCollatz/CycleExclusion.lean": "25d7e15bd3c34f8f12a1d9ce90eba2776bc54aecaf578034085fc2f23fb0d49f",
+    "XorCollatz/Defs.lean": "b14f6d77825d84d45a9fb8474411c67ed13be8c55eff329f2455b53487ace8cb",
+    "XorCollatz/Examples.lean": "307285590cfc77ce8b5ab05ead6e97e03e694923d62c23a7841511445124c426",
+    "XorCollatz/Mersenne.lean": "ac1d19bff4b940a6c0e12b00a1bb936098b91d6a6ad3e5856244ca600cf1c5ff",
+    "XorCollatz/PaperDraft2.lean": "1d80d87a2d8901d8d38a5d141ad8a47ca2abd25a21adc1a58852fbb7f53f376b",
+    "XorCollatz/ParityAndCarry.lean": "92f40631479ef174436bddd1b82958a84004befa46902b1bf11a4ac8e70218e1",
+    "XorCollatz/Swapped.lean": "ee7f7c36d5f48084e24d7b0184cc264688cac4718053b60842446dde690c6763",
+    "XorCollatz/Walk11Regime.lean": "1f8aace315778657618500cbb4f148b04ffc601a07a4071b7ed3ed021ed99ab2",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "aebb5dd05e7ac287613ca1fefd6b3f8c158f3837a03a327c22b9b2c953825499"
+  },
+  "per_file_code_signatures": {
+    "XorCollatz.lean": {
+      "code_sha256": "267aefb38bd18ca14cee00b4a60bce86d61f6381495587550b453ed4e54f1533",
+      "code_lines": 10,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Alternating.lean": {
+      "code_sha256": "374591bf5b51ea34be5f5e6cb81f19f87a870f2a2e0d103d61e46a6e4d3ab8e5",
+      "code_lines": 753,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "mod_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "mod_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          296,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          392,
+          false,
+          "mod_doc"
+        ],
+        [
+          392,
+          false,
+          "decl_doc"
+        ],
+        [
+          401,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          431,
+          false,
+          "decl_doc"
+        ],
+        [
+          438,
+          false,
+          "decl_doc"
+        ],
+        [
+          452,
+          false,
+          "mod_doc"
+        ],
+        [
+          452,
+          false,
+          "decl_doc"
+        ],
+        [
+          462,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "decl_doc"
+        ],
+        [
+          509,
+          false,
+          "decl_doc"
+        ],
+        [
+          541,
+          false,
+          "decl_doc"
+        ],
+        [
+          594,
+          false,
+          "decl_doc"
+        ],
+        [
+          671,
+          false,
+          "decl_doc"
+        ],
+        [
+          701,
+          false,
+          "decl_doc"
+        ],
+        [
+          727,
+          false,
+          "decl_doc"
+        ],
+        [
+          733,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Basic.lean": {
+      "code_sha256": "b1f7f89dc9d24d3b8301aac247de02bd2b4936045b364f90b078697e1597804c",
+      "code_lines": 176,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          28,
+          false,
+          "mod_doc"
+        ],
+        [
+          51,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "mod_doc"
+        ],
+        [
+          110,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "mod_doc"
+        ],
+        [
+          141,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/CycleExclusion.lean": {
+      "code_sha256": "607daa9aefb3bef0cb49c684559bb887fce3a263ac114e41dd9136c64510eb25",
+      "code_lines": 818,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "mod_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          312,
+          false,
+          "decl_doc"
+        ],
+        [
+          354,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          391,
+          false,
+          "decl_doc"
+        ],
+        [
+          413,
+          false,
+          "decl_doc"
+        ],
+        [
+          443,
+          false,
+          "decl_doc"
+        ],
+        [
+          466,
+          false,
+          "mod_doc"
+        ],
+        [
+          466,
+          false,
+          "decl_doc"
+        ],
+        [
+          487,
+          false,
+          "decl_doc"
+        ],
+        [
+          523,
+          false,
+          "decl_doc"
+        ],
+        [
+          584,
+          false,
+          "decl_doc"
+        ],
+        [
+          621,
+          false,
+          "decl_doc"
+        ],
+        [
+          650,
+          false,
+          "decl_doc"
+        ],
+        [
+          683,
+          false,
+          "decl_doc"
+        ],
+        [
+          697,
+          false,
+          "decl_doc"
+        ],
+        [
+          711,
+          false,
+          "decl_doc"
+        ],
+        [
+          754,
+          false,
+          "mod_doc"
+        ],
+        [
+          791,
+          false,
+          "decl_doc"
+        ],
+        [
+          803,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Defs.lean": {
+      "code_sha256": "a4852aea708a850095bd580ae88cd01ae9f3252936faf6b8204f56480efd1366",
+      "code_lines": 277,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "mod_doc"
+        ],
+        [
+          178,
+          false,
+          "mod_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Examples.lean": {
+      "code_sha256": "89adf15ca073b5546ec7030f4f4f25bbf33f4ce4f9a1307dc9ee7178f40565ba",
+      "code_lines": 347,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "mod_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          191,
+          false,
+          "decl_doc"
+        ],
+        [
+          194,
+          false,
+          "decl_doc"
+        ],
+        [
+          198,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "mod_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          266,
+          false,
+          "decl_doc"
+        ],
+        [
+          320,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Mersenne.lean": {
+      "code_sha256": "5be03944624c2993b99a07a5149a9a29fc9ba30fef947bd7c0f839892915436f",
+      "code_lines": 133,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ],
+        [
+          125,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/PaperDraft2.lean": {
+      "code_sha256": "4676f443c1b788e33972b7c36016a84912941a764af7886de93dd023789489fb",
+      "code_lines": 168,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Parity.lean": {
+      "code_sha256": "551497758201eb67662f089d737fa6b9fd124f9e6e69bacaec65ed446dbe58fc",
+      "code_lines": 319,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          84,
+          false,
+          "mod_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          226,
+          false,
+          "mod_doc"
+        ],
+        [
+          261,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/ParityAndCarry.lean": {
+      "code_sha256": "fc5fc23b1d62760d28375777f6e7a2bab2702321549a9f42f5ff2b4b556b6354",
+      "code_lines": 496,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "mod_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          127,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          217,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          224,
+          false,
+          "mod_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          259,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          324,
+          false,
+          "decl_doc"
+        ],
+        [
+          378,
+          false,
+          "decl_doc"
+        ],
+        [
+          461,
+          false,
+          "decl_doc"
+        ],
+        [
+          468,
+          false,
+          "decl_doc"
+        ],
+        [
+          475,
+          false,
+          "decl_doc"
+        ],
+        [
+          483,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Sanity.lean": {
+      "code_sha256": "9eddeff5c41a76fc7b1d4460523bbc8baf9bec5243e1cd02d005fbb45255ea89",
+      "code_lines": 90,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Swapped.lean": {
+      "code_sha256": "ec574e34dab30949c227f20e05879c2f4b2add5fff4f1d1ed58e8b75ee410941",
+      "code_lines": 440,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "mod_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          207,
+          false,
+          "mod_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          377,
+          false,
+          "mod_doc"
+        ],
+        [
+          377,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          429,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Verify.lean": {
+      "code_sha256": "ce62f2689e6bd915edabe6df5f9b6703965a4da31dbefd559091d3ab83482f78",
+      "code_lines": 280,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/VerifyDraft2.lean": {
+      "code_sha256": "718da49cca064d04278da8c886fbefb283b75b0faa71176f9d6e929e1a2a4a7d",
+      "code_lines": 280,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Walk.lean": {
+      "code_sha256": "3b7fb47cec7bb849cc5ab5cf04739025e41428da76fe0cc44d5f252c8a3afa85",
+      "code_lines": 204,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "mod_doc"
+        ],
+        [
+          52,
+          false,
+          "mod_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          121,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "XorCollatz/Walk11Regime.lean": {
+      "code_sha256": "308de7d635d7b5a9e5e1b781612c9ab7ec67eca4156f5652556b407ce0ef529b",
+      "code_lines": 561,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "mod_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          214,
+          false,
+          "mod_doc"
+        ],
+        [
+          214,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ],
+        [
+          315,
+          false,
+          "mod_doc"
+        ],
+        [
+          315,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          330,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          394,
+          false,
+          "decl_doc"
+        ],
+        [
+          400,
+          false,
+          "mod_doc"
+        ],
+        [
+          400,
+          false,
+          "decl_doc"
+        ],
+        [
+          403,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          435,
+          false,
+          "decl_doc"
+        ],
+        [
+          464,
+          false,
+          "decl_doc"
+        ],
+        [
+          485,
+          false,
+          "decl_doc"
+        ],
+        [
+          542,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "aebb5dd05e7ac287613ca1fefd6b3f8c158f3837a03a327c22b9b2c953825499",
+    "lakefile.toml": "dde853acb528434056f6c7e4954ffab0cb180828618ab4f250be284543662057"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "XorCollatzSanity.inTrivialLoop_pos",
+      "XorCollatzSanity.inTrivialLoop_neg",
+      "XorCollatzSanity.v2_pos",
+      "XorCollatzSanity.g_neg",
+      "XorCollatzSanity.reachesThree_pos",
+      "XorCollatzSanity.eval16_neg",
+      "XorCollatzSanity.Ttilde_pos",
+      "XorCollatzSanity.evenSteps_neg",
+      "XorCollatzSanity.Phi_pos",
+      "XorCollatzSanity.in11Regime_neg",
+      "XorCollatzSanity.bitDiff_pos",
+      "XorCollatzSanity.inSwappedLoop3_pos",
+      "XorCollatzSanity.bitLen_neg",
+      "XorCollatzSanity.isCycle_pos",
+      "XorCollatzSanity.g_pos",
+      "XorCollatzSanity.D_neg",
+      "XorCollatzSanity.S_pos",
+      "XorCollatzSanity.shortcutEvenSteps_pos",
+      "XorCollatzSanity.eval16_pos",
+      "XorCollatzSanity.S_neg",
+      "XorCollatzSanity.parityVecZMod_pos",
+      "XorCollatzSanity.parityVecZMod_neg",
+      "XorCollatzSanity.h_pos",
+      "XorCollatzSanity.isCycle_neg",
+      "XorCollatzSanity.T_neg",
+      "XorCollatzSanity.isShortcutCycle_neg",
+      "XorCollatzSanity.bitDiff_neg",
+      "XorCollatzSanity.inSwappedLoop3_neg",
+      "XorCollatzSanity.parityVec_neg",
+      "XorCollatzSanity.shortcutOddSteps_neg",
+      "XorCollatzSanity.isShortcutCycle_pos",
+      "XorCollatzSanity.inSwappedLoop1_neg",
+      "XorCollatzSanity.T_pos",
+      "XorCollatzSanity.Phi_neg",
+      "XorCollatzSanity.v2_neg",
+      "XorCollatzSanity.shortcutEvenSteps_neg",
+      "XorCollatzSanity.shortcutOddSteps_pos",
+      "XorCollatzSanity.A_neg",
+      "XorCollatzSanity.oddSteps_pos",
+      "XorCollatzSanity.evenSteps_pos",
+      "XorCollatzSanity.bitLen_pos",
+      "XorCollatzSanity.parityVec_pos",
+      "XorCollatzSanity.in11Regime_pos",
+      "XorCollatzSanity.inSwappedLoop1_pos",
+      "XorCollatzSanity.D_pos",
+      "XorCollatzSanity.A_pos",
+      "XorCollatzSanity.h_neg",
+      "XorCollatzSanity.Ttilde_neg",
+      "XorCollatzSanity.oddSteps_neg",
+      "XorCollatzSanity.reachesThree_neg"
+    ],
+    "nonvacuous_witnesses": 0,
+    "positive_tests": 25,
+    "negative_tests": 25,
+    "errors": []
+  },
+  "declarations_verified": 278,
+  "axioms_stdout_sha256": "8818b0d662e3565e5d49082db526b4e4d2e8d67868eb50026922ae7deaa7b49f",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1876,1394 +3265,6 @@
         "XorCollatzSanity.v2_neg"
       ]
     }
-  },
-  "target": "XorCollatz",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "XorCollatz/Sanity.lean",
-  "source_files": 16,
-  "sources_sha256": "a45047300d135781ffcbb9fa4038962499c3e8bd0812337c87861d4af07b5706",
-  "per_file_sha256": {
-    "XorCollatz.lean": "6278541dec49b31996198556cc542236d8ffbf9fccb55b7137554ba8bb7d914f",
-    "XorCollatz/Alternating.lean": "5132c85603e421c98bbb8972f94b3b690d54b579bcbbb47cdcde25140afdda5c",
-    "XorCollatz/Basic.lean": "da604820570d2e84c3e38edccc5f24206019d936d100dbc6cdd4e4ec849f797b",
-    "XorCollatz/CycleExclusion.lean": "25d7e15bd3c34f8f12a1d9ce90eba2776bc54aecaf578034085fc2f23fb0d49f",
-    "XorCollatz/Defs.lean": "b14f6d77825d84d45a9fb8474411c67ed13be8c55eff329f2455b53487ace8cb",
-    "XorCollatz/Examples.lean": "307285590cfc77ce8b5ab05ead6e97e03e694923d62c23a7841511445124c426",
-    "XorCollatz/Mersenne.lean": "ac1d19bff4b940a6c0e12b00a1bb936098b91d6a6ad3e5856244ca600cf1c5ff",
-    "XorCollatz/PaperDraft2.lean": "1d80d87a2d8901d8d38a5d141ad8a47ca2abd25a21adc1a58852fbb7f53f376b",
-    "XorCollatz/Parity.lean": "0fd7878003ee1b1302df5e82aaa76124140a7a2e052d09ada93b4c3c3d3bf847",
-    "XorCollatz/ParityAndCarry.lean": "92f40631479ef174436bddd1b82958a84004befa46902b1bf11a4ac8e70218e1",
-    "XorCollatz/Sanity.lean": "87d3988d1da2b80c6fe4cdfc8f2dcadc4147edaa33a80f937a355c772da457b9",
-    "XorCollatz/Swapped.lean": "ee7f7c36d5f48084e24d7b0184cc264688cac4718053b60842446dde690c6763",
-    "XorCollatz/Verify.lean": "ba1661a344a49f6843d7fa409608e28de03945b86b17ab303bfce780a3d8cbc2",
-    "XorCollatz/VerifyDraft2.lean": "62b664929cae1692d3e123883686104960af99779a322bae54fa0904868d2f17",
-    "XorCollatz/Walk.lean": "4d6120bd5b404c4cc116b5c9f24d8cca4fa8e119e2140975b0e616b1b0d06e8a",
-    "XorCollatz/Walk11Regime.lean": "1f8aace315778657618500cbb4f148b04ffc601a07a4071b7ed3ed021ed99ab2"
-  },
-  "inputs_sha256": {
-    "XorCollatz/Verify.lean": "ba1661a344a49f6843d7fa409608e28de03945b86b17ab303bfce780a3d8cbc2",
-    "XorCollatz.lean": "6278541dec49b31996198556cc542236d8ffbf9fccb55b7137554ba8bb7d914f",
-    "XorCollatz/Alternating.lean": "5132c85603e421c98bbb8972f94b3b690d54b579bcbbb47cdcde25140afdda5c",
-    "XorCollatz/CycleExclusion.lean": "25d7e15bd3c34f8f12a1d9ce90eba2776bc54aecaf578034085fc2f23fb0d49f",
-    "XorCollatz/Defs.lean": "b14f6d77825d84d45a9fb8474411c67ed13be8c55eff329f2455b53487ace8cb",
-    "XorCollatz/Examples.lean": "307285590cfc77ce8b5ab05ead6e97e03e694923d62c23a7841511445124c426",
-    "XorCollatz/Mersenne.lean": "ac1d19bff4b940a6c0e12b00a1bb936098b91d6a6ad3e5856244ca600cf1c5ff",
-    "XorCollatz/PaperDraft2.lean": "1d80d87a2d8901d8d38a5d141ad8a47ca2abd25a21adc1a58852fbb7f53f376b",
-    "XorCollatz/ParityAndCarry.lean": "92f40631479ef174436bddd1b82958a84004befa46902b1bf11a4ac8e70218e1",
-    "XorCollatz/Swapped.lean": "ee7f7c36d5f48084e24d7b0184cc264688cac4718053b60842446dde690c6763",
-    "XorCollatz/Walk11Regime.lean": "1f8aace315778657618500cbb4f148b04ffc601a07a4071b7ed3ed021ed99ab2",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "aebb5dd05e7ac287613ca1fefd6b3f8c158f3837a03a327c22b9b2c953825499"
-  },
-  "per_file_code_signatures": {
-    "XorCollatz.lean": {
-      "code_sha256": "267aefb38bd18ca14cee00b4a60bce86d61f6381495587550b453ed4e54f1533",
-      "code_lines": 10,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Alternating.lean": {
-      "code_sha256": "374591bf5b51ea34be5f5e6cb81f19f87a870f2a2e0d103d61e46a6e4d3ab8e5",
-      "code_lines": 753,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "mod_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "mod_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          123,
-          false,
-          "decl_doc"
-        ],
-        [
-          211,
-          false,
-          "mod_doc"
-        ],
-        [
-          211,
-          false,
-          "decl_doc"
-        ],
-        [
-          213,
-          false,
-          "decl_doc"
-        ],
-        [
-          215,
-          false,
-          "decl_doc"
-        ],
-        [
-          289,
-          false,
-          "decl_doc"
-        ],
-        [
-          296,
-          false,
-          "decl_doc"
-        ],
-        [
-          388,
-          false,
-          "decl_doc"
-        ],
-        [
-          392,
-          false,
-          "mod_doc"
-        ],
-        [
-          392,
-          false,
-          "decl_doc"
-        ],
-        [
-          401,
-          false,
-          "decl_doc"
-        ],
-        [
-          412,
-          false,
-          "decl_doc"
-        ],
-        [
-          431,
-          false,
-          "decl_doc"
-        ],
-        [
-          438,
-          false,
-          "decl_doc"
-        ],
-        [
-          452,
-          false,
-          "mod_doc"
-        ],
-        [
-          452,
-          false,
-          "decl_doc"
-        ],
-        [
-          462,
-          false,
-          "decl_doc"
-        ],
-        [
-          470,
-          false,
-          "decl_doc"
-        ],
-        [
-          484,
-          false,
-          "decl_doc"
-        ],
-        [
-          509,
-          false,
-          "decl_doc"
-        ],
-        [
-          541,
-          false,
-          "decl_doc"
-        ],
-        [
-          594,
-          false,
-          "decl_doc"
-        ],
-        [
-          671,
-          false,
-          "decl_doc"
-        ],
-        [
-          701,
-          false,
-          "decl_doc"
-        ],
-        [
-          727,
-          false,
-          "decl_doc"
-        ],
-        [
-          733,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Basic.lean": {
-      "code_sha256": "b1f7f89dc9d24d3b8301aac247de02bd2b4936045b364f90b078697e1597804c",
-      "code_lines": 176,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          28,
-          false,
-          "mod_doc"
-        ],
-        [
-          51,
-          false,
-          "mod_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          87,
-          false,
-          "decl_doc"
-        ],
-        [
-          105,
-          false,
-          "mod_doc"
-        ],
-        [
-          110,
-          false,
-          "decl_doc"
-        ],
-        [
-          122,
-          false,
-          "mod_doc"
-        ],
-        [
-          141,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/CycleExclusion.lean": {
-      "code_sha256": "607daa9aefb3bef0cb49c684559bb887fce3a263ac114e41dd9136c64510eb25",
-      "code_lines": 818,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ],
-        [
-          131,
-          false,
-          "decl_doc"
-        ],
-        [
-          141,
-          false,
-          "decl_doc"
-        ],
-        [
-          151,
-          false,
-          "mod_doc"
-        ],
-        [
-          151,
-          false,
-          "decl_doc"
-        ],
-        [
-          201,
-          false,
-          "decl_doc"
-        ],
-        [
-          216,
-          false,
-          "decl_doc"
-        ],
-        [
-          262,
-          false,
-          "decl_doc"
-        ],
-        [
-          276,
-          false,
-          "decl_doc"
-        ],
-        [
-          278,
-          false,
-          "decl_doc"
-        ],
-        [
-          280,
-          false,
-          "decl_doc"
-        ],
-        [
-          312,
-          false,
-          "decl_doc"
-        ],
-        [
-          354,
-          false,
-          "decl_doc"
-        ],
-        [
-          361,
-          false,
-          "decl_doc"
-        ],
-        [
-          391,
-          false,
-          "decl_doc"
-        ],
-        [
-          413,
-          false,
-          "decl_doc"
-        ],
-        [
-          443,
-          false,
-          "decl_doc"
-        ],
-        [
-          466,
-          false,
-          "mod_doc"
-        ],
-        [
-          466,
-          false,
-          "decl_doc"
-        ],
-        [
-          487,
-          false,
-          "decl_doc"
-        ],
-        [
-          523,
-          false,
-          "decl_doc"
-        ],
-        [
-          584,
-          false,
-          "decl_doc"
-        ],
-        [
-          621,
-          false,
-          "decl_doc"
-        ],
-        [
-          650,
-          false,
-          "decl_doc"
-        ],
-        [
-          683,
-          false,
-          "decl_doc"
-        ],
-        [
-          697,
-          false,
-          "decl_doc"
-        ],
-        [
-          711,
-          false,
-          "decl_doc"
-        ],
-        [
-          754,
-          false,
-          "mod_doc"
-        ],
-        [
-          791,
-          false,
-          "decl_doc"
-        ],
-        [
-          803,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Defs.lean": {
-      "code_sha256": "a4852aea708a850095bd580ae88cd01ae9f3252936faf6b8204f56480efd1366",
-      "code_lines": 277,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          25,
-          false,
-          "decl_doc"
-        ],
-        [
-          27,
-          false,
-          "decl_doc"
-        ],
-        [
-          29,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          33,
-          false,
-          "mod_doc"
-        ],
-        [
-          178,
-          false,
-          "mod_doc"
-        ],
-        [
-          244,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Examples.lean": {
-      "code_sha256": "89adf15ca073b5546ec7030f4f4f25bbf33f4ce4f9a1307dc9ee7178f40565ba",
-      "code_lines": 347,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "decl_doc"
-        ],
-        [
-          74,
-          false,
-          "decl_doc"
-        ],
-        [
-          91,
-          false,
-          "decl_doc"
-        ],
-        [
-          133,
-          false,
-          "decl_doc"
-        ],
-        [
-          140,
-          false,
-          "decl_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          168,
-          false,
-          "decl_doc"
-        ],
-        [
-          182,
-          false,
-          "mod_doc"
-        ],
-        [
-          182,
-          false,
-          "decl_doc"
-        ],
-        [
-          191,
-          false,
-          "decl_doc"
-        ],
-        [
-          194,
-          false,
-          "decl_doc"
-        ],
-        [
-          198,
-          false,
-          "decl_doc"
-        ],
-        [
-          203,
-          false,
-          "mod_doc"
-        ],
-        [
-          203,
-          false,
-          "decl_doc"
-        ],
-        [
-          210,
-          false,
-          "decl_doc"
-        ],
-        [
-          216,
-          false,
-          "decl_doc"
-        ],
-        [
-          266,
-          false,
-          "decl_doc"
-        ],
-        [
-          320,
-          false,
-          "decl_doc"
-        ],
-        [
-          344,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Mersenne.lean": {
-      "code_sha256": "5be03944624c2993b99a07a5149a9a29fc9ba30fef947bd7c0f839892915436f",
-      "code_lines": 133,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          93,
-          false,
-          "decl_doc"
-        ],
-        [
-          108,
-          false,
-          "decl_doc"
-        ],
-        [
-          112,
-          false,
-          "decl_doc"
-        ],
-        [
-          125,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/PaperDraft2.lean": {
-      "code_sha256": "4676f443c1b788e33972b7c36016a84912941a764af7886de93dd023789489fb",
-      "code_lines": 168,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ],
-        [
-          114,
-          false,
-          "decl_doc"
-        ],
-        [
-          122,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Parity.lean": {
-      "code_sha256": "551497758201eb67662f089d737fa6b9fd124f9e6e69bacaec65ed446dbe58fc",
-      "code_lines": 319,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          25,
-          false,
-          "mod_doc"
-        ],
-        [
-          84,
-          false,
-          "mod_doc"
-        ],
-        [
-          138,
-          false,
-          "decl_doc"
-        ],
-        [
-          156,
-          false,
-          "decl_doc"
-        ],
-        [
-          196,
-          false,
-          "decl_doc"
-        ],
-        [
-          203,
-          false,
-          "decl_doc"
-        ],
-        [
-          226,
-          false,
-          "mod_doc"
-        ],
-        [
-          261,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/ParityAndCarry.lean": {
-      "code_sha256": "fc5fc23b1d62760d28375777f6e7a2bab2702321549a9f42f5ff2b4b556b6354",
-      "code_lines": 496,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          45,
-          false,
-          "decl_doc"
-        ],
-        [
-          64,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ],
-        [
-          119,
-          false,
-          "mod_doc"
-        ],
-        [
-          119,
-          false,
-          "decl_doc"
-        ],
-        [
-          127,
-          false,
-          "decl_doc"
-        ],
-        [
-          130,
-          false,
-          "decl_doc"
-        ],
-        [
-          134,
-          false,
-          "decl_doc"
-        ],
-        [
-          174,
-          false,
-          "decl_doc"
-        ],
-        [
-          210,
-          false,
-          "decl_doc"
-        ],
-        [
-          217,
-          false,
-          "decl_doc"
-        ],
-        [
-          222,
-          false,
-          "decl_doc"
-        ],
-        [
-          224,
-          false,
-          "mod_doc"
-        ],
-        [
-          224,
-          false,
-          "decl_doc"
-        ],
-        [
-          259,
-          false,
-          "decl_doc"
-        ],
-        [
-          283,
-          false,
-          "decl_doc"
-        ],
-        [
-          294,
-          false,
-          "decl_doc"
-        ],
-        [
-          324,
-          false,
-          "decl_doc"
-        ],
-        [
-          378,
-          false,
-          "decl_doc"
-        ],
-        [
-          461,
-          false,
-          "decl_doc"
-        ],
-        [
-          468,
-          false,
-          "decl_doc"
-        ],
-        [
-          475,
-          false,
-          "decl_doc"
-        ],
-        [
-          483,
-          false,
-          "decl_doc"
-        ],
-        [
-          485,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Sanity.lean": {
-      "code_sha256": "9eddeff5c41a76fc7b1d4460523bbc8baf9bec5243e1cd02d005fbb45255ea89",
-      "code_lines": 90,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Swapped.lean": {
-      "code_sha256": "ec574e34dab30949c227f20e05879c2f4b2add5fff4f1d1ed58e8b75ee410941",
-      "code_lines": 440,
-      "doc_slots": [
-        [
-          4,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          12,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          101,
-          false,
-          "mod_doc"
-        ],
-        [
-          101,
-          false,
-          "decl_doc"
-        ],
-        [
-          135,
-          false,
-          "decl_doc"
-        ],
-        [
-          150,
-          false,
-          "decl_doc"
-        ],
-        [
-          201,
-          false,
-          "decl_doc"
-        ],
-        [
-          207,
-          false,
-          "mod_doc"
-        ],
-        [
-          210,
-          false,
-          "decl_doc"
-        ],
-        [
-          232,
-          false,
-          "decl_doc"
-        ],
-        [
-          281,
-          false,
-          "decl_doc"
-        ],
-        [
-          377,
-          false,
-          "mod_doc"
-        ],
-        [
-          377,
-          false,
-          "decl_doc"
-        ],
-        [
-          412,
-          false,
-          "decl_doc"
-        ],
-        [
-          429,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Verify.lean": {
-      "code_sha256": "ce62f2689e6bd915edabe6df5f9b6703965a4da31dbefd559091d3ab83482f78",
-      "code_lines": 280,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/VerifyDraft2.lean": {
-      "code_sha256": "718da49cca064d04278da8c886fbefb283b75b0faa71176f9d6e929e1a2a4a7d",
-      "code_lines": 280,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Walk.lean": {
-      "code_sha256": "3b7fb47cec7bb849cc5ab5cf04739025e41428da76fe0cc44d5f252c8a3afa85",
-      "code_lines": 204,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "mod_doc"
-        ],
-        [
-          52,
-          false,
-          "mod_doc"
-        ],
-        [
-          118,
-          false,
-          "decl_doc"
-        ],
-        [
-          121,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "XorCollatz/Walk11Regime.lean": {
-      "code_sha256": "308de7d635d7b5a9e5e1b781612c9ab7ec67eca4156f5652556b407ce0ef529b",
-      "code_lines": 561,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          133,
-          false,
-          "mod_doc"
-        ],
-        [
-          133,
-          false,
-          "decl_doc"
-        ],
-        [
-          155,
-          false,
-          "decl_doc"
-        ],
-        [
-          214,
-          false,
-          "mod_doc"
-        ],
-        [
-          214,
-          false,
-          "decl_doc"
-        ],
-        [
-          287,
-          false,
-          "decl_doc"
-        ],
-        [
-          315,
-          false,
-          "mod_doc"
-        ],
-        [
-          315,
-          false,
-          "decl_doc"
-        ],
-        [
-          318,
-          false,
-          "decl_doc"
-        ],
-        [
-          330,
-          false,
-          "decl_doc"
-        ],
-        [
-          357,
-          false,
-          "decl_doc"
-        ],
-        [
-          371,
-          false,
-          "decl_doc"
-        ],
-        [
-          379,
-          false,
-          "decl_doc"
-        ],
-        [
-          388,
-          false,
-          "decl_doc"
-        ],
-        [
-          394,
-          false,
-          "decl_doc"
-        ],
-        [
-          400,
-          false,
-          "mod_doc"
-        ],
-        [
-          400,
-          false,
-          "decl_doc"
-        ],
-        [
-          403,
-          false,
-          "decl_doc"
-        ],
-        [
-          416,
-          false,
-          "decl_doc"
-        ],
-        [
-          435,
-          false,
-          "decl_doc"
-        ],
-        [
-          464,
-          false,
-          "decl_doc"
-        ],
-        [
-          485,
-          false,
-          "decl_doc"
-        ],
-        [
-          542,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "aebb5dd05e7ac287613ca1fefd6b3f8c158f3837a03a327c22b9b2c953825499",
-    "lakefile.toml": "dde853acb528434056f6c7e4954ffab0cb180828618ab4f250be284543662057"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "XorCollatzSanity.inTrivialLoop_pos",
-      "XorCollatzSanity.inTrivialLoop_neg",
-      "XorCollatzSanity.v2_pos",
-      "XorCollatzSanity.g_neg",
-      "XorCollatzSanity.reachesThree_pos",
-      "XorCollatzSanity.eval16_neg",
-      "XorCollatzSanity.Ttilde_pos",
-      "XorCollatzSanity.evenSteps_neg",
-      "XorCollatzSanity.Phi_pos",
-      "XorCollatzSanity.in11Regime_neg",
-      "XorCollatzSanity.bitDiff_pos",
-      "XorCollatzSanity.inSwappedLoop3_pos",
-      "XorCollatzSanity.bitLen_neg",
-      "XorCollatzSanity.isCycle_pos",
-      "XorCollatzSanity.g_pos",
-      "XorCollatzSanity.D_neg",
-      "XorCollatzSanity.S_pos",
-      "XorCollatzSanity.shortcutEvenSteps_pos",
-      "XorCollatzSanity.eval16_pos",
-      "XorCollatzSanity.S_neg",
-      "XorCollatzSanity.parityVecZMod_pos",
-      "XorCollatzSanity.parityVecZMod_neg",
-      "XorCollatzSanity.h_pos",
-      "XorCollatzSanity.isCycle_neg",
-      "XorCollatzSanity.T_neg",
-      "XorCollatzSanity.isShortcutCycle_neg",
-      "XorCollatzSanity.bitDiff_neg",
-      "XorCollatzSanity.inSwappedLoop3_neg",
-      "XorCollatzSanity.parityVec_neg",
-      "XorCollatzSanity.shortcutOddSteps_neg",
-      "XorCollatzSanity.isShortcutCycle_pos",
-      "XorCollatzSanity.inSwappedLoop1_neg",
-      "XorCollatzSanity.T_pos",
-      "XorCollatzSanity.Phi_neg",
-      "XorCollatzSanity.v2_neg",
-      "XorCollatzSanity.shortcutEvenSteps_neg",
-      "XorCollatzSanity.shortcutOddSteps_pos",
-      "XorCollatzSanity.A_neg",
-      "XorCollatzSanity.oddSteps_pos",
-      "XorCollatzSanity.evenSteps_pos",
-      "XorCollatzSanity.bitLen_pos",
-      "XorCollatzSanity.parityVec_pos",
-      "XorCollatzSanity.in11Regime_pos",
-      "XorCollatzSanity.inSwappedLoop1_pos",
-      "XorCollatzSanity.D_pos",
-      "XorCollatzSanity.A_pos",
-      "XorCollatzSanity.h_neg",
-      "XorCollatzSanity.Ttilde_neg",
-      "XorCollatzSanity.oddSteps_neg",
-      "XorCollatzSanity.reachesThree_neg"
-    ],
-    "nonvacuous_witnesses": 0,
-    "positive_tests": 25,
-    "negative_tests": 25,
-    "errors": []
   },
   "reader_copy_rewrites": {
     "lake-manifest.json": {

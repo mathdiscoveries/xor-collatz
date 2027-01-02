@@ -70,6 +70,26 @@
       "identifier": "https://doi.org/10.4064/aa-30-3-241-252",
       "relation": "references",
       "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://oeis.org/A245471",
+      "relation": "references",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1610.02545",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2312.00390",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2401.12781",
+      "relation": "references",
+      "resource_type": "publication-preprint"
     }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."

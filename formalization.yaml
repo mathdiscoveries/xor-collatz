@@ -95,7 +95,7 @@ sources:
     location: "arXiv:2308.01181 (2023)"
     relationship: background
     author_endorsement: not-contacted
-    note: "Abstract read only; full text not read. Neighbouring Collatz variant for polynomials over F_2, distinct from the integer XOR map."
+    note: "arXiv abstract and selected PDF passages (oddness definition and Theorem 1.2) consulted in the prior-work search; not read in full. Neighbouring Collatz variant for polynomials over F_2, distinct from the integer XOR map."
   - title: "On the stopping time of the Collatz map in F_2[x]"
     authors:
       - "Gil Alon"
@@ -106,7 +106,7 @@ sources:
     location: "arXiv:2401.03210 (2024)"
     relationship: background
     author_endorsement: not-contacted
-    note: "Abstract read only; full text not read. Bounds stopping times for the Collatz map in F_2[x] by O(deg(f)^1.5), distinct from the integer XOR map."
+    note: "arXiv abstract and p. 1 (equation (1) and next paragraph) of the PDF consulted in the prior-work search; not read in full. Bounds stopping times for the Collatz map in F_2[x] by O(deg(f)^1.5), distinct from the integer XOR map."
   - title: "A variant of Collatz's Conjecture over Binary Polynomials"
     authors:
       - "Luis H. Gallardo"
@@ -116,7 +116,7 @@ sources:
     location: "arXiv:2510.07530 (2025)"
     relationship: background
     author_endorsement: not-contacted
-    note: "Abstract read only; full text not read. Neighbouring Collatz analogue over F_2[x]; abstract names no integer XOR map."
+    note: "arXiv abstract and selected PDF passages (Theorem 1.2 and terminal terms) consulted in the prior-work search; not read in full. Neighbouring Collatz analogue over F_2[x]; abstract names no integer XOR map."
   - title: "A generalization of the Syracuse algorithm in F_q[x]"
     authors:
       - "K. R. Matthews"
@@ -126,7 +126,7 @@ sources:
     location: "Journal of Number Theory 25(3) (1987), 274-278"
     relationship: background
     author_endorsement: not-contacted
-    note: "Full text not read; consulted only via Lagarias's annotated bibliography (Part I, item 122) and secondary summaries. Background on generalized Syracuse maps over F_q[x]."
+    note: "Full text not read; consulted via Lagarias's annotated bibliography (Part I, item 122), its original abstract via OpenAIRE, and secondary summaries. Background on generalized Syracuse maps over F_q[x]."
   - title: "A stopping time problem on the positive integers"
     authors:
       - "Riho Terras"
@@ -135,7 +135,7 @@ sources:
     location: "Acta Arithmetica 30(3) (1976), 241-252"
     relationship: background
     author_endorsement: not-contacted
-    note: "Full text not read; consulted via Lagarias's annotated bibliography and secondary summaries. Classical parity-vector equidistribution theorem for 3n + 1 providing context for Theorem 1."
+    note: "Consulted via Lagarias's annotated bibliography and secondary summaries; pages 241-243 and 246 of the IMPAN scan (aa3034.pdf) were also inspected in the 2026-12-27 prior-work search (not read in full). Classical parity-vector equidistribution theorem for 3n + 1 providing context for Theorem 1."
   - title: "Analogues of the $3x + 1$ Problem in Polynomial Rings of Characteristic 2"
     authors:
       - "Daniel Nichols"
