@@ -21,7 +21,7 @@ Formalizes Theorem 1 (`thm:parity`) of the XOR Collatz preprint in pure-kernel L
    `h n = (n + 1) + 2 * bitDiff (2 * n) (3 * n + 1)` where `bitDiff b a = b &&& (a ^^^ b)`
    (equivalently `b - (a &&& b)` or `(a ||| b) - a`, i.e., `b & ~a` bit by bit).
 2. Exact 2-adic valuation lower bound `(n + 1) + 2 ^ (v2 (n + 1) + 1) ≤ h n` for odd `n`,
-   yielding the strict bounds `n + 5 ≤ h n ≤ 5 * n + 1` for every odd `n ≥ 1`.
+   yielding the sharp bounds `n + 5 ≤ h n ≤ 5 * n + 1` for every odd `n ≥ 1`.
 3. Fair-parity bijection: for every `k ≥ 1`, the length-`k` shortcut parity vector `parityVec k n`
    depends only on `n % 2 ^ k` and induces a bijection `ZMod (2 ^ k) ≃ (Fin k → Bool)`
    (as well as `Fin (2 ^ k) ≃ (Fin k → Bool)`).
@@ -163,7 +163,7 @@ theorem bitDiff_le_left (b a : ℕ) : bitDiff b a ≤ b := by
   have h1 := and_add_bitDiff b a
   omega
 
-/-! ## Section 2: Carry Identity and Strict Bounds for `h(n)` -/
+/-! ## Section 2: Carry Identity and Sharp Bounds for `h(n)` -/
 
 /-- Exact carry identity: `h(n) = (n + 1) + 2 * (2n & ~(3n + 1))`. -/
 theorem h_carry_identity (n : ℕ) :
@@ -281,14 +281,14 @@ theorem h_lower_bound_v2 {n : ℕ} (hn : n % 2 = 1) :
   rw [Nat.pow_succ]
   omega
 
-/-- Strict lower bound `n + 5 ≤ h(n)` for every odd `n ≥ 1`. -/
+/-- Sharp lower bound `n + 5 ≤ h(n)` for every odd `n ≥ 1`. -/
 theorem h_lower_bound {n : ℕ} (hn : n % 2 = 1) : n + 5 ≤ h n := by
   have hv : 1 ≤ v2 (n + 1) := v2_succ_pos_of_odd hn
   have hpow : 2 ^ 2 ≤ 2 ^ (v2 (n + 1) + 1) := Nat.pow_le_pow_right (by omega) (by omega)
   have hlb := h_lower_bound_v2 hn
   omega
 
-/-- Combined strict bounds `n + 5 ≤ h(n) ≤ 5n + 1` for every odd `n ≥ 1`. -/
+/-- Combined sharp bounds `n + 5 ≤ h(n) ≤ 5n + 1` for every odd `n ≥ 1`. -/
 theorem h_bounds {n : ℕ} (hn : n % 2 = 1) : n + 5 ≤ h n ∧ h n ≤ 5 * n + 1 :=
   ⟨h_lower_bound hn, h_upper_bound n⟩
 
@@ -584,7 +584,7 @@ noncomputable def parityVecEquiv {k : ℕ} (hk : 1 ≤ k) : ZMod (2 ^ k) ≃ (Fi
   Equiv.ofBijective (parityVecZMod k) (parityVec_bijective_zmod hk)
 
 /-- **Theorem 1 (`thm:parity`, bundled):** For every odd `n ≥ 1`, `h(n)` is even, satisfies the
-exact carry identity `h(n) = (n + 1) + 2 * bitDiff (2n) (3n + 1)` and strict bounds
+exact carry identity `h(n) = (n + 1) + 2 * bitDiff (2n) (3n + 1)` and sharp bounds
 `n + 5 ≤ h(n) ≤ 5n + 1`; and for every `k ≥ 1`, `parityVec k` depends only on `n mod 2^k` and
 induces a bijection `ZMod (2^k) → (Fin k → Bool)`. -/
 theorem theorem1_parity_and_carry :

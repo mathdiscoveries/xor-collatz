@@ -36,8 +36,7 @@ Formalizes Theorem 4 (`thm:alternating`) of the XOR Collatz preprint in pure-ker
    - satisfies the exact peak-to-square ratio `(3 * 2^(4k - 2)) / A_k^2 = (27/4) / (1 - 2^(-2k))^2`,
      which tends to `27/4 = 6.75` as `j → ∞` (the ratio formula itself is an algebraic identity
      valid for every `k ≥ 1`; this file proves that its numerator is the strict orbit maximum
-     for `k = 2^j`, `j ≥ 1`, and makes no claim about whether it is the orbit maximum for any
-     other `k`).
+     for `k = 2^j`, `j ≥ 1`. The case `k = 1` is computed below. No assertion is made here for nonpowers of two).
    - In the case `j = 0` (`k = 1`), `A 1 = 1 → 6 → 3` reaches `3` in `2` steps rather than
      `8k - 3 = 5`, and its maximum through this first hit of `3` is `6`; the orbit then cycles
      `3 → 12 → 6 → 3`, so `12 = 3 * 2^(4k - 2)` is also its global maximum, attained at step `3`

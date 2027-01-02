@@ -18,7 +18,7 @@ Formalizes Theorem 2 (`thm:walk`) of the XOR Collatz preprint in pure-kernel Lea
    the `11`-regime, with `bitLen(T x) = bitLen x + 2` for odd `x` and `bitLen(T x) = bitLen x - 1`
    for even `x` (and under `S`, `+1` for odd `x` and `-1` for even `x`).
 2. Universal entry: every `n ≥ 1` enters the `11`-regime within `≤ 2 * bitLen n - 1` plain steps.
-3. Exact bit-length walk `bitLen(T^[N] x) - bitLen x = 2 * O - E = (3 * q - 1) * N` with
+3. For x in the 11-regime the length change is 2O − E. For N ≥ 1 this equals (3q − 1)N, with
    algebraic neutral point `3 * (1/3) - 1 = 0`. Here `q` is the proportion of odd plain steps;
    `q = 1/3` is the plain-step odd share obtained when shortcut-step parities are evenly split.
    This is a deterministic identity, not a probabilistic theorem.

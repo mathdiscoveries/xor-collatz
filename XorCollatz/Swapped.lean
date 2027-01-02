@@ -24,7 +24,7 @@ We prove:
    if `1 ≤ n` and `t₁ ≤ t₂` with both `Ttilde^[t₁] n` and `Ttilde^[t₂] n` odd, then
    `bitLen (Ttilde^[t₂] n) ≤ bitLen (Ttilde^[t₁] n)`.
 2. Every odd integer with `bitLen n ≥ 3` strictly drops in bit length after finitely many steps
-   (via the exact `𝔽₂` linear bit-difference shift `b'_r = b_r ⊕ b_{r+1}` on `n ≡ 3 (mod 4)`).
+   (via the shortcut bit relation `b'_r = b_r ⊕ b_{r+1}` for `r ≥ 1` when `n ≡ 3 (mod 4)`, with `b'_0 = 1`).
 3. Every positive integer `n ≥ 1` eventually enters either the cycle `1 → 4 → 2 → 1` or
    the cycle `3 → 6 → 3`.
 4. Every positive cycle of `Ttilde` lies in `{1, 4, 2}` or `{3, 6}`.

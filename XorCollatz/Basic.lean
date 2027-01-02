@@ -10,7 +10,7 @@ public import XorCollatz.Defs
 /-!
 # Basic Bitwise and Iteration Lemmas for `XorCollatz`
 
-Pure core Lean 4 (zero Mathlib) toolkit used by every companion theorem:
+Legacy toolkit importing XorCollatz.Defs, which depends on Mathlib. Only the legacy Parity and Walk modules depend on this file.
 
 * iteration identities for `Nat.repeat` (peeling the first step, composing runs);
 * the block decomposition `(2^i a + b) ⊕ (2^i c + d) = 2^i (a ⊕ c) + (b ⊕ d)` for
